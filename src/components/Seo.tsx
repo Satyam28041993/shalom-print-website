@@ -37,6 +37,13 @@ function upsertLink(rel: string, href: string) {
 
 const JSONLD_ID = 'shalom-page-jsonld'
 
+/** Absolute URL with trailing slash (server 301s bare dirs to slash). */
+export function canonicalUrl(path = '/') {
+  if (!path || path === '/') return `${brand.siteUrl}/`
+  const clean = (path.startsWith('/') ? path : `/${path}`).replace(/\/+$/, '')
+  return `${brand.siteUrl}${clean}/`
+}
+
 export function Seo({
   title,
   description,
@@ -47,7 +54,7 @@ export function Seo({
   jsonLd,
 }: SeoProps) {
   useEffect(() => {
-    const url = `${brand.siteUrl}${path === '/' ? '/' : path}`
+    const url = canonicalUrl(path)
     const img = image.startsWith('http')
       ? image
       : `${brand.siteUrl}${image}`

@@ -40,7 +40,7 @@ export function buildOrderMessage(opts: {
   lines.push(
     `Local delivery: ${opts.input.includeDelivery ? 'Yes' : 'Pickup'}`,
     ``,
-    `*Price (PLACEHOLDER rates)*`,
+    `*Price estimate*`,
     `Per ${quote.product.unitLabel} (incl. GST): ${formatInr(quote.perPieceInclGst)}`,
     `Subtotal + GST: ${formatInr(quote.subtotalBeforeGst + quote.gstAmount)}`,
     `Delivery: ${
@@ -56,7 +56,7 @@ export function buildOrderMessage(opts: {
   if (notes?.trim()) lines.push(``, `Notes: ${notes.trim()}`)
   lines.push(
     ``,
-    `Please confirm file check + WhatsApp proof. Ready ~${brand.promiseHours} hrs after approval & payment.`,
+    `Please confirm file check + WhatsApp proof. Same-day or next-day for most jobs after approval & payment. Pay via UPI or bank transfer.`,
   )
   return lines.join('\n')
 }

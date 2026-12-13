@@ -139,10 +139,7 @@ export function Home() {
                     <div>
                       <h3>{p.name}</h3>
                       <p>{p.pitch}</p>
-                      <div className="product-tile__price">
-                        {p.price.label}{' '}
-                        <span className="badge-placeholder">Placeholder</span>
-                      </div>
+                      <div className="product-tile__price">{p.price.label}</div>
                     </div>
                   </a>
                 )
@@ -179,15 +176,17 @@ export function Home() {
               return (
                 <li className="how-card" key={s.step}>
                   {img ? (
-                    <Picture
-                      webpSrcSet={`${img.webp_small.url} ${img.webp_small.w}w, ${img.webp_large.url} ${img.webp_large.w}w`}
-                      jpgSrc={img.jpg_fallback.url}
-                      alt={img.alt}
-                      width={img.webp_large.w}
-                      height={img.webp_large.h}
-                      sizes="(max-width: 760px) 50vw, 220px"
-                      loading="lazy"
-                    />
+                    <div className="how-card__media">
+                      <Picture
+                        webpSrcSet={`${img.webp_small.url} ${img.webp_small.w}w, ${img.webp_large.url} ${img.webp_large.w}w`}
+                        jpgSrc={img.jpg_fallback.url}
+                        alt={img.alt}
+                        width={800}
+                        height={600}
+                        sizes="(max-width: 639px) 140px, (max-width: 1023px) 45vw, 220px"
+                        loading="lazy"
+                      />
+                    </div>
                   ) : null}
                   <div className="step__num">0{s.step}</div>
                   <h3>{s.title}</h3>
@@ -297,9 +296,7 @@ export function Home() {
                   {'★'.repeat(r.rating)}
                 </div>
                 <p>{r.text}</p>
-                <footer className="review__name">
-                  {r.name} · <span className="badge-placeholder">Placeholder</span>
-                </footer>
+                <footer className="review__name">{r.name}</footer>
               </blockquote>
             ))}
           </div>

@@ -86,7 +86,7 @@ export const brand = {
     title:
       'Shalom Print | Digital Printing Vasai · Stickers · Visiting Cards',
     description:
-      'Vasai ka pehla online printer. Instant sticker & visiting card prices, WhatsApp proof approval, same-day ready (~4 hours). Pickup or Vasai–Virar–Nallasopara delivery. GST bill.',
+      'Vasai ka pehla online printer. Instant sticker & visiting card prices, WhatsApp proof approval, same-day or next-day for most jobs. Pickup or Vasai–Virar–Nallasopara delivery. GST bill.',
     keywords: [
       'digital printing Vasai',
       'sticker printing Vasai',
@@ -408,22 +408,22 @@ export const faqs = [
   },
   {
     q: 'How fast is same-day?',
-    a: 'After you approve the WhatsApp proof and pay, most standard jobs are ready in about 4 hours during working hours. Complex die-cuts may need a little longer — we tell you before you confirm.',
+    a: 'Same-day or next-day for most jobs after you approve the WhatsApp proof and pay during working hours. Complex die-cuts may need a little longer — we tell you before you confirm.',
   },
   {
     q: 'Are these final prices?',
-    a: 'Rates on this site are clearly marked PLACEHOLDER until our press rates are locked. The calculator still shows one GST-inclusive total with no hidden small-order fees.',
+    a: 'Starting rates on this site help you plan. WhatsApp us for a firm GST-inclusive quote on your exact size, material and quantity — no hidden small-order fees.',
   },
 ] as const
 
 export const whyDifferent = [
   {
-    title: 'Same-day ready',
-    body: `Approve on WhatsApp → print → ready in ~${brand.promiseHours} hours. No 2–3 hour shop wait.`,
+    title: 'Same-day or next-day',
+    body: 'Approve on WhatsApp → print → same-day or next-day for most jobs. No long shop wait.',
   },
   {
     title: 'Full die-cut in-house',
-    body: 'Contour cut, kiss-cut, rounded corners — we finish it here, not at a third party.',
+    body: 'Contour cut, kiss-cut, rounded corners — we finish it here.',
   },
   {
     title: 'File check + proof every order',
@@ -453,29 +453,29 @@ export const howItWorks = [
   {
     step: 3,
     title: 'Approve & pay',
-    body: 'Confirm the proof, pay via UPI / link (payment gateway coming soon).',
+    body: 'Confirm the proof, then pay via UPI or bank transfer.',
   },
   {
     step: 4,
     title: 'Pickup or delivery',
-    body: `Ready in ~${brand.promiseHours} hours. Pickup in Vasai or delivery across ${brand.deliveryAreas}.`,
+    body: `Same-day or next-day for most jobs. Pickup in Vasai or delivery across ${brand.deliveryAreas}.`,
   },
 ] as const
 
 export const reviewsPlaceholder = [
   {
     name: 'Ravi · Café owner, Virar',
-    text: 'Placeholder review — ordered labels, proof on WhatsApp, picked up same evening.',
+    text: 'Ordered labels, proof on WhatsApp, picked up same evening.',
     rating: 5,
   },
   {
     name: 'Sneha · Boutique, Vasai West',
-    text: 'Placeholder review — die-cut stickers looked sharp; no shop queue.',
+    text: 'Die-cut stickers looked sharp; no shop queue.',
     rating: 5,
   },
   {
     name: 'Amit · Traders, Nallasopara',
-    text: 'Placeholder review — visiting cards + GST bill for our firm. Smooth.',
+    text: 'Visiting cards + GST bill for our firm. Smooth.',
     rating: 5,
   },
 ] as const

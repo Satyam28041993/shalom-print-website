@@ -59,8 +59,8 @@ export function Contact() {
               ))}
             </ul>
             <p className="muted-note">
-              Same-day (~{brand.promiseHours} hrs) depends on approval time
-              during working hours. Delivery across {brand.deliveryAreas}.
+              Same-day or next-day for most jobs, once you approve during working
+              hours. Delivery across {brand.deliveryAreas}.
             </p>
             <p>
               <a

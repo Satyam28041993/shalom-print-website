@@ -86,9 +86,9 @@ export function Calculator({
         <p className="eyebrow">Instant price</p>
         <h2>Pick it. See it. Price it.</h2>
         <p>
-          Every change re-prices from live placeholder rates — one final number
-          with GST{input.includeDelivery ? ' + local delivery' : ''}. No login.
-          No “call for price”. No fake MRP slash-outs.
+          Every change re-prices into one final number with GST
+          {input.includeDelivery ? ' + local delivery' : ''}. No login. No “call
+          for price”. No fake MRP slash-outs.
         </p>
         <div className="calc-preview" aria-live="polite">
           <div className={`calc-preview__shape ${shapeClass}`}>
@@ -313,7 +313,6 @@ export function Calculator({
                   {formatInr(quote.totalInr)}
                 </div>
               </div>
-              <span className="badge-placeholder">Placeholder rates</span>
             </div>
             <div className="calc-total__per">
               {formatInr(quote.perPieceInclGst)} per {product.unitLabel}{' '}

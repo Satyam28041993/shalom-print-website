@@ -281,7 +281,7 @@ export function Order() {
             </button>
             <p className="muted-note" style={{ marginTop: '0.75rem' }}>
               Opens WhatsApp (wa.me/919650744197) with order ID {orderId}, specs
-              &amp; price. Payment gateway not connected yet.
+              &amp; price. Pay via UPI or bank transfer after proof approval.
             </p>
             <div className="order-contacts">
               <h3>Talk to us</h3>
@@ -349,9 +349,8 @@ export function Order() {
               <span>Total</span>
               <span>{formatInr(quote.totalInr)}</span>
             </div>
-            <span className="badge-placeholder">Placeholder rates</span>
             <p className="muted-note" style={{ marginTop: '0.75rem' }}>
-              {brand.gstNote}. Same-day ~{brand.promiseHours} hrs after WhatsApp
+              {brand.gstNote}. Same-day or next-day for most jobs after WhatsApp
               proof approval &amp; payment.
             </p>
 

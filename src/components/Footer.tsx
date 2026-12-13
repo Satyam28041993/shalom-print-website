@@ -106,8 +106,8 @@ export function Footer() {
 
       <div className="wrap footer-meta">
         © {new Date().getFullYear()} {brand.name} · Evershine City, Vasai East ·{' '}
-        {brand.region}. Print rates on this site are marked placeholder until
-        commercial rates are locked. Large sizes available beyond 13×19″ sheets.
+        {brand.region}. Starting rates help you plan — WhatsApp for a firm
+        quote. Large sizes available beyond 13×19″ sheets.
       </div>
     </footer>
   )

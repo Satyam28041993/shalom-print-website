@@ -2505,9 +2505,17 @@ main {
   padding: 0;
   display: grid;
   gap: 1rem;
+  grid-template-columns: 1fr;
 }
 
-@media (min-width: 760px) {
+@media (min-width: 640px) {
+  .how-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.15rem;
+  }
+}
+
+@media (min-width: 1024px) {
   .how-grid {
     grid-template-columns: repeat(4, 1fr);
   }
@@ -2515,27 +2523,74 @@ main {
 
 .how-card {
   display: grid;
-  gap: 0.45rem;
+  grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr);
+  grid-template-areas:
+    'media num'
+    'media title'
+    'media body';
+  column-gap: 0.85rem;
+  row-gap: 0.2rem;
+  align-items: start;
 }
 
-.how-card img {
+.how-card__media {
+  grid-area: media;
   width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
+  max-width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 200px;
+  overflow: hidden;
   border-radius: var(--radius);
   border: 1px solid var(--line);
+  background: var(--mist);
+  align-self: start;
+}
+
+.how-card__media img,
+.how-card__media picture,
+.how-card__media picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+.how-card .step__num {
+  grid-area: num;
+  margin: 0;
 }
 
 .how-card h2,
 .how-card h3 {
+  grid-area: title;
   margin: 0;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
+  line-height: 1.25;
 }
 
 .how-card p {
+  grid-area: body;
   margin: 0;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+@media (min-width: 640px) {
+  .how-card {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'media'
+      'num'
+      'title'
+      'body';
+    gap: 0.45rem;
+  }
+
+  .how-card__media {
+    max-height: none;
+  }
 }
 
 .trade-strip--photo {

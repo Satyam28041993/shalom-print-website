@@ -222,15 +222,24 @@ export function getPageSeo(url: string): { title: string; description: string } 
   }
 }
 
+function normalizePath(url: string): string {
+  if (!url || url === '/') return '/'
+  return url.replace(/\/+$/, '') || '/'
+}
+
 export function getLocalPage(url: string): LocalSeoPage | undefined {
-  return [...areaPages, ...servicePages].find((p) => p.url === url)
+  const clean = normalizePath(url)
+  return [...areaPages, ...servicePages].find(
+    (p) => normalizePath(p.url) === clean,
+  )
 }
 
 export function getGuidePage(urlOrSlug: string): GuidePage | undefined {
   const url = urlOrSlug.startsWith('/')
     ? urlOrSlug
     : `/guide/${urlOrSlug}`
-  return guidePages.find((p) => p.url === url)
+  const clean = normalizePath(url)
+  return guidePages.find((p) => normalizePath(p.url) === clean)
 }
 
 export function allRoutes(): string[] {

@@ -180,9 +180,8 @@ export function ProductLanding({
               <div className="price-box__unit">{item.price.unit}</div>
               {item.price.isPlaceholder ? (
                 <p className="price-box__note">
-                  <span className="badge-placeholder">Placeholder</span>{' '}
-                  Indicative starting price — get the live quote on WhatsApp or
-                  Instant price.
+                  Starting price — get a firm quote on WhatsApp or Instant
+                  price.
                 </p>
               ) : null}
             </div>
@@ -258,7 +257,7 @@ export function ProductLanding({
 
             <ul className="badge-row" aria-label="Order benefits">
               <li>Min order: {item.options.minimumOrder}</li>
-              <li>~{brand.promiseHours}-hour ready</li>
+              <li>Same-day or next-day for most jobs</li>
               <li>Free file check</li>
               <li>{brand.deliveryAreas} delivery</li>
             </ul>
@@ -346,7 +345,9 @@ export function ProductLanding({
         <div className="wrap cta-band__inner">
           <div>
             <h2>Ready to print {item.name}?</h2>
-            <p>Approve on WhatsApp. Ready in ~{brand.promiseHours} hours.</p>
+            <p>
+              Approve on WhatsApp. Same-day or next-day for most jobs.
+            </p>
           </div>
           <a
             className="btn btn-hero-wa"
@@ -362,9 +363,6 @@ export function ProductLanding({
       <div className="sticky-product-bar" aria-label="Quick order">
         <div>
           <strong>{item.price.label}</strong>
-          {item.price.isPlaceholder ? (
-            <span className="badge-placeholder">Placeholder</span>
-          ) : null}
         </div>
         <a
           className="btn btn-hero-wa"

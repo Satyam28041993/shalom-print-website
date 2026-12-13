@@ -35,7 +35,7 @@ const extraFaqs = [
     items: [
       {
         q: 'How fast can I get my order?',
-        a: `About ${brand.promiseHours} hours after proof approval during working hours.`,
+        a: 'Same-day or next-day for most jobs after proof approval during working hours.',
       },
       {
         q: 'Where do you deliver?',
@@ -88,7 +88,7 @@ export function FaqPage() {
           <h1>FAQs</h1>
           <p className="page-lead">
             Ordering, files, delivery in {brand.deliveryAreas}, GST bills and
-            placeholder prices.
+            starting prices.
           </p>
 
           {extraFaqs.map((group) => (

@@ -29,13 +29,14 @@ export function About() {
             <h1>{brand.positioning}</h1>
             <p className="page-lead">
               People wasted 2–3 hours standing at a shop for artwork approval.
-              We flip that — order from home, proof on WhatsApp, ready in ~
-              {brand.promiseHours} hours.
+              We flip that — order from home, proof on WhatsApp, same-day or
+              next-day for most jobs.
             </p>
             <p>
               {brand.name} is a digital sheet-printing shop in Evershine City,
               Vasai East. Upload your file, approve the proof on WhatsApp, pay
-              by UPI, then pick up or get delivery across {brand.deliveryAreas}.
+              via UPI or bank transfer, then pick up or get delivery across{' '}
+              {brand.deliveryAreas}.
             </p>
           </div>
           {aboutImg ? (

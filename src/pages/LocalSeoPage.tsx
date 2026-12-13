@@ -1,6 +1,6 @@
 import { Navigate, useLocation } from 'react-router-dom'
 import { Breadcrumbs } from '../components/Breadcrumbs'
-import { Seo, localBusinessJsonLd } from '../components/Seo'
+import { Seo, canonicalUrl, localBusinessJsonLd } from '../components/Seo'
 import { brand } from '../config/brand'
 import {
   areaPages,
@@ -38,7 +38,7 @@ export function LocalSeoPage() {
       name: `Printing in ${page.area}`,
       provider: { '@type': 'LocalBusiness', name: brand.name },
       areaServed: page.area,
-      url: `${brand.siteUrl}${page.url}`,
+      url: canonicalUrl(page.url),
       description: page.seo.description,
     })
   }

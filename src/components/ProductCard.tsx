@@ -27,9 +27,6 @@ export function ProductCard({
         <p className="product-card__pitch">{product.pitch}</p>
         <div className="product-card__meta">
           <span className="product-card__price">{product.price.label}</span>
-          {product.price.isPlaceholder ? (
-            <span className="badge-placeholder">Placeholder</span>
-          ) : null}
         </div>
         <p className="product-card__note">Min: {product.options.minimumOrder}</p>
         <a className="btn btn-ghost product-card__cta" href={product.url}>

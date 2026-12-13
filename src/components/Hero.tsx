@@ -56,7 +56,7 @@ export function Hero() {
               Line mein khade rehna band. Ghar baithe order karo
             </span>
             <span className="hero__highlight">
-              WhatsApp pe approve, {brand.promiseHours} ghante mein ready.
+              WhatsApp pe approve — same-day ya next-day for most jobs.
             </span>
           </h1>
           <p className="hero__lead">
