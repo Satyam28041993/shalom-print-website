@@ -12,5 +12,7 @@ export default defineConfig({
     host: '0.0.0.0',
     port: 4173,
     strictPort: true,
+    // Temporary preview tunnels (trycloudflare / localtunnel) — not a custom domain
+    allowedHosts: true,
   },
 })
