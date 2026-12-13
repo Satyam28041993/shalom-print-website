@@ -23,6 +23,7 @@ export function Header() {
           <a href="/#calculator">Instant price</a>
           <a href="/#products">Products</a>
           <a href="/#how">How it works</a>
+          <a href="/#contact">Contact</a>
           <a href="/#faq">FAQ</a>
           <a
             className="btn btn-wa"
@@ -61,6 +62,9 @@ export function Header() {
         </a>
         <a href="/#how" onClick={() => setOpen(false)}>
           How it works
+        </a>
+        <a href="/#contact" onClick={() => setOpen(false)}>
+          Contact
         </a>
         <a href="/#faq" onClick={() => setOpen(false)}>
           FAQ

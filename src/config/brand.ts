@@ -13,41 +13,54 @@ export const brand = {
   /** Live production origin — used for canonical, OG, sitemap, JSON-LD */
   siteUrl: 'https://shalomprint.printsahaj.com',
   logoPath: '/logo.jpg',
+  ogImagePath: '/og-image.jpg',
   city: 'Vasai',
   region: 'Vasai–Virar–Nallasopara',
   nearCity: 'Mumbai',
 
-  phoneDisplay: '+91 90000 00000',
-  phoneE164: '919000000000',
-  whatsappE164: '919000000000',
+  /** Primary line for schema / single-number spots (Satyam — also WhatsApp) */
+  phoneDisplay: '+91 96507 44197',
+  phoneE164: '919650744197',
+  /** All WhatsApp buttons + order deep links */
+  whatsappE164: '919650744197',
 
-  email: 'hello@shalomprint.example',
-  addressLines: [
-    'Shop No. __, Near ___ Circle',
-    'Vasai West, Palghar – 401202',
-    'Maharashtra (placeholder address)',
+  contacts: [
+    {
+      name: 'Kamlesh Gupta',
+      phoneDisplay: '+91 72191 28867',
+      phoneE164: '917219128867',
+    },
+    {
+      name: 'Satyam Singh',
+      phoneDisplay: '+91 96507 44197',
+      phoneE164: '919650744197',
+    },
   ],
-  /** Structured address fields for LocalBusiness JSON-LD (placeholders) */
+
+  addressLines: [
+    'Evershine City, Vasai East',
+    'Palghar, Maharashtra, India 401208',
+  ],
+  /** Structured address for LocalBusiness JSON-LD */
   address: {
-    streetAddress: 'Shop No. __, Near ___ Circle',
-    addressLocality: 'Vasai West',
+    streetAddress: 'Evershine City, Vasai East',
+    addressLocality: 'Vasai',
     addressRegion: 'Maharashtra',
-    postalCode: '401202',
+    postalCode: '401208',
     addressCountry: 'IN',
   },
   geo: {
-    /** Approximate Vasai West placeholders — swap when pin is final */
-    latitude: 19.3919,
-    longitude: 72.8397,
+    /** Approximate Evershine City, Vasai East */
+    latitude: 19.4066,
+    longitude: 72.8644,
   },
-  mapEmbedUrl: '',
-  mapPlaceholderNote: 'Google Maps pin coming soon',
+  mapsUrl:
+    'https://www.google.com/maps/search/?api=1&query=Evershine+City%2C+Vasai+East%2C+Palghar%2C+Maharashtra+401208',
 
   hours: [
     { days: 'Mon – Sat', time: '10:00 AM – 8:00 PM' },
     { days: 'Sunday', time: '11:00 AM – 5:00 PM' },
   ],
-  /** OpeningHoursSpecification-style placeholders for JSON-LD */
   openingHoursSpec: [
     {
       dayOfWeek: [

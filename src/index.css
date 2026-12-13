@@ -1028,17 +1028,56 @@ p {
   color: var(--white);
 }
 
-.map-placeholder {
-  margin-top: 0.75rem;
-  border: 1px dashed rgba(255, 255, 255, 0.28);
-  border-radius: var(--radius);
-  min-height: 140px;
+.contacts-block {
+  margin-top: 0.9rem;
+}
+
+.contacts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
   display: grid;
-  place-items: center;
-  text-align: center;
-  color: rgba(255, 255, 255, 0.65);
-  padding: 1rem;
-  background: rgba(255, 255, 255, 0.04);
+  gap: 0.55rem;
+}
+
+.contacts-list__name {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.contacts-list__phone {
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.contacts-list__phone:hover {
+  text-decoration: underline;
+}
+
+.contacts-wa {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+}
+
+.contacts-wa a {
+  font-weight: 700;
+}
+
+.site-footer .contacts-list__phone {
+  color: var(--white);
+}
+
+.order-contacts {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.order-contacts h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .faq details {

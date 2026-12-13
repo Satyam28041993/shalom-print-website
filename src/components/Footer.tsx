@@ -1,9 +1,9 @@
 import { brand, faqs } from '../config/brand'
-import { whatsappChatUrl } from '../utils/whatsapp'
+import { Contacts } from './Contacts'
 
 export function Footer() {
   return (
-    <footer className="site-footer" id="faq">
+    <footer className="site-footer" id="contact">
       <div className="wrap footer-grid">
         <div>
           <p className="eyebrow" style={{ color: 'var(--yellow)' }}>
@@ -16,27 +16,21 @@ export function Footer() {
               <div key={line}>{line}</div>
             ))}
           </address>
-          <p style={{ marginTop: '0.75rem' }}>
-            <a href={`tel:+${brand.phoneE164}`}>{brand.phoneDisplay}</a>
-            <br />
+          <Contacts tone="dark" />
+          <p style={{ marginTop: '0.85rem' }}>
             <a
-              href={whatsappChatUrl()}
+              className="btn btn-secondary"
+              style={{ minHeight: 42, padding: '0.45rem 0.95rem' }}
+              href={brand.mapsUrl}
               target="_blank"
               rel="noreferrer"
             >
-              WhatsApp chat
+              Open in Google Maps
             </a>
           </p>
-          <div className="map-placeholder" role="img" aria-label="Map placeholder">
-            Map placeholder
-            <br />
-            <span style={{ fontSize: '0.85rem' }}>
-              {brand.mapPlaceholderNote}
-            </span>
-          </div>
         </div>
 
-        <div>
+        <div id="hours">
           <h3>Hours</h3>
           <ul style={{ listStyle: 'none', padding: 0, margin: '0.5rem 0 0' }}>
             {brand.hours.map((h) => (
@@ -47,13 +41,16 @@ export function Footer() {
               </li>
             ))}
           </ul>
-          <p className="muted-note" style={{ color: 'rgba(255,255,255,0.55)', marginTop: '1rem' }}>
+          <p
+            className="muted-note"
+            style={{ color: 'rgba(255,255,255,0.55)', marginTop: '1rem' }}
+          >
             Same-day (~{brand.promiseHours} hrs) depends on approval time during
             working hours.
           </p>
         </div>
 
-        <div className="faq">
+        <div className="faq" id="faq">
           <h3>FAQs</h3>
           {faqs.map((item) => (
             <details key={item.q}>
@@ -65,9 +62,9 @@ export function Footer() {
       </div>
 
       <div className="wrap footer-meta">
-        © {new Date().getFullYear()} {brand.name} · {brand.city}, near{' '}
-        {brand.nearCity}. Brand name / rates are working placeholders — swap in{' '}
-        <code>src/config/brand.ts</code>.
+        © {new Date().getFullYear()} {brand.name} · Evershine City, Vasai East ·{' '}
+        {brand.region}. Print rates on this site are marked placeholder until
+        commercial rates are locked.
       </div>
     </footer>
   )

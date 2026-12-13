@@ -14,10 +14,9 @@ export function JsonLd() {
       alternateName: `${brand.name} ${brand.city}`,
       description: brand.seo.description,
       url: `${brand.siteUrl}/`,
-      image: `${brand.siteUrl}${brand.logoPath}`,
+      image: `${brand.siteUrl}${brand.ogImagePath}`,
       logo: `${brand.siteUrl}${brand.logoPath}`,
       telephone: `+${brand.phoneE164}`,
-      email: brand.email,
       priceRange: '₹',
       address: {
         '@type': 'PostalAddress',

@@ -1,6 +1,7 @@
 import { useMemo, useState, type FormEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Calculator } from '../components/Calculator'
+import { Contacts } from '../components/Contacts'
 import { brand, laminations, materials, products, shapes } from '../config/brand'
 import {
   calculateQuote,
@@ -275,9 +276,16 @@ export function Order() {
               Send order on WhatsApp
             </button>
             <p className="muted-note" style={{ marginTop: '0.75rem' }}>
-              Opens wa.me with order ID {orderId}, specs &amp; price. Payment
-              gateway not connected yet.
+              Opens WhatsApp (wa.me/919650744197) with order ID {orderId}, specs
+              &amp; price. Payment gateway not connected yet.
             </p>
+            <div className="order-contacts">
+              <h3>Talk to us</h3>
+              <p className="muted-note" style={{ marginTop: 0 }}>
+                {brand.addressLines.join(', ')}
+              </p>
+              <Contacts tone="light" />
+            </div>
             <p style={{ marginTop: '1rem' }}>
               <Link to="/#calculator">← Back to calculator</Link>
             </p>
