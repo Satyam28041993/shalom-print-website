@@ -1,25 +1,31 @@
 # Shalom Print — Apache / LiteSpeed (Hostinger shared hosting)
-# SPA fallback + HTTPS. Extract dist contents into the subdomain document root.
+# Prerendered multi-page site + SPA fallback. Extract dist into docroot.
 
 Options -MultiViews
+DirectoryIndex index.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Force HTTPS (works behind Hostinger / typical shared hosting)
+  # Force HTTPS
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-  # Serve existing files/directories as-is
-  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  # Serve existing files as-is
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  # Serve existing directories (prerendered /products/foo/) as-is
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  # Client-side routes (/order, etc.) → index.html
-  RewriteRule ^ index.html [L]
+  # Unknown paths → 404 document (status via ErrorDocument)
+  RewriteRule ^ - [R=404,L]
 </IfModule>
 
-# Reasonable caching for hashed Vite assets
+ErrorDocument 404 /404/index.html
+
 <IfModule mod_headers.c>
   <FilesMatch "\.(js|css|woff2?|svg|png|jpg|jpeg|webp|gif|ico)$">
     Header set Cache-Control "public, max-age=31536000, immutable"

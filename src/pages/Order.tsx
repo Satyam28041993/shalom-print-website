@@ -2,7 +2,9 @@ import { useMemo, useState, type FormEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Calculator } from '../components/Calculator'
 import { Contacts } from '../components/Contacts'
+import { Seo } from '../components/Seo'
 import { brand, laminations, materials, products, shapes } from '../config/brand'
+import { getPageSeo } from '../data/catalog'
 import {
   calculateQuote,
   defaultQuoteInput,
@@ -28,6 +30,7 @@ export function Order() {
   const [fileName, setFileName] = useState<string | undefined>()
   const [orderId] = useState(() => makeOrderId())
   const [error, setError] = useState<string | null>(null)
+  const seo = getPageSeo('/order')
 
   const quote = useMemo(() => calculateQuote(input), [input])
   const product = products.find((p) => p.id === input.productId)!
@@ -58,6 +61,7 @@ export function Order() {
 
   return (
     <div className="order-page">
+      <Seo title={seo.title} description={seo.description} path="/order" />
       <div className="wrap">
         <p className="eyebrow">Order</p>
         <h1>Send order on WhatsApp</h1>

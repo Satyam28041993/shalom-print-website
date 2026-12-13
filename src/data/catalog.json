@@ -1,0 +1,3846 @@
+{
+  "meta": {
+    "brand": "Shalom Print",
+    "site": "https://shalomprint.printsahaj.com",
+    "generatedAt": "2026-12-13T09:39:03.132Z",
+    "tagline": "Vasai ka pehla online printer",
+    "imageBase": "/img/",
+    "specUrl": "/img/products_spec.json",
+    "priceRule": "All prices are placeholders ('from ₹X*' or existing placeholder values). Do not present as final.",
+    "contacts": {
+      "kamlesh": "+91 72191 28867",
+      "satyam": "+91 96507 44197",
+      "whatsapp": "https://wa.me/919650744197",
+      "address": "Evershine City, Vasai East, Palghar, Maharashtra, India 401208",
+      "hours": {
+        "Mon–Sat": "10:00 AM – 8:00 PM",
+        "Sunday": "11:00 AM – 5:00 PM"
+      }
+    },
+    "imageNotes": "All photos are AI-generated. Main images 1200w WebP (q~78), 600w WebP, 1200w JPG fallback; -thumb-400 is a 1:1 crop. Source resolution was 1152px so 1200 is a slight upscale. how-* are 1024/512 square, trade-band 1280/640. Each file ≤150 KB.",
+    "urlPattern": {
+      "products": "/products",
+      "category": "/products/category/:categorySlug (or /products?category=:slug)",
+      "product": "/products/:slug",
+      "static": [
+        "/about",
+        "/how-it-works",
+        "/faq",
+        "/contact",
+        "/instant-price",
+        "/order (existing)"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "slug": "stickers-labels",
+      "name": "Stickers & Labels",
+      "blurb": "Sheet stickers, die-cuts, product labels and hang tags.",
+      "thumb": {
+        "url": "/img/sheet-stickers-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 30052
+      },
+      "products": [
+        "sheet-stickers",
+        "die-cut-stickers",
+        "product-labels",
+        "hang-tags"
+      ],
+      "url": "/products/category/stickers-labels",
+      "filterUrl": "/products?category=stickers-labels",
+      "seo": {
+        "title": "Stickers & Labels Printing in Vasai | Shalom Print",
+        "description": "Sheet stickers, die-cuts, product labels and hang tags. Print online in Vasai, approve proof on WhatsApp, ready in about 4 hours."
+      }
+    },
+    {
+      "slug": "cards-stationery",
+      "name": "Cards & Stationery",
+      "blurb": "Visiting cards, letterheads and envelopes.",
+      "thumb": {
+        "url": "/img/visiting-cards-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 11182
+      },
+      "products": [
+        "visiting-cards",
+        "letterheads",
+        "envelopes"
+      ],
+      "url": "/products/category/cards-stationery",
+      "filterUrl": "/products?category=cards-stationery",
+      "seo": {
+        "title": "Cards & Stationery Printing in Vasai | Shalom Print",
+        "description": "Visiting cards, letterheads and envelopes. Print online in Vasai, approve proof on WhatsApp, ready in about 4 hours."
+      }
+    },
+    {
+      "slug": "marketing-print",
+      "name": "Flyers & Marketing",
+      "blurb": "Flyers, brochures, posters and menu cards.",
+      "thumb": {
+        "url": "/img/flyers-pamphlets-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 26070
+      },
+      "products": [
+        "flyers-pamphlets",
+        "brochures",
+        "posters",
+        "menu-cards"
+      ],
+      "url": "/products/category/marketing-print",
+      "filterUrl": "/products?category=marketing-print",
+      "seo": {
+        "title": "Flyers & Marketing Printing in Vasai | Shalom Print",
+        "description": "Flyers, brochures, posters and menu cards. Print online in Vasai, approve proof on WhatsApp, ready in about 4 hours."
+      }
+    },
+    {
+      "slug": "invitations-events",
+      "name": "Invitations & Events",
+      "blurb": "Invitation cards, ID cards and certificates.",
+      "thumb": {
+        "url": "/img/invitation-cards-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 35076
+      },
+      "products": [
+        "invitation-cards",
+        "id-cards",
+        "certificates"
+      ],
+      "url": "/products/category/invitations-events",
+      "filterUrl": "/products?category=invitations-events",
+      "seo": {
+        "title": "Invitations & Events Printing in Vasai | Shalom Print",
+        "description": "Invitation cards, ID cards and certificates. Print online in Vasai, approve proof on WhatsApp, ready in about 4 hours."
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "sheet-stickers",
+      "url": "/products/sheet-stickers",
+      "name": "Sheet stickers (12×18)",
+      "category": "stickers-labels",
+      "categoryName": "Stickers & Labels",
+      "pitch": "Full 12×18 sheets of stickers — cut yourself or we cut.",
+      "shortDescription": "Print a full 12×18\" sheet with many designs or repeats of one design. Pick chromo, vinyl or synthetic, add matte, gloss or velvet lamination, and choose if you want it uncut, kiss-cut into single stickers, or fully cut. Good for resellers, cafés, schools and event kits.",
+      "options": {
+        "sizes": [
+          "12×18\" full sheet",
+          "A3 (on request)",
+          "A4 (on request)"
+        ],
+        "materials": [
+          "Chromo paper (budget, indoor)",
+          "Vinyl (outdoor, tough)",
+          "Synthetic (durable, waterproof feel)"
+        ],
+        "finishes": [
+          "No lamination",
+          "Matte",
+          "Gloss",
+          "Velvet (soft-touch)"
+        ],
+        "quantities": [
+          "1 sheet",
+          "5",
+          "10",
+          "25",
+          "50",
+          "100 sheets",
+          "Custom"
+        ],
+        "minimumOrder": "1 sheet"
+      },
+      "price": {
+        "label": "from ₹17/sheet*",
+        "isPlaceholder": true,
+        "unit": "per sheet",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": "/order?product=sheet-sticker",
+      "features": [
+        "Starts from just 1 sheet — no 500-piece trap",
+        "Chromo, vinyl or synthetic material",
+        "Matte / gloss / velvet lamination",
+        "Kiss-cut or full-cut done in-house",
+        "Free file check + WhatsApp proof",
+        "Ready in about 4 hours"
+      ],
+      "useCases": [
+        "Reseller and wholesale sticker packs",
+        "Café and shop promo sheets",
+        "School and tuition class rewards",
+        "Planner, journal and stationery stickers",
+        "Event and wedding return-gift stickers"
+      ],
+      "fileGuidelines": [
+        "Set artboard to 12×18\" (or tell us the sheet size).",
+        "Leave 3 mm gap between stickers for clean cutting.",
+        "Add 3 mm bleed beyond each cut line.",
+        "Best: print-ready PDF, CMYK, 300 dpi. AI, CDR, PNG, JPG also accepted.",
+        "Send the cut line as a separate layer or spot colour if you want a custom cut."
+      ],
+      "faqs": [
+        {
+          "q": "What is the minimum order?",
+          "a": "1 sheet. Yes, even one sheet is fine."
+        },
+        {
+          "q": "Can you cut the stickers for me?",
+          "a": "Yes. Choose uncut, kiss-cut (sticker cut, backing intact) or full cut. Cutting is done in-house."
+        },
+        {
+          "q": "Which material should I pick?",
+          "a": "Chromo for indoor, budget use. Vinyl for outdoor or daily use. Synthetic if it may get wet or rubbed."
+        },
+        {
+          "q": "Will the colours match my screen?",
+          "a": "Close, but screens are brighter than print. Send us the file and we share a proof on WhatsApp before printing."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "Standard jobs are ready in about 4 hours after you approve the proof, during working hours."
+        }
+      ],
+      "relatedProducts": [
+        "die-cut-stickers",
+        "product-labels",
+        "hang-tags",
+        "posters"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Sheet stickers Printing in Vasai | Shalom Print",
+        "description": "Print 12×18 sticker sheets in Vasai. Chromo, vinyl or synthetic, matte/gloss/velvet. From 1 sheet. Proof on WhatsApp, ready in ~4 hrs."
+      },
+      "images": [
+        {
+          "key": "sheet-stickers-1",
+          "alt": "Stack of colourful printed sticker sheets on a wooden desk with scissors",
+          "webp_large": {
+            "url": "/img/sheet-stickers-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 121646
+          },
+          "webp_small": {
+            "url": "/img/sheet-stickers-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 46992
+          },
+          "jpg_fallback": {
+            "url": "/img/sheet-stickers-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 149378
+          },
+          "thumb_400": {
+            "url": "/img/sheet-stickers-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 30052
+          }
+        },
+        {
+          "key": "sheet-stickers-2",
+          "alt": "Hands peeling a kiss-cut sticker from a sheet onto a notebook",
+          "webp_large": {
+            "url": "/img/sheet-stickers-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 73256
+          },
+          "webp_small": {
+            "url": "/img/sheet-stickers-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 27092
+          },
+          "jpg_fallback": {
+            "url": "/img/sheet-stickers-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 138001
+          }
+        },
+        {
+          "key": "sheet-stickers-3",
+          "alt": "Flat-lay of three themed sticker sheets with ruler and cutting mat",
+          "webp_large": {
+            "url": "/img/sheet-stickers-3-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 105148
+          },
+          "webp_small": {
+            "url": "/img/sheet-stickers-3-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 38238
+          },
+          "jpg_fallback": {
+            "url": "/img/sheet-stickers-3-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 148073
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/sheet-stickers-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 30052
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Sheet%20stickers%20(12%C3%9718).",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "die-cut-stickers",
+      "url": "/products/die-cut-stickers",
+      "name": "Die-cut stickers",
+      "category": "stickers-labels",
+      "categoryName": "Stickers & Labels",
+      "pitch": "Any shape, cut clean around your design.",
+      "shortDescription": "Stickers cut exactly around your logo or artwork — circle, star, mascot or any custom contour. Choose kiss-cut (on a backing sheet) or full die-cut. Vinyl with matte, gloss or velvet lamination for a tough, sharp finish.",
+      "options": {
+        "sizes": [
+          "1×1\"",
+          "1.5×1.5\"",
+          "2×2\"",
+          "2×3\"",
+          "3×3\"",
+          "4×4\"",
+          "Custom size"
+        ],
+        "materials": [
+          "Chromo paper",
+          "Vinyl",
+          "Synthetic"
+        ],
+        "finishes": [
+          "No lamination",
+          "Matte",
+          "Gloss",
+          "Velvet"
+        ],
+        "quantities": [
+          "20",
+          "50",
+          "100",
+          "250",
+          "500",
+          "1000",
+          "Custom"
+        ],
+        "minimumOrder": "20 pcs"
+      },
+      "price": {
+        "label": "from ₹2.40/pc*",
+        "isPlaceholder": true,
+        "unit": "per sticker",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": "/order?product=diecut-sticker",
+      "features": [
+        "Any shape: circle, square, rounded, custom contour",
+        "Kiss-cut or full die-cut in-house",
+        "Waterproof, scratch-resistant vinyl options",
+        "Matte, gloss or velvet laminate",
+        "Price shown up front: rounded corners +20%, custom die-cut +15%",
+        "Min just 20 pieces"
+      ],
+      "useCases": [
+        "Brand and logo stickers for packaging",
+        "Laptop, bottle and helmet stickers",
+        "Event and giveaway stickers",
+        "Shop window and counter stickers",
+        "Merch and fan stickers"
+      ],
+      "fileGuidelines": [
+        "Send vector art (AI, CDR, PDF) for logos if possible.",
+        "Add a 3 mm bleed around the shape.",
+        "For custom cut, send the cut line on a separate layer.",
+        "Use minimum 300 dpi if the design has photos.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "What is the difference between kiss-cut and die-cut?",
+          "a": "Kiss-cut cuts only the sticker and leaves the backing sheet whole. Die-cut cuts through everything, so each sticker is separate."
+        },
+        {
+          "q": "Are they waterproof?",
+          "a": "Vinyl and synthetic with lamination handle water and daily use well. Chromo paper is for dry, indoor use."
+        },
+        {
+          "q": "Is there a minimum order?",
+          "a": "20 pieces per design."
+        },
+        {
+          "q": "Can I get a custom shape?",
+          "a": "Yes. Send your logo and we make the contour cut. Custom die-cut is +15% and shown in the price."
+        },
+        {
+          "q": "Can it stick outdoors?",
+          "a": "Vinyl with lamination is good for most outdoor uses. Tell us where you will stick it and we guide you."
+        }
+      ],
+      "relatedProducts": [
+        "sheet-stickers",
+        "product-labels",
+        "hang-tags",
+        "visiting-cards"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Die-cut stickers Printing in Vasai | Shalom Print",
+        "description": "Custom die-cut and kiss-cut stickers in Vasai. Any shape, vinyl, matte/gloss/velvet. From 20 pcs. Free proof on WhatsApp."
+      },
+      "images": [
+        {
+          "key": "die-cut-stickers-1",
+          "alt": "Pile of vinyl die-cut stickers in different shapes with one peeling off",
+          "webp_large": {
+            "url": "/img/die-cut-stickers-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 94402
+          },
+          "webp_small": {
+            "url": "/img/die-cut-stickers-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 38974
+          },
+          "jpg_fallback": {
+            "url": "/img/die-cut-stickers-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 144447
+          },
+          "thumb_400": {
+            "url": "/img/die-cut-stickers-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 25046
+          }
+        },
+        {
+          "key": "die-cut-stickers-2",
+          "alt": "Die-cut stickers on a steel water bottle and laptop",
+          "webp_large": {
+            "url": "/img/die-cut-stickers-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 62738
+          },
+          "webp_small": {
+            "url": "/img/die-cut-stickers-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 25530
+          },
+          "jpg_fallback": {
+            "url": "/img/die-cut-stickers-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 127601
+          }
+        },
+        {
+          "key": "die-cut-stickers-3",
+          "alt": "Hand holding a freshly cut round sticker beside a cutting machine",
+          "webp_large": {
+            "url": "/img/die-cut-stickers-3-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 55194
+          },
+          "webp_small": {
+            "url": "/img/die-cut-stickers-3-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 22658
+          },
+          "jpg_fallback": {
+            "url": "/img/die-cut-stickers-3-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 112874
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/die-cut-stickers-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 25046
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Die-cut%20stickers.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "product-labels",
+      "url": "/products/product-labels",
+      "name": "Product labels",
+      "category": "stickers-labels",
+      "categoryName": "Stickers & Labels",
+      "pitch": "Bottle, jar and pack labels that look shop-ready.",
+      "shortDescription": "Printed labels for jars, bottles, boxes and parcels. Cut in your shape and size, available in waterproof vinyl and synthetic for oil, water and fridge use. Good for home businesses, cafés, cosmetics and small brands. Supplied as sheet-style cut labels (not on a machine roll).",
+      "options": {
+        "sizes": [
+          "1×1\"",
+          "2×1\"",
+          "2×2\"",
+          "3×2\"",
+          "3×3\"",
+          "4×3\"",
+          "Custom size"
+        ],
+        "materials": [
+          "Chromo paper",
+          "Vinyl (waterproof)",
+          "Synthetic (oil / water resistant)"
+        ],
+        "finishes": [
+          "Matte",
+          "Gloss",
+          "Velvet",
+          "No lamination"
+        ],
+        "quantities": [
+          "50",
+          "100",
+          "250",
+          "500",
+          "1000",
+          "Custom"
+        ],
+        "minimumOrder": "50 pcs"
+      },
+      "price": {
+        "label": "from ₹1.80/pc*",
+        "isPlaceholder": true,
+        "unit": "per label",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": "/order?product=product-label",
+      "features": [
+        "Waterproof options for bottles and jars",
+        "Rectangle, round, oval or custom shapes",
+        "Cut in-house — no third party delay",
+        "Small batches from 50 pcs",
+        "Multiple flavours/variants in one order",
+        "Free proof on WhatsApp"
+      ],
+      "useCases": [
+        "Pickle, masala and homemade food jars",
+        "Cosmetic and herbal oil bottles",
+        "Café and bakery packaging",
+        "Courier and parcel boxes",
+        "Candle and gift products"
+      ],
+      "fileGuidelines": [
+        "Give exact label size and number of variants.",
+        "Keep text 2–3 mm inside the edge.",
+        "Use 300 dpi and CMYK for food-safe colour accuracy.",
+        "For FSSAI or batch details, add them in the design before sending.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "Are the labels waterproof?",
+          "a": "Vinyl and synthetic labels with lamination are water and oil resistant. Chromo paper is only for dry use."
+        },
+        {
+          "q": "Can I order different flavours in one go?",
+          "a": "Yes. Send one file with all variants and the quantity for each."
+        },
+        {
+          "q": "Do you print on a roll?",
+          "a": "We supply cut labels on sheets. If you need machine rolls, tell us and we will check."
+        },
+        {
+          "q": "What is the minimum quantity?",
+          "a": "50 pieces."
+        },
+        {
+          "q": "Can you add batch number or price?",
+          "a": "Yes, send the text for each variant and we place it in the layout."
+        }
+      ],
+      "relatedProducts": [
+        "die-cut-stickers",
+        "sheet-stickers",
+        "hang-tags",
+        "flyers-pamphlets"
+      ],
+      "needsShopConfirmation": "Roll-style (machine roll) labels: confirm if the shop can supply them.",
+      "seo": {
+        "title": "Product labels Printing in Vasai | Shalom Print",
+        "description": "Waterproof product labels for jars, bottles and boxes in Vasai. Custom shapes, vinyl/synthetic, from 50 pcs. Proof on WhatsApp."
+      },
+      "images": [
+        {
+          "key": "product-labels-1",
+          "alt": "Glass jars of pickle with printed wrap-around labels",
+          "webp_large": {
+            "url": "/img/product-labels-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 95436
+          },
+          "webp_small": {
+            "url": "/img/product-labels-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 33908
+          },
+          "jpg_fallback": {
+            "url": "/img/product-labels-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 136685
+          },
+          "thumb_400": {
+            "url": "/img/product-labels-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 23148
+          }
+        },
+        {
+          "key": "product-labels-2",
+          "alt": "Rows of herbal oil bottles and cream jars with clean labels",
+          "webp_large": {
+            "url": "/img/product-labels-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 58120
+          },
+          "webp_small": {
+            "url": "/img/product-labels-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 24358
+          },
+          "jpg_fallback": {
+            "url": "/img/product-labels-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 115630
+          }
+        },
+        {
+          "key": "product-labels-3",
+          "alt": "Hand sticking a label on a courier box",
+          "webp_large": {
+            "url": "/img/product-labels-3-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 48048
+          },
+          "webp_small": {
+            "url": "/img/product-labels-3-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 17252
+          },
+          "jpg_fallback": {
+            "url": "/img/product-labels-3-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 106467
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/product-labels-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 23148
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Product%20labels.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "hang-tags",
+      "url": "/products/hang-tags",
+      "name": "Hang tags",
+      "category": "stickers-labels",
+      "categoryName": "Stickers & Labels",
+      "pitch": "Neat card tags for clothes, candles and gifts.",
+      "shortDescription": "Printed card tags with a punched hole, ready for a string. Pick white or kraft card, standard shapes or custom die-cut. Perfect for boutiques, gift sellers and home brands.",
+      "options": {
+        "sizes": [
+          "1.5×3\"",
+          "2×3.5\"",
+          "2×4\"",
+          "Round 2\"",
+          "Custom"
+        ],
+        "materials": [
+          "300 GSM art card",
+          "350 GSM art card",
+          "Kraft card"
+        ],
+        "finishes": [
+          "Matte lamination",
+          "Gloss lamination",
+          "Velvet",
+          "No lamination"
+        ],
+        "quantities": [
+          "50",
+          "100",
+          "250",
+          "500",
+          "1000"
+        ],
+        "minimumOrder": "50 pcs"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per tag",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Hole punching included on request",
+        "Both sides printing",
+        "Kraft and white card options",
+        "Custom shape cutting",
+        "Strings can be added (ask us)",
+        "Matches your labels and stickers"
+      ],
+      "useCases": [
+        "Boutique and garment tags",
+        "Handmade candle and soap tags",
+        "Gift hampers and return gifts",
+        "Jewellery and accessory cards",
+        "Price and care tags"
+      ],
+      "fileGuidelines": [
+        "Mark hole position in the file.",
+        "Best: print-ready PDF, CMYK, 300 dpi. AI, CDR, PNG, JPG also accepted.",
+        "Keep important text 3 mm inside the edge (safe area).",
+        "Add 3 mm bleed on all sides if the design touches the edge.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "Do the tags come with string?",
+          "a": "Printing and punching is standard. String can be added — ask us on WhatsApp."
+        },
+        {
+          "q": "Can you print both sides?",
+          "a": "Yes, single or both sides."
+        },
+        {
+          "q": "Can you make a custom shape?",
+          "a": "Yes, with custom die-cut. We show the extra cost before you confirm."
+        },
+        {
+          "q": "Which card should I choose?",
+          "a": "300–350 GSM white for a clean look, kraft for a natural look."
+        },
+        {
+          "q": "Minimum order?",
+          "a": "50 pieces."
+        }
+      ],
+      "relatedProducts": [
+        "product-labels",
+        "die-cut-stickers",
+        "visiting-cards",
+        "envelopes"
+      ],
+      "needsShopConfirmation": "Confirm string/eyelet supply and final min qty.",
+      "seo": {
+        "title": "Hang tags Printing in Vasai | Shalom Print",
+        "description": "Custom hang tags in Vasai: white or kraft card, hole punching, custom shapes. From 50 pcs. Proof on WhatsApp, ready in ~4 hrs."
+      },
+      "images": [
+        {
+          "key": "hang-tags-1",
+          "alt": "Kraft hang tags tied with twine on folded clothes and a candle",
+          "webp_large": {
+            "url": "/img/hang-tags-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 86350
+          },
+          "webp_small": {
+            "url": "/img/hang-tags-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 30000
+          },
+          "jpg_fallback": {
+            "url": "/img/hang-tags-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 149853
+          },
+          "thumb_400": {
+            "url": "/img/hang-tags-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 18294
+          }
+        },
+        {
+          "key": "hang-tags-2",
+          "alt": "Assorted hang tags in kraft and white card on linen",
+          "webp_large": {
+            "url": "/img/hang-tags-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 149568
+          },
+          "webp_small": {
+            "url": "/img/hang-tags-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 55602
+          },
+          "jpg_fallback": {
+            "url": "/img/hang-tags-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 149115
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/hang-tags-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 18294
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Hang%20tags.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "visiting-cards",
+      "url": "/products/visiting-cards",
+      "name": "Visiting cards",
+      "category": "cards-stationery",
+      "categoryName": "Cards & Stationery",
+      "pitch": "300 GSM cards that feel premium, ready same day.",
+      "shortDescription": "Standard 3.5×2\" visiting cards on thick 300 GSM board, single or both sides, with matte, gloss or velvet lamination. Add rounded corners if you want a softer look.",
+      "options": {
+        "sizes": [
+          "3.5×2\" (standard)",
+          "3.5×2\" rounded corners",
+          "Square 2.5×2.5\" (on request)"
+        ],
+        "materials": [
+          "300 GSM art card",
+          "350 GSM art card",
+          "Textured card (on request)"
+        ],
+        "finishes": [
+          "Matte",
+          "Gloss",
+          "Velvet (soft-touch)",
+          "No lamination"
+        ],
+        "quantities": [
+          "100",
+          "200",
+          "500",
+          "1000"
+        ],
+        "minimumOrder": "100 pcs"
+      },
+      "price": {
+        "label": "from ₹180 / 100*",
+        "isPlaceholder": true,
+        "unit": "per 100 cards",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": "/order?product=visiting-card",
+      "features": [
+        "300 GSM thick card",
+        "Single or both sides",
+        "Matte, gloss or velvet lamination",
+        "Rounded corners option (+20%)",
+        "Free design tweak for simple layouts",
+        "GST invoice on every order"
+      ],
+      "useCases": [
+        "Shop owners and traders",
+        "Real-estate and insurance agents",
+        "Doctors, clinics and freelancers",
+        "Startups and agencies",
+        "Salon, café and service businesses"
+      ],
+      "fileGuidelines": [
+        "Final trim size 3.5×2\" — set artboard 3.7×2.2\" (includes 3 mm bleed).",
+        "Keep text 3 mm inside the trim edge.",
+        "Use CMYK, minimum 300 dpi.",
+        "Convert fonts to outlines in PDF/AI/CDR.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "What is the minimum quantity?",
+          "a": "100 cards."
+        },
+        {
+          "q": "Which lamination is best?",
+          "a": "Matte for a clean look, gloss for bright colours, velvet for a premium soft feel."
+        },
+        {
+          "q": "Can you design my card?",
+          "a": "We can tweak simple layouts. For a new design, send your details and logo."
+        },
+        {
+          "q": "Do you give a GST bill?",
+          "a": "Yes, a GST invoice on every paid order."
+        },
+        {
+          "q": "How fast can I get them?",
+          "a": "About 4 hours after proof approval during working hours."
+        }
+      ],
+      "relatedProducts": [
+        "letterheads",
+        "envelopes",
+        "id-cards",
+        "hang-tags"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Visiting cards Printing in Vasai | Shalom Print",
+        "description": "Visiting cards in Vasai: 300 GSM, matte/gloss/velvet, single or both sides. From 100 cards. WhatsApp proof, ready in ~4 hours."
+      },
+      "images": [
+        {
+          "key": "visiting-cards-1",
+          "alt": "Premium matte business cards with S monogram on a dark desk",
+          "webp_large": {
+            "url": "/img/visiting-cards-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 48100
+          },
+          "webp_small": {
+            "url": "/img/visiting-cards-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 17686
+          },
+          "jpg_fallback": {
+            "url": "/img/visiting-cards-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 97477
+          },
+          "thumb_400": {
+            "url": "/img/visiting-cards-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 11182
+          }
+        },
+        {
+          "key": "visiting-cards-2",
+          "alt": "Fan of colourful minimalist business cards on marble",
+          "webp_large": {
+            "url": "/img/visiting-cards-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 37678
+          },
+          "webp_small": {
+            "url": "/img/visiting-cards-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 14930
+          },
+          "jpg_fallback": {
+            "url": "/img/visiting-cards-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 92501
+          }
+        },
+        {
+          "key": "visiting-cards-3",
+          "alt": "Hands exchanging a business card across an office table",
+          "webp_large": {
+            "url": "/img/visiting-cards-3-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 46524
+          },
+          "webp_small": {
+            "url": "/img/visiting-cards-3-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 17542
+          },
+          "jpg_fallback": {
+            "url": "/img/visiting-cards-3-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 101626
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/visiting-cards-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 11182
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Visiting%20cards.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "letterheads",
+      "url": "/products/letterheads",
+      "name": "Letterheads",
+      "category": "cards-stationery",
+      "categoryName": "Cards & Stationery",
+      "pitch": "A4 letterheads that make your letters look official.",
+      "shortDescription": "Printed A4 letterheads for firms, clinics, schools and professionals. Choose 100 GSM bond or 120 GSM paper, full colour or single colour header and footer.",
+      "options": {
+        "sizes": [
+          "A4 (210×297 mm)",
+          "A5",
+          "Legal (on request)"
+        ],
+        "materials": [
+          "100 GSM bond paper",
+          "120 GSM paper",
+          "90 GSM maplitho"
+        ],
+        "finishes": [
+          "Uncoated (writes well with pen)",
+          "Matte coated (on request)"
+        ],
+        "quantities": [
+          "50",
+          "100",
+          "250",
+          "500"
+        ],
+        "minimumOrder": "50 sheets"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per sheet",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Pen-friendly uncoated paper",
+        "Full colour header and footer",
+        "Print on one side",
+        "Matches your visiting cards and envelopes",
+        "Fast reorder from saved file",
+        "GST invoice available"
+      ],
+      "useCases": [
+        "Business and firm letters",
+        "Doctor and clinic prescriptions",
+        "School and institute notices",
+        "Quotations and offer letters",
+        "Government and legal letters"
+      ],
+      "fileGuidelines": [
+        "A4 artboard with 3 mm bleed if colour touches the edge.",
+        "Keep header/footer 8–10 mm from edge for printer safety.",
+        "Leave the middle blank for typing.",
+        "Best: print-ready PDF, CMYK, 300 dpi. AI, CDR, PNG, JPG also accepted.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "Can I write or print on them later?",
+          "a": "Yes. Uncoated paper takes pen and office printer ink well."
+        },
+        {
+          "q": "Which paper is best?",
+          "a": "100 GSM bond is standard, 120 GSM feels more premium."
+        },
+        {
+          "q": "Can I reorder easily?",
+          "a": "Yes, we keep approved files and repeat quickly."
+        },
+        {
+          "q": "Minimum order?",
+          "a": "50 sheets."
+        },
+        {
+          "q": "Do you print both sides?",
+          "a": "Single side is standard. Ask for both sides."
+        }
+      ],
+      "relatedProducts": [
+        "visiting-cards",
+        "envelopes",
+        "certificates",
+        "brochures"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Letterheads Printing in Vasai | Shalom Print",
+        "description": "A4 letterhead printing in Vasai. 100/120 GSM paper, full colour, from 50 sheets. Proof on WhatsApp, GST invoice on every order."
+      },
+      "images": [
+        {
+          "key": "letterheads-1",
+          "alt": "A4 letterhead with coloured header on a desk with pen and coffee",
+          "webp_large": {
+            "url": "/img/letterheads-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 47020
+          },
+          "webp_small": {
+            "url": "/img/letterheads-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 18302
+          },
+          "jpg_fallback": {
+            "url": "/img/letterheads-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 100764
+          },
+          "thumb_400": {
+            "url": "/img/letterheads-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 10546
+          }
+        },
+        {
+          "key": "letterheads-2",
+          "alt": "Stack of letterheads and envelopes tied with twine",
+          "webp_large": {
+            "url": "/img/letterheads-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 53190
+          },
+          "webp_small": {
+            "url": "/img/letterheads-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 20490
+          },
+          "jpg_fallback": {
+            "url": "/img/letterheads-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 112519
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/letterheads-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 10546
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Letterheads.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "envelopes",
+      "url": "/products/envelopes",
+      "name": "Envelopes",
+      "category": "cards-stationery",
+      "categoryName": "Cards & Stationery",
+      "pitch": "Printed envelopes with your logo and address.",
+      "shortDescription": "Printed white or kraft envelopes with your logo and return address. Common sizes for letters, cheques, invitations and documents.",
+      "options": {
+        "sizes": [
+          "DL (9×4\")",
+          "10×4.5\"",
+          "A4 (12×9\")",
+          "Cheque size",
+          "Custom (on request)"
+        ],
+        "materials": [
+          "White envelope 100 GSM",
+          "Kraft envelope",
+          "Window envelope (on request)"
+        ],
+        "finishes": [
+          "Full colour front",
+          "Single colour logo",
+          "Back flap print"
+        ],
+        "quantities": [
+          "100",
+          "250",
+          "500",
+          "1000"
+        ],
+        "minimumOrder": "100 pcs"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per envelope",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "White and kraft stock",
+        "Logo on front, back or flap",
+        "Matches letterheads and cards",
+        "Common office sizes",
+        "Window options on request",
+        "Small batches"
+      ],
+      "useCases": [
+        "Office letters and quotations",
+        "Cheque and bank envelopes",
+        "Invitation card envelopes",
+        "Clinic and lab report covers",
+        "Return-gift cash envelopes"
+      ],
+      "fileGuidelines": [
+        "Tell us envelope size and which side to print.",
+        "Keep design away from flaps and folds.",
+        "Best: print-ready PDF, CMYK, 300 dpi. AI, CDR, PNG, JPG also accepted.",
+        "Keep important text 3 mm inside the edge (safe area).",
+        "Add 3 mm bleed on all sides if the design touches the edge.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "Do you print on ready-made envelopes?",
+          "a": "Yes, we print on blank envelopes. Availability of stock sizes is confirmed before you pay."
+        },
+        {
+          "q": "Can I get a window envelope?",
+          "a": "On request. Ask on WhatsApp."
+        },
+        {
+          "q": "Can I match my letterhead design?",
+          "a": "Yes, send the same logo or file."
+        },
+        {
+          "q": "Minimum quantity?",
+          "a": "100 pieces."
+        },
+        {
+          "q": "Can you print only a logo in one colour?",
+          "a": "Yes, and it is usually the cheapest option."
+        }
+      ],
+      "relatedProducts": [
+        "letterheads",
+        "visiting-cards",
+        "invitation-cards",
+        "certificates"
+      ],
+      "needsShopConfirmation": "Confirm whether the shop can print on blank envelopes and which sizes it stocks.",
+      "seo": {
+        "title": "Envelopes Printing in Vasai | Shalom Print",
+        "description": "Printed envelopes in Vasai: white or kraft, logo and address printing, DL to A4. From 100 pcs. Proof on WhatsApp first."
+      },
+      "images": [
+        {
+          "key": "envelopes-1",
+          "alt": "Printed white and kraft envelopes fanned on a desk",
+          "webp_large": {
+            "url": "/img/envelopes-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 63358
+          },
+          "webp_small": {
+            "url": "/img/envelopes-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 23772
+          },
+          "jpg_fallback": {
+            "url": "/img/envelopes-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 124957
+          },
+          "thumb_400": {
+            "url": "/img/envelopes-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 13150
+          }
+        },
+        {
+          "key": "envelopes-2",
+          "alt": "Hand sliding a letter into a printed envelope with S logo",
+          "webp_large": {
+            "url": "/img/envelopes-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 30016
+          },
+          "webp_small": {
+            "url": "/img/envelopes-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 13298
+          },
+          "jpg_fallback": {
+            "url": "/img/envelopes-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 74148
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/envelopes-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 13150
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Envelopes.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "id-cards",
+      "url": "/products/id-cards",
+      "name": "ID cards",
+      "category": "invitations-events",
+      "categoryName": "Invitations & Events",
+      "pitch": "Employee, school and event ID cards, ready to wear.",
+      "shortDescription": "Printed ID cards for staff, students and events. Laminated card with lanyard hole or holder. PVC (plastic) cards can be arranged on request.",
+      "options": {
+        "sizes": [
+          "CR80 (3.4×2.1\")",
+          "Portrait 2.1×3.4\"",
+          "Event badge 4×3\" (on request)"
+        ],
+        "materials": [
+          "300 GSM laminated art card",
+          "PVC card (on request)",
+          "Holder + lanyard (add-on)"
+        ],
+        "finishes": [
+          "Matte",
+          "Gloss",
+          "Rounded corners",
+          "Punched slot"
+        ],
+        "quantities": [
+          "10",
+          "25",
+          "50",
+          "100",
+          "250",
+          "500"
+        ],
+        "minimumOrder": "10 pcs"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per card",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Small batches from 10",
+        "Photo and name printing per person",
+        "Front and back design",
+        "Holder and lanyard add-ons",
+        "Bulk data from Excel (ask us)",
+        "Rounded corners option"
+      ],
+      "useCases": [
+        "Office and factory staff",
+        "School and tuition students",
+        "Event and conference badges",
+        "Society and club members",
+        "Visitor cards"
+      ],
+      "fileGuidelines": [
+        "Send photos in one folder, named to match the name list.",
+        "Send the list in Excel.",
+        "Use CMYK and 300 dpi for the template.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "Can you print each person's photo?",
+          "a": "Yes. Send the photos and list and we merge them into your template."
+        },
+        {
+          "q": "Do you give holders and lanyards?",
+          "a": "Yes, available as add-ons."
+        },
+        {
+          "q": "Are these plastic PVC cards?",
+          "a": "Standard is laminated thick card. PVC can be arranged on request — ask on WhatsApp."
+        },
+        {
+          "q": "Minimum order?",
+          "a": "10 cards."
+        },
+        {
+          "q": "Can you design the template?",
+          "a": "We can make a simple template for you."
+        }
+      ],
+      "relatedProducts": [
+        "certificates",
+        "visiting-cards",
+        "hang-tags",
+        "posters"
+      ],
+      "needsShopConfirmation": "Confirm PVC card capability and lanyard/holder stock.",
+      "seo": {
+        "title": "ID cards Printing in Vasai | Shalom Print",
+        "description": "Staff, school and event ID cards in Vasai. Photo + name printing, lamination, lanyards. From 10 cards. Proof on WhatsApp."
+      },
+      "images": [
+        {
+          "key": "id-cards-1",
+          "alt": "Coloured ID cards on blue lanyards on a desk",
+          "webp_large": {
+            "url": "/img/id-cards-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 81446
+          },
+          "webp_small": {
+            "url": "/img/id-cards-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 32432
+          },
+          "jpg_fallback": {
+            "url": "/img/id-cards-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 145643
+          },
+          "thumb_400": {
+            "url": "/img/id-cards-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 18168
+          }
+        },
+        {
+          "key": "id-cards-2",
+          "alt": "School ID card in a clear holder on a lanyard",
+          "webp_large": {
+            "url": "/img/id-cards-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 41004
+          },
+          "webp_small": {
+            "url": "/img/id-cards-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 15792
+          },
+          "jpg_fallback": {
+            "url": "/img/id-cards-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 91176
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/id-cards-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 18168
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20ID%20cards.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "certificates",
+      "url": "/products/certificates",
+      "name": "Certificates",
+      "category": "invitations-events",
+      "categoryName": "Invitations & Events",
+      "pitch": "Proper certificates for awards, courses and events.",
+      "shortDescription": "A4 certificates on thick cream or white paper with a border, gold-colour look or your own design. Also supports names merged from a list.",
+      "options": {
+        "sizes": [
+          "A4",
+          "A3 (on request)",
+          "A5"
+        ],
+        "materials": [
+          "170 GSM art paper",
+          "250 GSM cream card",
+          "300 GSM art card"
+        ],
+        "finishes": [
+          "Matte",
+          "Gloss",
+          "Uncoated cream"
+        ],
+        "quantities": [
+          "10",
+          "25",
+          "50",
+          "100",
+          "250"
+        ],
+        "minimumOrder": "10 pcs"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per certificate",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Thick cream and white stock",
+        "Names merged from your list",
+        "Border and seal designs",
+        "Fast reprint for last-minute events",
+        "Matte and gloss finish",
+        "Small batches"
+      ],
+      "useCases": [
+        "School and college events",
+        "Training course completion",
+        "Sports and competitions",
+        "Office awards",
+        "Society functions"
+      ],
+      "fileGuidelines": [
+        "Send the template and an Excel list of names.",
+        "Use A4 landscape or portrait with 3 mm bleed.",
+        "Add 3 mm bleed on all sides if the design touches the edge.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "Can you add names from a list?",
+          "a": "Yes, send an Excel or text list."
+        },
+        {
+          "q": "Which paper looks best?",
+          "a": "250 GSM cream card feels premium; 170 GSM art paper is good for lower budget."
+        },
+        {
+          "q": "Can you make a design?",
+          "a": "Yes, we can adapt a simple border template."
+        },
+        {
+          "q": "Do you print signatures?",
+          "a": "If you send a scanned signature, we place it."
+        },
+        {
+          "q": "Minimum order?",
+          "a": "10 pieces."
+        }
+      ],
+      "relatedProducts": [
+        "id-cards",
+        "letterheads",
+        "invitation-cards",
+        "posters"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Certificates Printing in Vasai | Shalom Print",
+        "description": "Certificate printing in Vasai on cream or white card with border designs. Names merged from list. From 10 pcs, ready in ~4 hrs."
+      },
+      "images": [
+        {
+          "key": "certificates-1",
+          "alt": "Printed certificate with gold border and red seal beside a trophy",
+          "webp_large": {
+            "url": "/img/certificates-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 122652
+          },
+          "webp_small": {
+            "url": "/img/certificates-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 37328
+          },
+          "jpg_fallback": {
+            "url": "/img/certificates-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 142060
+          },
+          "thumb_400": {
+            "url": "/img/certificates-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 19704
+          }
+        },
+        {
+          "key": "certificates-2",
+          "alt": "Hand holding a framed certificate at a school function",
+          "webp_large": {
+            "url": "/img/certificates-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 47382
+          },
+          "webp_small": {
+            "url": "/img/certificates-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 17618
+          },
+          "jpg_fallback": {
+            "url": "/img/certificates-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 98053
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/certificates-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 19704
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Certificates.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "invitation-cards",
+      "url": "/products/invitation-cards",
+      "name": "Invitation cards",
+      "category": "invitations-events",
+      "categoryName": "Invitations & Events",
+      "pitch": "Wedding, birthday and event invitations on rich card.",
+      "shortDescription": "Single-sheet and folded invitations for weddings, engagements, birthdays, housewarmings and pujas. Choose thick card, matte or velvet finish, and matching envelopes.",
+      "options": {
+        "sizes": [
+          "5×7\"",
+          "6×6\"",
+          "A5",
+          "A4 folded to A5",
+          "Custom"
+        ],
+        "materials": [
+          "300 GSM art card",
+          "350 GSM art card",
+          "Textured card (on request)"
+        ],
+        "finishes": [
+          "Matte",
+          "Velvet",
+          "Gloss",
+          "Folding / creasing"
+        ],
+        "quantities": [
+          "25",
+          "50",
+          "100",
+          "250",
+          "500"
+        ],
+        "minimumOrder": "25 pcs"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per card",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Rich card stock",
+        "Folded cards with crease",
+        "Matching envelopes",
+        "Hindi, Marathi and English",
+        "Small batches from 25",
+        "Proof before printing"
+      ],
+      "useCases": [
+        "Weddings and engagements",
+        "Birthday and baby shower",
+        "Housewarming (griha pravesh)",
+        "Puja and festivals",
+        "Corporate event invites"
+      ],
+      "fileGuidelines": [
+        "Send the final text and design as PDF.",
+        "Check spellings of names and dates carefully — we print as approved.",
+        "Tell us if you need folding.",
+        "Add 3 mm bleed on all sides if the design touches the edge."
+      ],
+      "faqs": [
+        {
+          "q": "Do you print Hindi and Marathi?",
+          "a": "Yes. Send the design as a PDF with fonts embedded."
+        },
+        {
+          "q": "Can you add envelopes?",
+          "a": "Yes, matching envelopes available (see Envelopes)."
+        },
+        {
+          "q": "Can you fold the cards?",
+          "a": "Yes, creasing and folding is available."
+        },
+        {
+          "q": "Do you design invitations?",
+          "a": "Send your text and ideas on WhatsApp and we share options."
+        },
+        {
+          "q": "How early should I order?",
+          "a": "Order at least 2–3 days before for large quantities."
+        }
+      ],
+      "relatedProducts": [
+        "envelopes",
+        "certificates",
+        "posters",
+        "menu-cards"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Invitation cards Printing in Vasai | Shalom Print",
+        "description": "Wedding and event invitation cards in Vasai. Thick card, folded options, Hindi/Marathi/English. From 25 cards. WhatsApp proof."
+      },
+      "images": [
+        {
+          "key": "invitation-cards-1",
+          "alt": "Maroon and gold wedding invitations with diya and marigold petals",
+          "webp_large": {
+            "url": "/img/invitation-cards-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 142300
+          },
+          "webp_small": {
+            "url": "/img/invitation-cards-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 57432
+          },
+          "jpg_fallback": {
+            "url": "/img/invitation-cards-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 153289
+          },
+          "thumb_400": {
+            "url": "/img/invitation-cards-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 35076
+          }
+        },
+        {
+          "key": "invitation-cards-2",
+          "alt": "Pastel birthday and engagement invitations with envelopes",
+          "webp_large": {
+            "url": "/img/invitation-cards-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 79202
+          },
+          "webp_small": {
+            "url": "/img/invitation-cards-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 31834
+          },
+          "jpg_fallback": {
+            "url": "/img/invitation-cards-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 145544
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/invitation-cards-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 35076
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Invitation%20cards.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "flyers-pamphlets",
+      "url": "/products/flyers-pamphlets",
+      "name": "Flyers & pamphlets",
+      "category": "marketing-print",
+      "categoryName": "Flyers & Marketing",
+      "pitch": "Handouts that get your offer noticed.",
+      "shortDescription": "A5, A4 and DL flyers and pamphlets in full colour, single or both sides. Good for shop openings, classes, clinics and offers.",
+      "options": {
+        "sizes": [
+          "A6",
+          "A5",
+          "A4",
+          "DL (1/3 A4)"
+        ],
+        "materials": [
+          "100 GSM art paper",
+          "130 GSM art paper",
+          "170 GSM art paper"
+        ],
+        "finishes": [
+          "Gloss",
+          "Matte",
+          "Uncoated"
+        ],
+        "quantities": [
+          "100",
+          "250",
+          "500",
+          "1000",
+          "2000",
+          "Custom"
+        ],
+        "minimumOrder": "100 pcs"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per flyer",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Full colour both sides",
+        "A6 to A4 sizes",
+        "Light and thick paper options",
+        "Quick turnaround for offers",
+        "Design help for simple layouts",
+        "Delivery across Vasai–Virar"
+      ],
+      "useCases": [
+        "Shop opening and sale offers",
+        "Tuition and coaching classes",
+        "Clinic and gym promotions",
+        "Restaurant and takeaway",
+        "Real-estate and society notices"
+      ],
+      "fileGuidelines": [
+        "Add 3 mm bleed.",
+        "Keep QR codes at least 15×15 mm and test them.",
+        "Use CMYK. Convert text to outlines.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "Which paper should I choose?",
+          "a": "100–130 GSM for handouts, 170 GSM for a premium feel."
+        },
+        {
+          "q": "Can I print both sides?",
+          "a": "Yes, single or both sides."
+        },
+        {
+          "q": "Do you deliver?",
+          "a": "Yes across Vasai, Virar and Nallasopara."
+        },
+        {
+          "q": "Can you design it?",
+          "a": "We can adapt a simple layout."
+        },
+        {
+          "q": "Minimum order?",
+          "a": "100 pieces."
+        }
+      ],
+      "relatedProducts": [
+        "brochures",
+        "posters",
+        "menu-cards",
+        "visiting-cards"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Flyers & pamphlets Printing in Vasai | Shalom Print",
+        "description": "Flyers and pamphlets printed in Vasai: A6 to A4, gloss/matte paper, both sides. From 100 pcs. Proof on WhatsApp, ready in ~4 hrs."
+      },
+      "images": [
+        {
+          "key": "flyers-pamphlets-1",
+          "alt": "Stack of colourful A5 flyers with one held in hand",
+          "webp_large": {
+            "url": "/img/flyers-pamphlets-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 99658
+          },
+          "webp_small": {
+            "url": "/img/flyers-pamphlets-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 38658
+          },
+          "jpg_fallback": {
+            "url": "/img/flyers-pamphlets-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 142051
+          },
+          "thumb_400": {
+            "url": "/img/flyers-pamphlets-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 26070
+          }
+        },
+        {
+          "key": "flyers-pamphlets-2",
+          "alt": "Different A4 and A5 pamphlets laid out on a desk",
+          "webp_large": {
+            "url": "/img/flyers-pamphlets-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 127038
+          },
+          "webp_small": {
+            "url": "/img/flyers-pamphlets-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 49462
+          },
+          "jpg_fallback": {
+            "url": "/img/flyers-pamphlets-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 151703
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/flyers-pamphlets-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 26070
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Flyers%20%26%20pamphlets.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "brochures",
+      "url": "/products/brochures",
+      "name": "Brochures",
+      "category": "marketing-print",
+      "categoryName": "Flyers & Marketing",
+      "pitch": "Bi-fold and tri-fold brochures that explain your business.",
+      "shortDescription": "Folded brochures printed on quality art paper with creasing and folding done in-house. For company profiles, product lists and project details.",
+      "options": {
+        "sizes": [
+          "A4 tri-fold",
+          "A4 bi-fold (A5 closed)",
+          "A3 bi-fold (A4 closed)",
+          "Custom"
+        ],
+        "materials": [
+          "130 GSM art paper",
+          "170 GSM art paper",
+          "250 GSM cover (with inner)"
+        ],
+        "finishes": [
+          "Gloss",
+          "Matte",
+          "Creasing + folding",
+          "Matte lamination (cover)"
+        ],
+        "quantities": [
+          "25",
+          "50",
+          "100",
+          "250",
+          "500"
+        ],
+        "minimumOrder": "25 pcs"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per brochure",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Crease and fold included",
+        "Colour on both sides",
+        "Quality art paper",
+        "Small batches",
+        "Matches your cards and letterheads",
+        "Proof before print"
+      ],
+      "useCases": [
+        "Company profile",
+        "Product catalogue",
+        "Real-estate project",
+        "School and institute prospectus",
+        "Clinic and service menus"
+      ],
+      "fileGuidelines": [
+        "Send pages in order as one PDF.",
+        "Mark fold lines.",
+        "Add 3 mm bleed.",
+        "Best: print-ready PDF, CMYK, 300 dpi. AI, CDR, PNG, JPG also accepted."
+      ],
+      "faqs": [
+        {
+          "q": "Can you fold and crease?",
+          "a": "Yes, done in-house."
+        },
+        {
+          "q": "What is a tri-fold?",
+          "a": "An A4 sheet folded into three panels."
+        },
+        {
+          "q": "Can you staple a booklet?",
+          "a": "Small booklets can be stapled — ask us."
+        },
+        {
+          "q": "Minimum order?",
+          "a": "25 pieces."
+        },
+        {
+          "q": "Which paper looks best?",
+          "a": "170 GSM gloss or matte for a premium feel."
+        }
+      ],
+      "relatedProducts": [
+        "flyers-pamphlets",
+        "posters",
+        "letterheads",
+        "visiting-cards"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Brochures Printing in Vasai | Shalom Print",
+        "description": "Brochure printing in Vasai: bi-fold and tri-fold, creased and folded in-house. From 25 pcs. Proof on WhatsApp first."
+      },
+      "images": [
+        {
+          "key": "brochures-1",
+          "alt": "Open tri-fold brochure on a desk with a pen and tablet",
+          "webp_large": {
+            "url": "/img/brochures-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 72052
+          },
+          "webp_small": {
+            "url": "/img/brochures-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 29264
+          },
+          "jpg_fallback": {
+            "url": "/img/brochures-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 132904
+          },
+          "thumb_400": {
+            "url": "/img/brochures-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 18572
+          }
+        },
+        {
+          "key": "brochures-2",
+          "alt": "Bi-fold brochures and a booklet on a glass meeting table",
+          "webp_large": {
+            "url": "/img/brochures-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 52512
+          },
+          "webp_small": {
+            "url": "/img/brochures-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 22278
+          },
+          "jpg_fallback": {
+            "url": "/img/brochures-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 110301
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/brochures-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 18572
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Brochures.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "posters",
+      "url": "/products/posters",
+      "name": "Posters",
+      "category": "marketing-print",
+      "categoryName": "Flyers & Marketing",
+      "pitch": "A3 and 13×19 posters for walls, boards and shops.",
+      "shortDescription": "Bright full-colour posters up to 13×19\" on thick glossy or matte paper. Use for sales, events, menus and shop displays.",
+      "options": {
+        "sizes": [
+          "A4",
+          "A3",
+          "13×19\"",
+          "12×18\""
+        ],
+        "materials": [
+          "130 GSM art paper",
+          "170 GSM art paper",
+          "250 GSM art card"
+        ],
+        "finishes": [
+          "Gloss",
+          "Matte",
+          "Lamination (on request)"
+        ],
+        "quantities": [
+          "1",
+          "5",
+          "10",
+          "25",
+          "50",
+          "100"
+        ],
+        "minimumOrder": "1 pc"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per poster",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Bright full colour",
+        "Single poster allowed",
+        "Gloss and matte paper",
+        "Lamination option",
+        "Quick same-day printing",
+        "Rolled safely in tube for pickup/delivery"
+      ],
+      "useCases": [
+        "Shop offers and sale boards",
+        "Event and class posters",
+        "Real-estate hoardings (small)",
+        "Menu and price posters",
+        "Notice board posters"
+      ],
+      "fileGuidelines": [
+        "Use the exact poster size with 3 mm bleed.",
+        "Images at 150–300 dpi at full size.",
+        "Avoid tiny text near the edge.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "What is the largest size?",
+          "a": "13×19\" on digital sheet printing. For larger sizes ask us, we check options."
+        },
+        {
+          "q": "Can I order only 1 poster?",
+          "a": "Yes."
+        },
+        {
+          "q": "Is lamination available?",
+          "a": "Yes, on request."
+        },
+        {
+          "q": "Gloss or matte?",
+          "a": "Gloss is brighter, matte is easier to read in strong light."
+        },
+        {
+          "q": "Will it come rolled?",
+          "a": "Posters up to A3 are flat; we use a tube on request."
+        }
+      ],
+      "relatedProducts": [
+        "flyers-pamphlets",
+        "brochures",
+        "menu-cards",
+        "invitation-cards"
+      ],
+      "needsShopConfirmation": "Confirm max size beyond 13×19 and lamination option.",
+      "seo": {
+        "title": "Posters Printing in Vasai | Shalom Print",
+        "description": "Poster printing in Vasai: A3, 13×19 and A4. Gloss or matte, from 1 poster. Ready in ~4 hours after WhatsApp proof approval."
+      },
+      "images": [
+        {
+          "key": "posters-1",
+          "alt": "Colourful poster pinned on a shop wall board",
+          "webp_large": {
+            "url": "/img/posters-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 149244
+          },
+          "webp_small": {
+            "url": "/img/posters-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 55530
+          },
+          "jpg_fallback": {
+            "url": "/img/posters-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 151515
+          },
+          "thumb_400": {
+            "url": "/img/posters-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 37022
+          }
+        },
+        {
+          "key": "posters-2",
+          "alt": "A3 poster rolled into a tube on a print-shop counter",
+          "webp_large": {
+            "url": "/img/posters-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 73806
+          },
+          "webp_small": {
+            "url": "/img/posters-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 27934
+          },
+          "jpg_fallback": {
+            "url": "/img/posters-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 136075
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/posters-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 37022
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Posters.",
+        "label": "Order on WhatsApp"
+      }
+    },
+    {
+      "slug": "menu-cards",
+      "url": "/products/menu-cards",
+      "name": "Menu cards",
+      "category": "marketing-print",
+      "categoryName": "Flyers & Marketing",
+      "pitch": "Wipe-clean menu cards for cafés and restaurants.",
+      "shortDescription": "Laminated single-sheet and folded menu cards. Good for cafés, restaurants, cloud kitchens and bakeries. Easy to update.",
+      "options": {
+        "sizes": [
+          "A4 single",
+          "A4 bi-fold",
+          "A5",
+          "Table tent 4×6\""
+        ],
+        "materials": [
+          "170 GSM art paper",
+          "250 GSM art card",
+          "300 GSM + lamination"
+        ],
+        "finishes": [
+          "Matte lamination",
+          "Gloss lamination",
+          "Velvet lamination",
+          "Rounded corners"
+        ],
+        "quantities": [
+          "5",
+          "10",
+          "25",
+          "50",
+          "100"
+        ],
+        "minimumOrder": "5 pcs"
+      },
+      "price": {
+        "label": "from ₹X*",
+        "isPlaceholder": true,
+        "unit": "per menu",
+        "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
+      },
+      "calculatorLink": null,
+      "features": [
+        "Wipe-clean lamination",
+        "Small batches for menu updates",
+        "Food photo printing",
+        "Folded menus",
+        "QR code ready",
+        "Table tents and standees"
+      ],
+      "useCases": [
+        "Cafés and restaurants",
+        "Cloud kitchens and bakeries",
+        "Mithai and sweet shops",
+        "Juice and dessert shops",
+        "Hotel room-service cards"
+      ],
+      "fileGuidelines": [
+        "Send menu text and prices as a final PDF.",
+        "Add a QR code if you want an online menu.",
+        "Keep important text 3 mm inside the edge (safe area).",
+        "Add 3 mm bleed on all sides if the design touches the edge.",
+        "Send the file on WhatsApp if unsure — free file check on every order."
+      ],
+      "faqs": [
+        {
+          "q": "Is lamination included?",
+          "a": "Choose lamination in options. We recommend matte or gloss for menus."
+        },
+        {
+          "q": "Can I change prices later?",
+          "a": "Yes, send the updated file and we reprint."
+        },
+        {
+          "q": "Small quantity?",
+          "a": "Yes, from 5."
+        },
+        {
+          "q": "Can you add food photos?",
+          "a": "Yes, send high-quality photos."
+        },
+        {
+          "q": "Table tents?",
+          "a": "Yes, standing table cards can be made."
+        }
+      ],
+      "relatedProducts": [
+        "flyers-pamphlets",
+        "posters",
+        "hang-tags",
+        "product-labels"
+      ],
+      "needsShopConfirmation": null,
+      "seo": {
+        "title": "Menu cards Printing in Vasai | Shalom Print",
+        "description": "Menu card printing in Vasai: laminated A4/A5 and table tents, from 5 pcs. Easy reorders for new prices. Proof on WhatsApp."
+      },
+      "images": [
+        {
+          "key": "menu-cards-1",
+          "alt": "Laminated restaurant menu cards with food photos beside masala chai",
+          "webp_large": {
+            "url": "/img/menu-cards-1-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 141966
+          },
+          "webp_small": {
+            "url": "/img/menu-cards-1-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 53832
+          },
+          "jpg_fallback": {
+            "url": "/img/menu-cards-1-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 147171
+          },
+          "thumb_400": {
+            "url": "/img/menu-cards-1-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 33312
+          }
+        },
+        {
+          "key": "menu-cards-2",
+          "alt": "Single-page table menu card on a café table",
+          "webp_large": {
+            "url": "/img/menu-cards-2-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 51916
+          },
+          "webp_small": {
+            "url": "/img/menu-cards-2-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 18364
+          },
+          "jpg_fallback": {
+            "url": "/img/menu-cards-2-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 118443
+          }
+        }
+      ],
+      "thumbnail": {
+        "url": "/img/menu-cards-1-thumb-400.webp",
+        "w": 400,
+        "h": 400,
+        "bytes": 33312
+      },
+      "howToOrder": [
+        "Pick size, paper and finish above.",
+        "Send your file on WhatsApp (or ask us to tweak a simple layout).",
+        "Approve the proof on WhatsApp.",
+        "Pay by UPI / link, collect in ~4 hours or get delivery in Vasai–Virar–Nallasopara."
+      ],
+      "cta": {
+        "whatsappUrl": "https://wa.me/919650744197?text=Hi%20Shalom%20Print!%20I%20want%20to%20order%20Menu%20cards.",
+        "label": "Order on WhatsApp"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "url": "/",
+      "type": "static",
+      "seo": {
+        "title": "Digital Printing in Vasai | Shalom Print",
+        "description": "Vasai's first online printer. Stickers, labels, visiting cards, flyers & more. Proof on WhatsApp, ready in ~4 hours. Delivery in Vasai–Virar."
+      },
+      "outline": [
+        "Header with mega menu",
+        "Hero slider (existing 4 slides, desktop + mobile versions) with WhatsApp and Instant price CTAs",
+        "Trust chips: Vasai–Virar–Nallasopara delivery, free file check, GST bill",
+        "Product category tiles (4) linking to /products/category/<slug>",
+        "Featured products grid (6–8 cards) linking to product pages",
+        "How it works – 4-step strip linking to /how-it-works",
+        "Why we're different (existing 5 points)",
+        "Trade/business band",
+        "Samples gallery (4 images) and early feedback",
+        "Short FAQ (3–4) linking to /faq",
+        "Contact strip + footer"
+      ],
+      "images": [
+        "hero/* (existing)",
+        "sheet-stickers-1-600.webp",
+        "die-cut-stickers-1-600.webp",
+        "product-labels-1-600.webp",
+        "visiting-cards-1-600.webp",
+        "flyers-pamphlets-1-600.webp",
+        "invitation-cards-1-600.webp",
+        "gallery-*-600.webp",
+        "trade-band-1280.webp"
+      ]
+    },
+    {
+      "id": "products",
+      "url": "/products",
+      "type": "listing",
+      "seo": {
+        "title": "All Printing Products in Vasai | Shalom Print",
+        "description": "Stickers, labels, visiting cards, letterheads, flyers, brochures, posters, invitations and more. Order online in Vasai, proof on WhatsApp."
+      },
+      "filters": {
+        "param": "category",
+        "values": [
+          "all",
+          "stickers-labels",
+          "cards-stationery",
+          "marketing-print",
+          "invitations-events"
+        ],
+        "note": "Chips at the top: All, Stickers & Labels, Cards & Stationery, Flyers & Marketing, Invitations & Events. Update the URL query (?category=) so filters are shareable. /products/category/<slug> should render the same page filtered, with its own SEO title/description."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products",
+        "H1 + one-line intro",
+        "Category chips (filter)",
+        "Product cards grid: image (4:3), name, pitch, from-price placeholder, min order, 'View details' link",
+        "Help band: 'Not sure what to pick? Ask on WhatsApp'"
+      ],
+      "images": [
+        "each product -1-600.webp or thumbnail",
+        "category thumbs"
+      ]
+    },
+    {
+      "id": "category-stickers-labels",
+      "url": "/products/category/stickers-labels",
+      "type": "category",
+      "seo": {
+        "title": "Stickers & Labels Printing in Vasai | Shalom Print",
+        "description": "Sheet stickers, die-cuts, product labels and hang tags. Print online in Vasai, approve proof on WhatsApp, ready in about 4 hours."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Stickers & Labels",
+        "H1 Stickers & Labels",
+        "Intro: Sheet stickers, die-cuts, product labels and hang tags.",
+        "Products grid for this category",
+        "Other categories row"
+      ],
+      "images": [
+        "/img/sheet-stickers-1-thumb-400.webp"
+      ]
+    },
+    {
+      "id": "category-cards-stationery",
+      "url": "/products/category/cards-stationery",
+      "type": "category",
+      "seo": {
+        "title": "Cards & Stationery Printing in Vasai | Shalom Print",
+        "description": "Visiting cards, letterheads and envelopes. Print online in Vasai, approve proof on WhatsApp, ready in about 4 hours."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Cards & Stationery",
+        "H1 Cards & Stationery",
+        "Intro: Visiting cards, letterheads and envelopes.",
+        "Products grid for this category",
+        "Other categories row"
+      ],
+      "images": [
+        "/img/visiting-cards-1-thumb-400.webp"
+      ]
+    },
+    {
+      "id": "category-marketing-print",
+      "url": "/products/category/marketing-print",
+      "type": "category",
+      "seo": {
+        "title": "Flyers & Marketing Printing in Vasai | Shalom Print",
+        "description": "Flyers, brochures, posters and menu cards. Print online in Vasai, approve proof on WhatsApp, ready in about 4 hours."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Flyers & Marketing",
+        "H1 Flyers & Marketing",
+        "Intro: Flyers, brochures, posters and menu cards.",
+        "Products grid for this category",
+        "Other categories row"
+      ],
+      "images": [
+        "/img/flyers-pamphlets-1-thumb-400.webp"
+      ]
+    },
+    {
+      "id": "category-invitations-events",
+      "url": "/products/category/invitations-events",
+      "type": "category",
+      "seo": {
+        "title": "Invitations & Events Printing in Vasai | Shalom Print",
+        "description": "Invitation cards, ID cards and certificates. Print online in Vasai, approve proof on WhatsApp, ready in about 4 hours."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Invitations & Events",
+        "H1 Invitations & Events",
+        "Intro: Invitation cards, ID cards and certificates.",
+        "Products grid for this category",
+        "Other categories row"
+      ],
+      "images": [
+        "/img/invitation-cards-1-thumb-400.webp"
+      ]
+    },
+    {
+      "id": "product-sheet-stickers",
+      "url": "/products/sheet-stickers",
+      "type": "product",
+      "seo": {
+        "title": "Sheet stickers Printing in Vasai | Shalom Print",
+        "description": "Print 12×18 sticker sheets in Vasai. Chromo, vinyl or synthetic, matte/gloss/velvet. From 1 sheet. Proof on WhatsApp, ready in ~4 hrs."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Stickers & Labels › Sheet stickers (12×18)",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "sheet-stickers-1",
+        "sheet-stickers-2",
+        "sheet-stickers-3"
+      ]
+    },
+    {
+      "id": "product-die-cut-stickers",
+      "url": "/products/die-cut-stickers",
+      "type": "product",
+      "seo": {
+        "title": "Die-cut stickers Printing in Vasai | Shalom Print",
+        "description": "Custom die-cut and kiss-cut stickers in Vasai. Any shape, vinyl, matte/gloss/velvet. From 20 pcs. Free proof on WhatsApp."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Stickers & Labels › Die-cut stickers",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "die-cut-stickers-1",
+        "die-cut-stickers-2",
+        "die-cut-stickers-3"
+      ]
+    },
+    {
+      "id": "product-product-labels",
+      "url": "/products/product-labels",
+      "type": "product",
+      "seo": {
+        "title": "Product labels Printing in Vasai | Shalom Print",
+        "description": "Waterproof product labels for jars, bottles and boxes in Vasai. Custom shapes, vinyl/synthetic, from 50 pcs. Proof on WhatsApp."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Stickers & Labels › Product labels",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "product-labels-1",
+        "product-labels-2",
+        "product-labels-3"
+      ]
+    },
+    {
+      "id": "product-hang-tags",
+      "url": "/products/hang-tags",
+      "type": "product",
+      "seo": {
+        "title": "Hang tags Printing in Vasai | Shalom Print",
+        "description": "Custom hang tags in Vasai: white or kraft card, hole punching, custom shapes. From 50 pcs. Proof on WhatsApp, ready in ~4 hrs."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Stickers & Labels › Hang tags",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "hang-tags-1",
+        "hang-tags-2"
+      ]
+    },
+    {
+      "id": "product-visiting-cards",
+      "url": "/products/visiting-cards",
+      "type": "product",
+      "seo": {
+        "title": "Visiting cards Printing in Vasai | Shalom Print",
+        "description": "Visiting cards in Vasai: 300 GSM, matte/gloss/velvet, single or both sides. From 100 cards. WhatsApp proof, ready in ~4 hours."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Cards & Stationery › Visiting cards",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "visiting-cards-1",
+        "visiting-cards-2",
+        "visiting-cards-3"
+      ]
+    },
+    {
+      "id": "product-letterheads",
+      "url": "/products/letterheads",
+      "type": "product",
+      "seo": {
+        "title": "Letterheads Printing in Vasai | Shalom Print",
+        "description": "A4 letterhead printing in Vasai. 100/120 GSM paper, full colour, from 50 sheets. Proof on WhatsApp, GST invoice on every order."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Cards & Stationery › Letterheads",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "letterheads-1",
+        "letterheads-2"
+      ]
+    },
+    {
+      "id": "product-envelopes",
+      "url": "/products/envelopes",
+      "type": "product",
+      "seo": {
+        "title": "Envelopes Printing in Vasai | Shalom Print",
+        "description": "Printed envelopes in Vasai: white or kraft, logo and address printing, DL to A4. From 100 pcs. Proof on WhatsApp first."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Cards & Stationery › Envelopes",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "envelopes-1",
+        "envelopes-2"
+      ]
+    },
+    {
+      "id": "product-id-cards",
+      "url": "/products/id-cards",
+      "type": "product",
+      "seo": {
+        "title": "ID cards Printing in Vasai | Shalom Print",
+        "description": "Staff, school and event ID cards in Vasai. Photo + name printing, lamination, lanyards. From 10 cards. Proof on WhatsApp."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Invitations & Events › ID cards",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "id-cards-1",
+        "id-cards-2"
+      ]
+    },
+    {
+      "id": "product-certificates",
+      "url": "/products/certificates",
+      "type": "product",
+      "seo": {
+        "title": "Certificates Printing in Vasai | Shalom Print",
+        "description": "Certificate printing in Vasai on cream or white card with border designs. Names merged from list. From 10 pcs, ready in ~4 hrs."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Invitations & Events › Certificates",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "certificates-1",
+        "certificates-2"
+      ]
+    },
+    {
+      "id": "product-invitation-cards",
+      "url": "/products/invitation-cards",
+      "type": "product",
+      "seo": {
+        "title": "Invitation cards Printing in Vasai | Shalom Print",
+        "description": "Wedding and event invitation cards in Vasai. Thick card, folded options, Hindi/Marathi/English. From 25 cards. WhatsApp proof."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Invitations & Events › Invitation cards",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "invitation-cards-1",
+        "invitation-cards-2"
+      ]
+    },
+    {
+      "id": "product-flyers-pamphlets",
+      "url": "/products/flyers-pamphlets",
+      "type": "product",
+      "seo": {
+        "title": "Flyers & pamphlets Printing in Vasai | Shalom Print",
+        "description": "Flyers and pamphlets printed in Vasai: A6 to A4, gloss/matte paper, both sides. From 100 pcs. Proof on WhatsApp, ready in ~4 hrs."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Flyers & Marketing › Flyers & pamphlets",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "flyers-pamphlets-1",
+        "flyers-pamphlets-2"
+      ]
+    },
+    {
+      "id": "product-brochures",
+      "url": "/products/brochures",
+      "type": "product",
+      "seo": {
+        "title": "Brochures Printing in Vasai | Shalom Print",
+        "description": "Brochure printing in Vasai: bi-fold and tri-fold, creased and folded in-house. From 25 pcs. Proof on WhatsApp first."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Flyers & Marketing › Brochures",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "brochures-1",
+        "brochures-2"
+      ]
+    },
+    {
+      "id": "product-posters",
+      "url": "/products/posters",
+      "type": "product",
+      "seo": {
+        "title": "Posters Printing in Vasai | Shalom Print",
+        "description": "Poster printing in Vasai: A3, 13×19 and A4. Gloss or matte, from 1 poster. Ready in ~4 hours after WhatsApp proof approval."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Flyers & Marketing › Posters",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "posters-1",
+        "posters-2"
+      ]
+    },
+    {
+      "id": "product-menu-cards",
+      "url": "/products/menu-cards",
+      "type": "product",
+      "seo": {
+        "title": "Menu cards Printing in Vasai | Shalom Print",
+        "description": "Menu card printing in Vasai: laminated A4/A5 and table tents, from 5 pcs. Easy reorders for new prices. Proof on WhatsApp."
+      },
+      "outline": [
+        "Breadcrumb: Home › Products › Flyers & Marketing › Menu cards",
+        "Hero: gallery (2–3 images + thumbs) on left; title, pitch, from-price (placeholder), min order, option pickers, WhatsApp CTA + Order button on right (sticky on mobile)",
+        "Features (4–6)",
+        "Use cases",
+        "Options table (size, material, finish, quantity)",
+        "How to order (4 steps)",
+        "File guidelines",
+        "FAQ accordion (4–5, add FAQPage JSON-LD)",
+        "Related products (3–4 cards)",
+        "Final CTA band"
+      ],
+      "images": [
+        "menu-cards-1",
+        "menu-cards-2"
+      ]
+    },
+    {
+      "id": "about",
+      "url": "/about",
+      "type": "static",
+      "seo": {
+        "title": "About Shalom Print | Digital Printer in Vasai East",
+        "description": "Meet Shalom Print, a digital sheet-printing shop in Evershine City, Vasai East. Order online, approve on WhatsApp, pick up or get delivery."
+      },
+      "outline": [
+        "H1: Vasai ka pehla online printer",
+        "Story: People wasted 2–3 hours standing at a shop for artwork approval. We flip that — order from home, proof on WhatsApp, ready in ~4 hours.",
+        "What we print (4 category cards)",
+        "Why we're different (same-day ready, full die-cut in-house, file check + proof every order, live order status, real person on WhatsApp)",
+        "Who runs it: Kamlesh Gupta and Satyam Singh (names + phone numbers; no photos unless provided)",
+        "Businesses & trade: trade rates, monthly billing, repeat from saved files",
+        "Service area: Vasai · Virar · Nallasopara",
+        "CTA: WhatsApp / Contact"
+      ],
+      "images": [
+        "about-shop-1200.webp",
+        "trade-band-1280.webp"
+      ],
+      "note": "about-shop and contact-location are AI-generated illustrations of a plausible shop, not the real shop — replace with real photos when available."
+    },
+    {
+      "id": "how-it-works",
+      "url": "/how-it-works",
+      "type": "static",
+      "seo": {
+        "title": "How It Works | Order Prints Online | Shalom Print Vasai",
+        "description": "4 simple steps: upload your design, approve proof on WhatsApp, pay by UPI, pick up or get delivery in Vasai–Virar–Nallasopara in ~4 hours."
+      },
+      "outline": [
+        "H1: Four steps. No shop queue.",
+        "Step 01 Upload or pick a design — Use the calculator, then send your file — or ask us to tweak a simple layout.",
+        "Step 02 Proof on WhatsApp — We check the file and send a clear proof on WhatsApp for your OK.",
+        "Step 03 Approve & pay — Confirm the proof, pay via UPI / link (payment gateway coming soon).",
+        "Step 04 Pickup or delivery — Ready in ~4 hours. Pickup in Vasai or delivery across Vasai · Virar · Nallasopara.",
+        "File preparation tips (formats, 3 mm bleed, CMYK, 300 dpi)",
+        "Turnaround and delivery note (same-day depends on approval time during working hours; delivery ₹40, free above ₹499 goods total)",
+        "Mini FAQ + CTA to WhatsApp and /instant-price"
+      ],
+      "images": [
+        "how-1-upload-1024.webp",
+        "how-2-proof-1024.webp",
+        "how-3-pay-1024.webp",
+        "how-4-pickup-1024.webp (512 and thumb versions also available)"
+      ]
+    },
+    {
+      "id": "faq",
+      "url": "/faq",
+      "type": "static",
+      "seo": {
+        "title": "FAQ | Printing in Vasai | Shalom Print",
+        "description": "Answers on GST bills, file formats, delivery in Vasai–Virar–Nallasopara, minimum quantities, turnaround time and placeholder prices."
+      },
+      "outline": [
+        "H1: FAQs",
+        "Groups: Ordering, Files & printing, Delivery & timing, Billing & payment",
+        "Use all existing 6 FAQs plus the extra ones in content",
+        "Optional search box",
+        "FAQPage JSON-LD",
+        "CTA: Ask on WhatsApp"
+      ],
+      "content": {
+        "existing": [
+          {
+            "q": "Do you give a GST bill?",
+            "a": "Yes. Every paid order gets a GST invoice. Business / trade customers can also opt for monthly billing."
+          },
+          {
+            "q": "Which file formats do you accept?",
+            "a": "PDF, AI, CDR, PNG, JPG. Prefer print-ready PDF with 3mm bleed for die-cuts. Not sure? Send the file — free file check on every order."
+          },
+          {
+            "q": "Where do you deliver?",
+            "a": "Pickup from our Vasai shop, or local delivery across Vasai–Virar–Nallasopara. Delivery fee is shown up front in the price (free above the threshold in the calculator)."
+          },
+          {
+            "q": "What is the minimum quantity?",
+            "a": "Sheet stickers from 1 sheet. Die-cut stickers from 20 pcs. Product labels from 50. Visiting cards from 100. No “500-piece trap”."
+          },
+          {
+            "q": "How fast is same-day?",
+            "a": "After you approve the WhatsApp proof and pay, most standard jobs are ready in about 4 hours during working hours. Complex die-cuts may need a little longer — we tell you before you confirm."
+          },
+          {
+            "q": "Are these final prices?",
+            "a": "Rates on this site are clearly marked PLACEHOLDER until our press rates are locked. The calculator still shows one GST-inclusive total with no hidden small-order fees."
+          }
+        ],
+        "extra": {
+          "ordering": [
+            [
+              "Can I order without a design?",
+              "Yes. Tell us what you need on WhatsApp. We can tweak a simple layout. For a full new design, we share options first."
+            ],
+            [
+              "How do I pay?",
+              "UPI or payment link after you approve the proof. Online payment gateway is coming soon."
+            ],
+            [
+              "Can I get a sample before a big order?",
+              "Yes, for bigger jobs ask us for a small sample print first."
+            ]
+          ],
+          "printing": [
+            [
+              "Will the colour match my screen?",
+              "Screens are brighter than paper. The WhatsApp proof shows the layout; for colour-critical jobs ask for a sample print."
+            ],
+            [
+              "What is bleed?",
+              "Extra 3 mm of your design beyond the cut line so no white edge shows after cutting."
+            ]
+          ]
+        }
+      },
+      "images": []
+    },
+    {
+      "id": "contact",
+      "url": "/contact",
+      "type": "static",
+      "seo": {
+        "title": "Contact Shalom Print | Evershine City, Vasai East",
+        "description": "Visit or call Shalom Print in Evershine City, Vasai East 401208. WhatsApp +91 96507 44197. Mon–Sat 10 AM–8 PM, Sun 11 AM–5 PM."
+      },
+      "outline": [
+        "H1: Visit / contact",
+        "Shalom Print — Digital Printing Solutions",
+        "Address: Evershine City, Vasai East, Palghar, Maharashtra, India 401208",
+        "Contacts: Kamlesh Gupta +91 72191 28867; Satyam Singh +91 96507 44197",
+        "WhatsApp orders: +91 96507 44197 (wa.me/919650744197)",
+        "Hours: Mon–Sat 10:00 AM–8:00 PM; Sunday 11:00 AM–5:00 PM. Same-day (~4 hrs) depends on approval time during working hours.",
+        "Open in Google Maps: https://www.google.com/maps/search/?api=1&query=Evershine+City%2C+Vasai+East%2C+Palghar%2C+Maharashtra+401208",
+        "Optional embedded map + simple enquiry form that opens WhatsApp with pre-filled text",
+        "Delivery area: Vasai · Virar · Nallasopara"
+      ],
+      "images": [
+        "contact-location-1200.webp"
+      ],
+      "note": "AI-generated illustration, not the real shop."
+    },
+    {
+      "id": "instant-price",
+      "url": "/instant-price",
+      "type": "static",
+      "seo": {
+        "title": "Instant Price Calculator | Shalom Print Vasai",
+        "description": "Pick product, material, size, quantity and finish to see one GST-inclusive price instantly. No login, no call for price. Placeholder rates."
+      },
+      "outline": [
+        "Move the existing calculator section here (Pick it. See it. Price it.)",
+        "Keep the 6 steps and live preview",
+        "Keep 'Continue to order' → /order",
+        "Rates are placeholder"
+      ],
+      "images": []
+    },
+    {
+      "id": "order",
+      "url": "/order",
+      "type": "existing",
+      "note": "Existing order page. Keep as is. Product pages can link with ?product=<sheet-sticker|diecut-sticker|product-label|visiting-card>.",
+      "seo": {
+        "title": "Place Your Print Order | Shalom Print Vasai",
+        "description": "Continue your price to an order. Send your file, approve proof on WhatsApp, pay by UPI, pick up or get delivery in Vasai."
+      }
+    },
+    {
+      "id": "not-found",
+      "url": "/404",
+      "type": "utility",
+      "seo": {
+        "title": "Page not found | Shalom Print",
+        "description": "This page does not exist. Browse printing products or contact Shalom Print in Vasai on WhatsApp."
+      },
+      "outline": [
+        "Friendly message",
+        "Links to Products, Contact, WhatsApp"
+      ]
+    }
+  ],
+  "otherPlaceholderSlots": {
+    "note": "Every empty/placeholder visual on the live site and the image to use. All images are AI-generated samples.",
+    "slots": [
+      {
+        "section": "Home › Products grid (4 cards)",
+        "currentState": "Gradient box with 'Sheet sticker photo' etc.",
+        "use": {
+          "sheet-stickers": {
+            "key": "sheet-stickers-1",
+            "alt": "Stack of colourful printed sticker sheets on a wooden desk with scissors",
+            "webp_large": {
+              "url": "/img/sheet-stickers-1-1200.webp",
+              "w": 1200,
+              "h": 900,
+              "bytes": 121646
+            },
+            "webp_small": {
+              "url": "/img/sheet-stickers-1-600.webp",
+              "w": 600,
+              "h": 450,
+              "bytes": 46992
+            },
+            "jpg_fallback": {
+              "url": "/img/sheet-stickers-1-1200.jpg",
+              "w": 1200,
+              "h": 900,
+              "bytes": 149378
+            },
+            "thumb_400": {
+              "url": "/img/sheet-stickers-1-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 30052
+            }
+          },
+          "die-cut-stickers": {
+            "key": "die-cut-stickers-1",
+            "alt": "Pile of vinyl die-cut stickers in different shapes with one peeling off",
+            "webp_large": {
+              "url": "/img/die-cut-stickers-1-1200.webp",
+              "w": 1200,
+              "h": 900,
+              "bytes": 94402
+            },
+            "webp_small": {
+              "url": "/img/die-cut-stickers-1-600.webp",
+              "w": 600,
+              "h": 450,
+              "bytes": 38974
+            },
+            "jpg_fallback": {
+              "url": "/img/die-cut-stickers-1-1200.jpg",
+              "w": 1200,
+              "h": 900,
+              "bytes": 144447
+            },
+            "thumb_400": {
+              "url": "/img/die-cut-stickers-1-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 25046
+            }
+          },
+          "product-labels": {
+            "key": "product-labels-1",
+            "alt": "Glass jars of pickle with printed wrap-around labels",
+            "webp_large": {
+              "url": "/img/product-labels-1-1200.webp",
+              "w": 1200,
+              "h": 900,
+              "bytes": 95436
+            },
+            "webp_small": {
+              "url": "/img/product-labels-1-600.webp",
+              "w": 600,
+              "h": 450,
+              "bytes": 33908
+            },
+            "jpg_fallback": {
+              "url": "/img/product-labels-1-1200.jpg",
+              "w": 1200,
+              "h": 900,
+              "bytes": 136685
+            },
+            "thumb_400": {
+              "url": "/img/product-labels-1-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 23148
+            }
+          },
+          "visiting-cards": {
+            "key": "visiting-cards-1",
+            "alt": "Premium matte business cards with S monogram on a dark desk",
+            "webp_large": {
+              "url": "/img/visiting-cards-1-1200.webp",
+              "w": 1200,
+              "h": 900,
+              "bytes": 48100
+            },
+            "webp_small": {
+              "url": "/img/visiting-cards-1-600.webp",
+              "w": 600,
+              "h": 450,
+              "bytes": 17686
+            },
+            "jpg_fallback": {
+              "url": "/img/visiting-cards-1-1200.jpg",
+              "w": 1200,
+              "h": 900,
+              "bytes": 97477
+            },
+            "thumb_400": {
+              "url": "/img/visiting-cards-1-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 11182
+            }
+          }
+        }
+      },
+      {
+        "section": "Home › Samples & early feedback (4 gallery cards)",
+        "currentState": "Gradient + 'PLACEHOLDER PHOTO' tag",
+        "use": [
+          {
+            "key": "gallery-cafe-labels",
+            "alt": "Café packaging labels",
+            "webp_large": {
+              "url": "/img/gallery-cafe-labels-1200.webp",
+              "w": 1200,
+              "h": 900,
+              "bytes": 64368
+            },
+            "webp_small": {
+              "url": "/img/gallery-cafe-labels-600.webp",
+              "w": 600,
+              "h": 450,
+              "bytes": 25046
+            },
+            "jpg_fallback": {
+              "url": "/img/gallery-cafe-labels-1200.jpg",
+              "w": 1200,
+              "h": 900,
+              "bytes": 128738
+            },
+            "thumb_400": {
+              "url": "/img/gallery-cafe-labels-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 14370
+            },
+            "title": "Café packaging labels",
+            "linksTo": "/products/product-labels"
+          },
+          {
+            "key": "gallery-event-die-cut",
+            "alt": "Event die-cut stickers",
+            "webp_large": {
+              "url": "/img/gallery-event-die-cut-1200.webp",
+              "w": 1200,
+              "h": 900,
+              "bytes": 78088
+            },
+            "webp_small": {
+              "url": "/img/gallery-event-die-cut-600.webp",
+              "w": 600,
+              "h": 450,
+              "bytes": 31430
+            },
+            "jpg_fallback": {
+              "url": "/img/gallery-event-die-cut-1200.jpg",
+              "w": 1200,
+              "h": 900,
+              "bytes": 145496
+            },
+            "thumb_400": {
+              "url": "/img/gallery-event-die-cut-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 22668
+            },
+            "title": "Event die-cut stickers",
+            "linksTo": "/products/die-cut-stickers"
+          },
+          {
+            "key": "gallery-realestate-cards",
+            "alt": "Real-estate visiting cards",
+            "webp_large": {
+              "url": "/img/gallery-realestate-cards-1200.webp",
+              "w": 1200,
+              "h": 900,
+              "bytes": 72238
+            },
+            "webp_small": {
+              "url": "/img/gallery-realestate-cards-600.webp",
+              "w": 600,
+              "h": 450,
+              "bytes": 27698
+            },
+            "jpg_fallback": {
+              "url": "/img/gallery-realestate-cards-1200.jpg",
+              "w": 1200,
+              "h": 900,
+              "bytes": 130261
+            },
+            "thumb_400": {
+              "url": "/img/gallery-realestate-cards-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 16558
+            },
+            "title": "Real-estate visiting cards",
+            "linksTo": "/products/visiting-cards"
+          },
+          {
+            "key": "gallery-promo-sheets",
+            "alt": "12×18 promo sheets",
+            "webp_large": {
+              "url": "/img/gallery-promo-sheets-1200.webp",
+              "w": 1200,
+              "h": 900,
+              "bytes": 131178
+            },
+            "webp_small": {
+              "url": "/img/gallery-promo-sheets-600.webp",
+              "w": 600,
+              "h": 450,
+              "bytes": 52708
+            },
+            "jpg_fallback": {
+              "url": "/img/gallery-promo-sheets-1200.jpg",
+              "w": 1200,
+              "h": 900,
+              "bytes": 142028
+            },
+            "thumb_400": {
+              "url": "/img/gallery-promo-sheets-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 35180
+            },
+            "title": "12×18 promo sheets",
+            "linksTo": "/products/sheet-stickers"
+          }
+        ],
+        "remark": "AI-generated samples. Keep a small 'Sample' note until real job photos exist."
+      },
+      {
+        "section": "How it works (4 steps)",
+        "currentState": "Number + text only, no image",
+        "use": [
+          {
+            "step": 1,
+            "key": "how-1-upload",
+            "alt": "Upload your design from home",
+            "webp_large": {
+              "url": "/img/how-1-upload-1024.webp",
+              "w": 1024,
+              "h": 1024,
+              "bytes": 103562
+            },
+            "webp_small": {
+              "url": "/img/how-1-upload-512.webp",
+              "w": 512,
+              "h": 512,
+              "bytes": 39304
+            },
+            "jpg_fallback": {
+              "url": "/img/how-1-upload-1024.jpg",
+              "w": 1024,
+              "h": 1024,
+              "bytes": 145975
+            },
+            "thumb_400": {
+              "url": "/img/how-1-upload-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 27044
+            }
+          },
+          {
+            "step": 2,
+            "key": "how-2-proof",
+            "alt": "Proof on WhatsApp",
+            "webp_large": {
+              "url": "/img/how-2-proof-1024.webp",
+              "w": 1024,
+              "h": 1024,
+              "bytes": 38134
+            },
+            "webp_small": {
+              "url": "/img/how-2-proof-512.webp",
+              "w": 512,
+              "h": 512,
+              "bytes": 15486
+            },
+            "jpg_fallback": {
+              "url": "/img/how-2-proof-1024.jpg",
+              "w": 1024,
+              "h": 1024,
+              "bytes": 85629
+            },
+            "thumb_400": {
+              "url": "/img/how-2-proof-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 11250
+            }
+          },
+          {
+            "step": 3,
+            "key": "how-3-pay",
+            "alt": "Approve and pay by UPI",
+            "webp_large": {
+              "url": "/img/how-3-pay-1024.webp",
+              "w": 1024,
+              "h": 1024,
+              "bytes": 64444
+            },
+            "webp_small": {
+              "url": "/img/how-3-pay-512.webp",
+              "w": 512,
+              "h": 512,
+              "bytes": 26364
+            },
+            "jpg_fallback": {
+              "url": "/img/how-3-pay-1024.jpg",
+              "w": 1024,
+              "h": 1024,
+              "bytes": 121338
+            },
+            "thumb_400": {
+              "url": "/img/how-3-pay-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 18298
+            }
+          },
+          {
+            "step": 4,
+            "key": "how-4-pickup",
+            "alt": "Pickup or delivery in Vasai",
+            "webp_large": {
+              "url": "/img/how-4-pickup-1024.webp",
+              "w": 1024,
+              "h": 1024,
+              "bytes": 81632
+            },
+            "webp_small": {
+              "url": "/img/how-4-pickup-512.webp",
+              "w": 512,
+              "h": 512,
+              "bytes": 29950
+            },
+            "jpg_fallback": {
+              "url": "/img/how-4-pickup-1024.jpg",
+              "w": 1024,
+              "h": 1024,
+              "bytes": 152856
+            },
+            "thumb_400": {
+              "url": "/img/how-4-pickup-thumb-400.webp",
+              "w": 400,
+              "h": 400,
+              "bytes": 21058
+            }
+          }
+        ]
+      },
+      {
+        "section": "Trade band",
+        "currentState": "Dark gradient only",
+        "use": {
+          "key": "trade-band",
+          "alt": "Digital print shop with printer and paper cutter",
+          "webp_large": {
+            "url": "/img/trade-band-1280.webp",
+            "w": 1280,
+            "h": 720,
+            "bytes": 41984
+          },
+          "webp_small": {
+            "url": "/img/trade-band-640.webp",
+            "w": 640,
+            "h": 360,
+            "bytes": 14582
+          },
+          "jpg_fallback": {
+            "url": "/img/trade-band-1280.jpg",
+            "w": 1280,
+            "h": 720,
+            "bytes": 85794
+          }
+        },
+        "remark": "Optional background; text on the left dark area."
+      },
+      {
+        "section": "About page (new)",
+        "use": {
+          "key": "about-shop",
+          "alt": "Inside the Shalom Print shop",
+          "webp_large": {
+            "url": "/img/about-shop-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 50442
+          },
+          "webp_small": {
+            "url": "/img/about-shop-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 20860
+          },
+          "jpg_fallback": {
+            "url": "/img/about-shop-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 100313
+          },
+          "thumb_400": {
+            "url": "/img/about-shop-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 13138
+          }
+        }
+      },
+      {
+        "section": "Contact page (new)",
+        "use": {
+          "key": "contact-location",
+          "alt": "Shalom Print shopfront at Evershine City",
+          "webp_large": {
+            "url": "/img/contact-location-1200.webp",
+            "w": 1200,
+            "h": 900,
+            "bytes": 110408
+          },
+          "webp_small": {
+            "url": "/img/contact-location-600.webp",
+            "w": 600,
+            "h": 450,
+            "bytes": 41216
+          },
+          "jpg_fallback": {
+            "url": "/img/contact-location-1200.jpg",
+            "w": 1200,
+            "h": 900,
+            "bytes": 140846
+          },
+          "thumb_400": {
+            "url": "/img/contact-location-thumb-400.webp",
+            "w": 400,
+            "h": 400,
+            "bytes": 24472
+          }
+        }
+      },
+      {
+        "section": "Calculator live preview",
+        "currentState": "CSS-drawn shape (not an image slot)",
+        "use": null,
+        "remark": "Left as is."
+      },
+      {
+        "section": "Why we're different (5 cards)",
+        "currentState": "Text only",
+        "use": null,
+        "remark": "No image slot."
+      }
+    ]
+  },
+  "research": {
+    "sitesViewed": [
+      {
+        "site": "Printo.in (home, FAQs)",
+        "notes": "Nav by use case: business cards, marketing materials, stationery, packaging labels, signage, gifts. Strong FAQ text; same-day delivery in select cities; low MOQ messaging."
+      },
+      {
+        "site": "Vistaprint India (home)",
+        "notes": "Category tiles with 'Starting at ₹…'. Labels, Stickers & Packaging carousel with Sheet Stickers and Product & Packaging Labels as sub-products. Signs, banners and posters grouped separately."
+      },
+      {
+        "site": "Sticker Mule (custom stickers)",
+        "notes": "Benefit line first (min qty, free proof, turnaround), then shape/type chip list (circle, rectangle, kiss-cut…), durability section, reviews with rating and count, FAQ."
+      },
+      {
+        "site": "MOO (business cards)",
+        "notes": "Cards sold by paper and by size. Each variant shows 'From £X for 50' with 3–4 spec bullets (gsm, finish). Free sample pack CTA."
+      },
+      {
+        "site": "Zoomin (home)",
+        "notes": "Product categories with long SEO intro and FAQs, occasion-based shopping, discount badges."
+      },
+      {
+        "site": "PrintStop (home)",
+        "notes": "'Why choose us' trust row, 100+ product types, popular categories, guides on paper types and customisation, process explainer."
+      },
+      {
+        "site": "Canva Print",
+        "notes": "Page fetch failed; not used."
+      }
+    ],
+    "productPageStructure": [
+      "Breadcrumb",
+      "Gallery left (large image + 2–3 thumbs), key info right",
+      "Title + one-line value, from-price, min order",
+      "Option pickers (size, material, finish, quantity)",
+      "Primary CTA (Order / WhatsApp), sticky on mobile",
+      "Features/specs bullets",
+      "Use-cases",
+      "How to order / turnaround",
+      "File guidelines",
+      "FAQ accordion",
+      "Related products",
+      "Reviews/trust (only real content; placeholder tags until then)"
+    ],
+    "navigation": {
+      "header": "Logo | Products (mega menu) | Instant price | How it works | About | FAQ | Contact | WhatsApp button. Mobile: hamburger with accordion for Products and a sticky WhatsApp button.",
+      "megaMenu": "4 columns (one per category) each with a heading link and its product list; right-hand promo block with an image and 'Ask on WhatsApp'. All 14 products fit without scrolling. Optional small 1:1 category thumbs (provided, 400px).",
+      "breadcrumbs": "Show on /products, category and product pages. Add BreadcrumbList JSON-LD.",
+      "relatedProducts": "3–4 cards at the bottom of the product page (see each product's relatedProducts).",
+      "footer": "Repeat categories + contact + hours."
+    },
+    "takeaways": [
+      "Lead with benefit + minimum order (Sticker Mule style): 'from 1 sheet', 'from 20 pcs' — Shalom's low MOQ is the selling point.",
+      "Show 'from ₹X' on every card and product page (Vistaprint, MOO) and keep the PLACEHOLDER tag.",
+      "Group the menu by what the customer wants, not by machine: Stickers & Labels, Cards & Stationery, Flyers & Marketing, Invitations & Events.",
+      "Put file guidelines and FAQ near the order button — it removes WhatsApp back-and-forth.",
+      "Mobile: sticky Order/WhatsApp bar; category filters as chips."
+    ],
+    "seoNotes": [
+      "The site is a client-side React SPA. For unique titles/metas per URL use prerendering/static generation (e.g. vite-ssg) or at least react-helmet, plus a sitemap with all URLs.",
+      "Server rewrite: unknown paths must serve index.html. An .htaccess exists in the deploy; the developer must check that /products/<slug> deep links work.",
+      "Update sitemap.xml with all URLs in this spec.",
+      "Add Product/FAQPage/BreadcrumbList JSON-LD; leave price out of Product schema while rates are placeholders."
+    ]
+  },
+  "menuStructure": [
+    {
+      "label": "Stickers & Labels",
+      "url": "/products/category/stickers-labels",
+      "thumb": "/img/sheet-stickers-1-thumb-400.webp",
+      "items": [
+        {
+          "label": "Sheet stickers (12×18)",
+          "url": "/products/sheet-stickers"
+        },
+        {
+          "label": "Die-cut stickers",
+          "url": "/products/die-cut-stickers"
+        },
+        {
+          "label": "Product labels",
+          "url": "/products/product-labels"
+        },
+        {
+          "label": "Hang tags",
+          "url": "/products/hang-tags"
+        }
+      ],
+      "subItems": []
+    },
+    {
+      "label": "Cards & Stationery",
+      "url": "/products/category/cards-stationery",
+      "thumb": "/img/visiting-cards-1-thumb-400.webp",
+      "items": [
+        {
+          "label": "Visiting cards",
+          "url": "/products/visiting-cards"
+        },
+        {
+          "label": "Letterheads",
+          "url": "/products/letterheads"
+        },
+        {
+          "label": "Envelopes",
+          "url": "/products/envelopes"
+        }
+      ]
+    },
+    {
+      "label": "Flyers & Marketing",
+      "url": "/products/category/marketing-print",
+      "thumb": "/img/flyers-pamphlets-1-thumb-400.webp",
+      "items": [
+        {
+          "label": "Flyers & pamphlets",
+          "url": "/products/flyers-pamphlets"
+        },
+        {
+          "label": "Brochures",
+          "url": "/products/brochures"
+        },
+        {
+          "label": "Posters",
+          "url": "/products/posters"
+        },
+        {
+          "label": "Menu cards",
+          "url": "/products/menu-cards"
+        }
+      ]
+    },
+    {
+      "label": "Invitations & Events",
+      "url": "/products/category/invitations-events",
+      "thumb": "/img/invitation-cards-1-thumb-400.webp",
+      "items": [
+        {
+          "label": "Invitation cards",
+          "url": "/products/invitation-cards"
+        },
+        {
+          "label": "ID cards",
+          "url": "/products/id-cards"
+        },
+        {
+          "label": "Certificates",
+          "url": "/products/certificates"
+        }
+      ]
+    }
+  ],
+  "subcategories": []
+}

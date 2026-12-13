@@ -1,24 +1,165 @@
-import { Link } from 'react-router-dom'
 import { Calculator } from '../components/Calculator'
 import { Hero } from '../components/Hero'
+import { Picture, productPictureProps } from '../components/Picture'
+import { ProductCard } from '../components/ProductCard'
+import { Seo, localBusinessJsonLd } from '../components/Seo'
 import {
   brand,
   howItWorks,
-  products,
   reviewsPlaceholder,
   whyDifferent,
-  workPlaceholders,
 } from '../config/brand'
+import {
+  categories,
+  getPageSeo,
+  getProduct,
+  products,
+  slotBySection,
+} from '../data/catalog'
 import { whatsappChatUrl } from '../utils/whatsapp'
 
+type GalleryItem = {
+  key: string
+  alt: string
+  title: string
+  linksTo: string
+  webp_large: { url: string; w: number; h: number }
+  webp_small: { url: string; w: number; h: number }
+  jpg_fallback: { url: string; w: number; h: number }
+}
+
+type HowImg = {
+  step: number
+  alt: string
+  webp_large: { url: string; w: number; h: number }
+  webp_small: { url: string; w: number; h: number }
+  jpg_fallback: { url: string }
+}
+
+type TradeImg = {
+  alt: string
+  webp_large: { url: string; w: number; h: number }
+  webp_small: { url: string; w: number; h: number }
+  jpg_fallback: { url: string }
+}
+
+const featuredSlugs = [
+  'sheet-stickers',
+  'die-cut-stickers',
+  'product-labels',
+  'visiting-cards',
+  'flyers-pamphlets',
+  'invitation-cards',
+  'letterheads',
+  'posters',
+]
+
 export function Home() {
+  const seo = getPageSeo('/')
+  const homeProducts = slotBySection('Products grid')?.use as Record<
+    string,
+    {
+      alt: string
+      webp_large: { url: string; w: number; h: number }
+      webp_small: { url: string; w: number; h: number }
+      jpg_fallback: { url: string; w: number; h: number }
+    }
+  >
+  const gallery = (slotBySection('Samples')?.use || []) as GalleryItem[]
+  const howImgs = (slotBySection('How it works')?.use || []) as HowImg[]
+  const trade = slotBySection('Trade band')?.use as TradeImg
+  const featured = featuredSlugs
+    .map((s) => getProduct(s))
+    .filter(Boolean)
+    .slice(0, 8)
+
   return (
     <>
+      <Seo
+        title={seo.title}
+        description={seo.description}
+        path="/"
+        jsonLd={localBusinessJsonLd()}
+      />
       <Hero />
 
       <section className="section calc-section" id="calculator">
         <div className="wrap">
           <Calculator />
+          <p style={{ marginTop: '1rem' }}>
+            <a href="/instant-price">Open full Instant price page →</a>
+          </p>
+        </div>
+      </section>
+
+      <section className="section" id="products" style={{ background: 'var(--white)' }}>
+        <div className="wrap">
+          <div className="section-head">
+            <p className="eyebrow">Products</p>
+            <h2>What we print</h2>
+            <p>
+              Stickers, labels, visiting cards, flyers and more — each with its
+              own page, options and WhatsApp order.
+            </p>
+          </div>
+
+          <div className="cat-tiles">
+            {categories.map((c) => (
+              <a className="cat-tile" href={c.url} key={c.slug}>
+                <img
+                  src={c.thumb.url}
+                  alt=""
+                  width={72}
+                  height={72}
+                  loading="lazy"
+                />
+                <div>
+                  <h3>{c.name}</h3>
+                  <p>{c.blurb}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+
+          <div className="product-grid home-product-grid">
+            {(['sheet-stickers', 'die-cut-stickers', 'product-labels', 'visiting-cards'] as const).map(
+              (slug) => {
+                const p = getProduct(slug)
+                const img = homeProducts?.[slug]
+                if (!p || !img) return null
+                return (
+                  <a key={slug} className="product-tile" href={p.url}>
+                    <div className="product-tile__media">
+                      <Picture
+                        {...productPictureProps(img, {
+                          sizes: '(max-width: 560px) 100vw, 280px',
+                        })}
+                      />
+                    </div>
+                    <div>
+                      <h3>{p.name}</h3>
+                      <p>{p.pitch}</p>
+                      <div className="product-tile__price">
+                        {p.price.label}{' '}
+                        <span className="badge-placeholder">Placeholder</span>
+                      </div>
+                    </div>
+                  </a>
+                )
+              },
+            )}
+          </div>
+
+          <div className="product-cards" style={{ marginTop: '1.5rem' }}>
+            {featured.map((p) =>
+              p ? <ProductCard key={p.slug} product={p} /> : null,
+            )}
+          </div>
+          <p style={{ marginTop: '1.25rem' }}>
+            <a className="btn btn-ghost" href="/products">
+              View all {products.length} products
+            </a>
+          </p>
         </div>
       </section>
 
@@ -32,53 +173,32 @@ export function Home() {
               across {brand.deliveryAreas}.
             </p>
           </div>
-          <ol className="steps">
-            {howItWorks.map((s) => (
-              <li className="step" key={s.step}>
-                <div className="step__num">0{s.step}</div>
-                <h3>{s.title}</h3>
-                <p>{s.body}</p>
-              </li>
-            ))}
+          <ol className="how-grid">
+            {howItWorks.map((s) => {
+              const img = howImgs.find((i) => i.step === s.step)
+              return (
+                <li className="how-card" key={s.step}>
+                  {img ? (
+                    <Picture
+                      webpSrcSet={`${img.webp_small.url} ${img.webp_small.w}w, ${img.webp_large.url} ${img.webp_large.w}w`}
+                      jpgSrc={img.jpg_fallback.url}
+                      alt={img.alt}
+                      width={img.webp_large.w}
+                      height={img.webp_large.h}
+                      sizes="(max-width: 760px) 50vw, 220px"
+                      loading="lazy"
+                    />
+                  ) : null}
+                  <div className="step__num">0{s.step}</div>
+                  <h3>{s.title}</h3>
+                  <p>{s.body}</p>
+                </li>
+              )
+            })}
           </ol>
-        </div>
-      </section>
-
-      <section className="section" id="products" style={{ background: 'var(--white)' }}>
-        <div className="wrap">
-          <div className="section-head">
-            <p className="eyebrow">Products</p>
-            <h2>What we print first</h2>
-            <p>
-              Sheet stickers, die-cuts, labels, visiting cards — with matte /
-              gloss / velvet lamination and full die-cutting in-house.
-            </p>
-          </div>
-          <div className="product-grid">
-            {products.map((p) => (
-              <a
-                key={p.id}
-                className="product-tile"
-                href={`/#calculator`}
-                onClick={(e) => {
-                  e.preventDefault()
-                  document.getElementById('calculator')?.scrollIntoView({
-                    behavior: 'smooth',
-                  })
-                }}
-              >
-                <div className="product-tile__media">{p.photoPlaceholder}</div>
-                <div>
-                  <h3>{p.name}</h3>
-                  <p>{p.blurb}</p>
-                  <div className="product-tile__price">
-                    {p.fromPriceLabel}{' '}
-                    <span className="badge-placeholder">Placeholder</span>
-                  </div>
-                </div>
-              </a>
-            ))}
-          </div>
+          <p style={{ marginTop: '1.25rem' }}>
+            <a href="/how-it-works">Full how it works →</a>
+          </p>
         </div>
       </section>
 
@@ -103,7 +223,17 @@ export function Home() {
         </div>
       </section>
 
-      <section className="trade-strip" id="trade">
+      <section
+        className="trade-strip trade-strip--photo"
+        id="trade"
+        style={
+          trade
+            ? {
+                backgroundImage: `linear-gradient(100deg, rgba(14,42,52,0.92), rgba(35,31,32,0.88) 50%, rgba(58,16,40,0.9)), url(${trade.webp_large.url})`,
+              }
+            : undefined
+        }
+      >
         <div className="wrap trade-strip__inner">
           <div>
             <p className="eyebrow" style={{ color: 'var(--yellow)' }}>
@@ -136,20 +266,28 @@ export function Home() {
       <section className="section" id="work">
         <div className="wrap">
           <div className="section-head">
-            <p className="eyebrow">Real work + reviews</p>
+            <p className="eyebrow">Samples</p>
             <h2>Samples &amp; early feedback</h2>
             <p>
-              Placeholders until we shoot the first jobs — clearly marked so
-              nothing pretends to be live customer content.
+              Sample visuals for the kinds of jobs we print — tap through to
+              product pages.
             </p>
           </div>
           <div className="work-grid">
-            {workPlaceholders.map((w) => (
-              <article className="work-tile" key={w.title}>
-                <span className="badge-placeholder">Placeholder photo</span>
-                <span className="work-tile__tag">{w.tag}</span>
+            {gallery.map((w) => (
+              <a className="work-tile work-tile--photo" href={w.linksTo} key={w.key}>
+                <Picture
+                  webpSrcSet={`${w.webp_small.url} 600w, ${w.webp_large.url} 1200w`}
+                  jpgSrc={w.jpg_fallback.url}
+                  alt={w.alt}
+                  width={w.webp_large.w}
+                  height={w.webp_large.h}
+                  sizes="(max-width: 800px) 50vw, 25vw"
+                  loading="lazy"
+                />
+                <span className="work-tile__tag">Sample</span>
                 <h3>{w.title}</h3>
-              </article>
+              </a>
             ))}
           </div>
           <div className="reviews">
@@ -166,9 +304,9 @@ export function Home() {
             ))}
           </div>
           <p style={{ marginTop: '1.5rem' }}>
-            <Link className="btn btn-ghost" to="/order">
+            <a className="btn btn-ghost" href="/order">
               Start an order
-            </Link>
+            </a>
           </p>
         </div>
       </section>

@@ -1,0 +1,17 @@
+import { Calculator } from '../components/Calculator'
+import { Seo } from '../components/Seo'
+import { getPageSeo } from '../data/catalog'
+
+export function InstantPrice() {
+  const seo = getPageSeo('/instant-price')
+  return (
+    <>
+      <Seo title={seo.title} description={seo.description} path="/instant-price" />
+      <section className="section calc-section">
+        <div className="wrap">
+          <Calculator />
+        </div>
+      </section>
+    </>
+  )
+}

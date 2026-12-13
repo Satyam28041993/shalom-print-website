@@ -1,9 +1,10 @@
 import { brand, faqs } from '../config/brand'
+import { categories } from '../data/catalog'
 import { Contacts } from './Contacts'
 
 export function Footer() {
   return (
-    <footer className="site-footer" id="contact">
+    <footer className="site-footer" id="site-footer">
       <div className="wrap footer-grid">
         <div>
           <p className="eyebrow" style={{ color: 'var(--yellow)' }}>
@@ -21,43 +22,50 @@ export function Footer() {
             <a
               className="btn btn-secondary"
               style={{ minHeight: 42, padding: '0.45rem 0.95rem' }}
-              href={brand.mapsUrl}
-              target="_blank"
-              rel="noreferrer"
+              href="/contact"
             >
-              Open in Google Maps
+              Contact page
             </a>
           </p>
         </div>
 
-        <div id="hours">
-          <h3>Hours</h3>
+        <div>
+          <h3>Explore</h3>
           <ul style={{ listStyle: 'none', padding: 0, margin: '0.5rem 0 0' }}>
-            {brand.hours.map((h) => (
-              <li key={h.days} style={{ marginBottom: '0.35rem' }}>
-                <strong>{h.days}</strong>
-                <br />
-                {h.time}
+            <li>
+              <a href="/products">All products</a>
+            </li>
+            {categories.map((c) => (
+              <li key={c.slug}>
+                <a href={c.url}>{c.name}</a>
               </li>
             ))}
+            <li>
+              <a href="/how-it-works">How it works</a>
+            </li>
+            <li>
+              <a href="/about">About</a>
+            </li>
+            <li>
+              <a href="/instant-price">Instant price</a>
+            </li>
+            <li>
+              <a href="/faq">FAQ</a>
+            </li>
           </ul>
-          <p
-            className="muted-note"
-            style={{ color: 'rgba(255,255,255,0.55)', marginTop: '1rem' }}
-          >
-            Same-day (~{brand.promiseHours} hrs) depends on approval time during
-            working hours.
-          </p>
         </div>
 
         <div className="faq" id="faq">
           <h3>FAQs</h3>
-          {faqs.map((item) => (
+          {faqs.slice(0, 4).map((item) => (
             <details key={item.q}>
               <summary>{item.q}</summary>
               <p>{item.a}</p>
             </details>
           ))}
+          <p style={{ marginTop: '0.75rem' }}>
+            <a href="/faq">More FAQs →</a>
+          </p>
         </div>
       </div>
 
