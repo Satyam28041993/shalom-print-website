@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Shalom Print">
+  <rect width="64" height="64" rx="14" fill="#231F20"/>
+  <path d="M12 18h40c-6 4-14 6-20 6S18 22 12 18Z" fill="#00AEEF"/>
+  <path d="M12 28h40c-6 4-14 6-20 6S18 32 12 28Z" fill="#EC008C"/>
+  <path d="M12 38h40c-6 4-14 6-20 6S18 42 12 38Z" fill="#FFF200"/>
+  <path d="M12 48h40c-6 4-14 6-20 6S18 52 12 48Z" fill="#FFFFFF"/>
+</svg>
