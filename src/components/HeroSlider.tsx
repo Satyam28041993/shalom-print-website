@@ -55,7 +55,7 @@ export const heroSlides: HeroSlide[] = [
   },
 ]
 
-const INTERVAL_MS = 4000
+const INTERVAL_MS = 2500
 
 function usePrefersReducedMotion() {
   const [reduced, setReduced] = useState(false)
@@ -69,10 +69,23 @@ function usePrefersReducedMotion() {
   return reduced
 }
 
+function useCanHoverPause() {
+  const [ok, setOk] = useState(false)
+  useEffect(() => {
+    const mq = window.matchMedia('(hover: hover) and (pointer: fine)')
+    const update = () => setOk(mq.matches)
+    update()
+    mq.addEventListener('change', update)
+    return () => mq.removeEventListener('change', update)
+  }, [])
+  return ok
+}
+
 export function HeroSlider() {
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
   const reducedMotion = usePrefersReducedMotion()
+  const canHoverPause = useCanHoverPause()
   const touchX = useRef<number | null>(null)
   const count = heroSlides.length
 
@@ -111,45 +124,44 @@ export function HeroSlider() {
   return (
     <div
       className="hero-slider"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocusCapture={() => setPaused(true)}
-      onBlurCapture={(e) => {
-        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
-          setPaused(false)
-        }
+      aria-hidden={false}
+      onMouseEnter={() => {
+        if (canHoverPause) setPaused(true)
+      }}
+      onMouseLeave={() => {
+        if (canHoverPause) setPaused(false)
+      }}
+      onPointerDown={onPointerDown}
+      onPointerUp={onPointerUp}
+      onPointerCancel={() => {
+        touchX.current = null
       }}
     >
-      <div
-        className="hero-slider__viewport"
-        onPointerDown={onPointerDown}
-        onPointerUp={onPointerUp}
-        onPointerCancel={() => {
-          touchX.current = null
-        }}
-      >
+      <div className="hero-slider__viewport">
         {heroSlides.map((slide, i) => {
           const active = i === index
           const eager = i === 0
           return (
             <figure
               key={slide.id}
-              className={`hero-slider__slide${active ? ' is-active' : ''}`}
+              className={`hero-slider__slide${active ? ' is-active' : ''}${
+                reducedMotion ? '' : ' can-kenburns'
+              }`}
               aria-hidden={!active}
             >
               <picture>
                 <source
                   type="image/webp"
                   srcSet={`${slide.src640Webp} 640w, ${slide.src1152Webp} 1152w`}
-                  sizes="(max-width: 860px) 92vw, 540px"
+                  sizes="100vw"
                 />
                 <img
                   src={slide.src1152Jpg}
                   srcSet={`${slide.src640Jpg} 640w, ${slide.src1152Jpg} 1152w`}
-                  sizes="(max-width: 860px) 92vw, 540px"
+                  sizes="100vw"
                   width={1152}
                   height={864}
-                  alt={slide.alt}
+                  alt={active ? slide.alt : ''}
                   loading={eager ? 'eager' : 'lazy'}
                   decoding={eager ? 'sync' : 'async'}
                   {...(eager
@@ -158,24 +170,30 @@ export function HeroSlider() {
                   draggable={false}
                 />
               </picture>
-              <figcaption className="hero-slider__caption">
-                {slide.caption}
-              </figcaption>
             </figure>
           )
         })}
+        <div className="hero-slider__scrim" aria-hidden="true" />
       </div>
 
-      <div className="hero-slider__controls">
+      <p className="hero-slider__caption" aria-live="polite">
+        {heroSlides[index].caption}
+      </p>
+
+      <div className="hero-slider__chrome">
         <button
           type="button"
-          className="hero-slider__nav"
+          className="hero-slider__nav hero-slider__nav--prev"
           aria-label="Previous slide"
           onClick={prev}
         >
           ‹
         </button>
-        <div className="hero-slider__dots" role="tablist" aria-label="Hero slides">
+        <div
+          className="hero-slider__dots"
+          role="tablist"
+          aria-label="Hero slides"
+        >
           {heroSlides.map((slide, i) => (
             <button
               key={slide.id}
@@ -190,17 +208,13 @@ export function HeroSlider() {
         </div>
         <button
           type="button"
-          className="hero-slider__nav"
+          className="hero-slider__nav hero-slider__nav--next"
           aria-label="Next slide"
           onClick={next}
         >
           ›
         </button>
       </div>
-
-      <p className="sr-only" aria-live="polite">
-        {heroSlides[index].caption}
-      </p>
     </div>
   )
 }

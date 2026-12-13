@@ -9,8 +9,8 @@ function WhatsAppIcon() {
   return (
     <svg
       viewBox="0 0 24 24"
-      width="20"
-      height="20"
+      width="18"
+      height="18"
       aria-hidden="true"
       fill="currentColor"
     >
@@ -19,31 +19,51 @@ function WhatsAppIcon() {
   )
 }
 
+function PinIcon() {
+  return (
+    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="currentColor">
+      <path d="M8 1.5a4.2 4.2 0 0 0-4.2 4.2c0 2.9 3.3 7.4 3.9 8.2a.4.4 0 0 0 .6 0c.6-.8 3.9-5.3 3.9-8.2A4.2 4.2 0 0 0 8 1.5Zm0 6a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6Z" />
+    </svg>
+  )
+}
+
+function CheckIcon() {
+  return (
+    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="currentColor">
+      <path d="M6.4 11.3 3.2 8.1l1.1-1.1 2.1 2.1 5-5.1 1.1 1.1-6.1 6.2Z" />
+    </svg>
+  )
+}
+
+function BillIcon() {
+  return (
+    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="currentColor">
+      <path d="M3 2.5h10a.8.8 0 0 1 .8.8v9.4a.8.8 0 0 1-.8.8H3a.8.8 0 0 1-.8-.8V3.3a.8.8 0 0 1 .8-.8Zm1.2 2v1.2h7.6V4.5H4.2Zm0 2.6v1.2h5.2V7.1H4.2Zm0 2.6v1.2h4V9.7h-4Z" />
+    </svg>
+  )
+}
+
 export function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-heading">
-      <div className="hero__grid" aria-hidden="true" />
-      <div className="hero__cmyk hero__cmyk--1" aria-hidden="true" />
-      <div className="hero__cmyk hero__cmyk--2" aria-hidden="true" />
+      <HeroSlider />
 
-      <div className="wrap hero__layout">
-        <div className="hero__media">
-          <HeroSlider />
-        </div>
-
+      <div className="wrap hero__inner">
         <div className="hero__content">
-          <p className="hero__brand">
-            SHALOM <span>PRINT</span>
-          </p>
-          <p className="hero__positioning">{brand.positioning}</p>
+          <p className="hero__eyebrow">{brand.positioning}</p>
           <h1 id="hero-heading">
-            Line mein khade rehna band. Ghar baithe order karo — WhatsApp pe
-            approve, {brand.promiseHours} ghante mein ready.
+            <span className="hero__headline">
+              Line mein khade rehna band. Ghar baithe order karo
+            </span>
+            <span className="hero__highlight">
+              WhatsApp pe approve, {brand.promiseHours} ghante mein ready.
+            </span>
           </h1>
           <p className="hero__lead">
-            Instant price online. File check + proof on every order. Pickup in{' '}
-            {brand.city} or delivery across {brand.deliveryAreas}.
+            Instant price online. File check + proof on every order. Pickup or
+            delivery across {brand.deliveryAreas}.
           </p>
+
           <div className="hero__actions">
             <a
               className="btn btn-hero-wa"
@@ -52,17 +72,30 @@ export function Hero() {
               rel="noreferrer"
             >
               <WhatsAppIcon />
-              WhatsApp pe order karo
+              <span className="btn-label-full">WhatsApp pe order karo</span>
+              <span className="btn-label-short">WhatsApp order</span>
             </a>
-            <a className="btn btn-secondary" href="#calculator">
-              Instant price dekho
+            <a className="btn btn-hero-price" href="#calculator">
+              <span className="btn-label-full">Instant price dekho</span>
+              <span className="btn-label-short">Price dekho</span>
             </a>
           </div>
+
           <ul className="hero__trust" aria-label="Trust points">
-            <li className="pill">{brand.deliveryAreas} delivery</li>
-            <li className="pill">GST bill</li>
-            <li className="pill">Free file check</li>
+            <li className="hero__chip">
+              <PinIcon />
+              <span>Vasai–Virar–Nallasopara delivery</span>
+            </li>
+            <li className="hero__chip">
+              <CheckIcon />
+              <span>Free file check</span>
+            </li>
+            <li className="hero__chip">
+              <BillIcon />
+              <span>GST bill</span>
+            </li>
           </ul>
+
           <p className="sr-only">
             Continue to <Link to="/order">order page</Link> after pricing.
           </p>
