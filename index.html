@@ -26,6 +26,28 @@
 
     <link rel="canonical" href="https://shalomprint.printsahaj.com/" />
 
+    <!-- LCP: first hero slide — mobile portrait vs desktop landscape -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/hero/stickers-m-768.webp"
+      imagesrcset="/hero/stickers-m-480.webp 480w, /hero/stickers-m-768.webp 768w"
+      imagesizes="100vw"
+      media="(max-width: 767px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/hero/stickers-1152.webp"
+      imagesrcset="/hero/stickers-640.webp 640w, /hero/stickers-1152.webp 1152w"
+      imagesizes="100vw"
+      media="(min-width: 768px)"
+      fetchpriority="high"
+    />
+
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Shalom Print" />
     <meta property="og:locale" content="en_IN" />

@@ -396,11 +396,17 @@ p {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center top;
   display: block;
   user-select: none;
   -webkit-user-drag: none;
   transform: scale(1);
+}
+
+@media (min-width: 768px) {
+  .hero-slider__slide img {
+    object-position: center;
+  }
 }
 
 .hero-slider__slide.can-kenburns.is-active img {

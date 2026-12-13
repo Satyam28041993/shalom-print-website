@@ -14,6 +14,10 @@ export interface HeroSlide {
   src1152Webp: string
   src640Jpg: string
   src640Webp: string
+  srcM768Jpg: string
+  srcM768Webp: string
+  srcM480Jpg: string
+  srcM480Webp: string
 }
 
 export const heroSlides: HeroSlide[] = [
@@ -25,6 +29,10 @@ export const heroSlides: HeroSlide[] = [
     src1152Webp: '/hero/stickers-1152.webp',
     src640Jpg: '/hero/stickers-640.jpg',
     src640Webp: '/hero/stickers-640.webp',
+    srcM768Jpg: '/hero/stickers-m-768.jpg',
+    srcM768Webp: '/hero/stickers-m-768.webp',
+    srcM480Jpg: '/hero/stickers-m-480.jpg',
+    srcM480Webp: '/hero/stickers-m-480.webp',
   },
   {
     id: 'visiting-cards',
@@ -34,6 +42,10 @@ export const heroSlides: HeroSlide[] = [
     src1152Webp: '/hero/visiting-cards-1152.webp',
     src640Jpg: '/hero/visiting-cards-640.jpg',
     src640Webp: '/hero/visiting-cards-640.webp',
+    srcM768Jpg: '/hero/visiting-cards-m-768.jpg',
+    srcM768Webp: '/hero/visiting-cards-m-768.webp',
+    srcM480Jpg: '/hero/visiting-cards-m-480.jpg',
+    srcM480Webp: '/hero/visiting-cards-m-480.webp',
   },
   {
     id: 'home-order',
@@ -43,6 +55,10 @@ export const heroSlides: HeroSlide[] = [
     src1152Webp: '/hero/home-order-1152.webp',
     src640Jpg: '/hero/home-order-640.jpg',
     src640Webp: '/hero/home-order-640.webp',
+    srcM768Jpg: '/hero/home-order-m-768.jpg',
+    srcM768Webp: '/hero/home-order-m-768.webp',
+    srcM480Jpg: '/hero/home-order-m-480.jpg',
+    srcM480Webp: '/hero/home-order-m-480.webp',
   },
   {
     id: 'shop',
@@ -52,6 +68,10 @@ export const heroSlides: HeroSlide[] = [
     src1152Webp: '/hero/shop-1152.webp',
     src640Jpg: '/hero/shop-640.jpg',
     src640Webp: '/hero/shop-640.webp',
+    srcM768Jpg: '/hero/shop-m-768.jpg',
+    srcM768Webp: '/hero/shop-m-768.webp',
+    srcM480Jpg: '/hero/shop-m-480.jpg',
+    srcM480Webp: '/hero/shop-m-480.webp',
   },
 ]
 
@@ -150,6 +170,18 @@ export function HeroSlider() {
               aria-hidden={!active}
             >
               <picture>
+                <source
+                  type="image/webp"
+                  media="(max-width: 767px)"
+                  srcSet={`${slide.srcM480Webp} 480w, ${slide.srcM768Webp} 768w`}
+                  sizes="100vw"
+                />
+                <source
+                  type="image/jpeg"
+                  media="(max-width: 767px)"
+                  srcSet={`${slide.srcM480Jpg} 480w, ${slide.srcM768Jpg} 768w`}
+                  sizes="100vw"
+                />
                 <source
                   type="image/webp"
                   srcSet={`${slide.src640Webp} 640w, ${slide.src1152Webp} 1152w`}
