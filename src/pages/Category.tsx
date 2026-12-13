@@ -15,6 +15,7 @@ export function Category() {
 
   const list = productsInCategory(slug)
   const others = categories.filter((c) => c.slug !== slug)
+  const isStickers = slug === 'stickers-labels'
 
   return (
     <>
@@ -35,6 +36,13 @@ export function Category() {
           />
           <h1>{category.name}</h1>
           <p className="page-lead">{category.blurb}</p>
+          {isStickers ? (
+            <p>
+              <a className="btn btn-ghost" href="/products/stickers-labels">
+                Browse all label types →
+              </a>
+            </p>
+          ) : null}
         </div>
       </div>
 

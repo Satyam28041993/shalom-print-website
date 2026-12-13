@@ -49,9 +49,9 @@ const featuredSlugs = [
   'product-labels',
   'visiting-cards',
   'flyers-pamphlets',
+  'flex-banners',
   'invitation-cards',
-  'letterheads',
-  'posters',
+  't-shirt-printing',
 ]
 
 export function Home() {

@@ -1,7 +1,25 @@
+import { useLocation } from 'react-router-dom'
 import { brand } from '../config/brand'
 import { whatsappChatUrl } from '../utils/whatsapp'
 
+/** Hide FAB on product / sub-category pages that already have a sticky WA bar. */
+function hasStickyProductBar(pathname: string) {
+  if (pathname.startsWith('/products/stickers-labels/')) return true
+  if (
+    pathname.startsWith('/products/') &&
+    !pathname.startsWith('/products/category/') &&
+    pathname !== '/products' &&
+    pathname !== '/products/stickers-labels'
+  ) {
+    return true
+  }
+  return false
+}
+
 export function StickyWhatsApp() {
+  const { pathname } = useLocation()
+  if (hasStickyProductBar(pathname)) return null
+
   return (
     <a
       className="sticky-wa"

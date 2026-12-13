@@ -3,6 +3,7 @@ import { Route, Routes } from 'react-router-dom'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { StickyWhatsApp } from './components/StickyWhatsApp'
+import { areaPages, servicePages } from './data/catalog'
 import { Home } from './pages/Home'
 
 const Products = lazy(() =>
@@ -18,6 +19,17 @@ const LabelSubcategory = lazy(() =>
   import('./pages/LabelSubcategory').then((m) => ({
     default: m.LabelSubcategory,
   })),
+)
+const StickersLabelsHub = lazy(() =>
+  import('./pages/StickersLabelsHub').then((m) => ({
+    default: m.StickersLabelsHub,
+  })),
+)
+const LocalSeoPage = lazy(() =>
+  import('./pages/LocalSeoPage').then((m) => ({ default: m.LocalSeoPage })),
+)
+const GuidePage = lazy(() =>
+  import('./pages/GuidePage').then((m) => ({ default: m.GuidePage })),
 )
 const About = lazy(() =>
   import('./pages/About').then((m) => ({ default: m.About })),
@@ -61,12 +73,32 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/products" element={<Products />} />
-            <Route path="/products/category/:slug" element={<Category />} />
             <Route
-              path="/products/labels/:subSlug"
+              path="/products/stickers-labels"
+              element={<StickersLabelsHub />}
+            />
+            <Route
+              path="/products/stickers-labels/:subSlug"
               element={<LabelSubcategory />}
             />
+            <Route path="/products/category/:slug" element={<Category />} />
             <Route path="/products/:slug" element={<ProductDetail />} />
+            {/* Static paths required: RR does not match /printing-in-:slug mid-segment */}
+            {areaPages.map((p) => (
+              <Route
+                key={p.url}
+                path={p.url}
+                element={<LocalSeoPage />}
+              />
+            ))}
+            {servicePages.map((p) => (
+              <Route
+                key={p.url}
+                path={p.url}
+                element={<LocalSeoPage />}
+              />
+            ))}
+            <Route path="/guide/:slug" element={<GuidePage />} />
             <Route path="/about" element={<About />} />
             <Route path="/how-it-works" element={<HowItWorks />} />
             <Route path="/faq" element={<FaqPage />} />

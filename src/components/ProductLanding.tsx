@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { brand } from '../config/brand'
 import type { CatalogProduct, ProductImage } from '../data/catalog'
-import { getProduct, primaryImage } from '../data/catalog'
+import { getAnyItem, primaryImage } from '../data/catalog'
 import { whatsappChatUrl } from '../utils/whatsapp'
 import { Breadcrumbs, type Crumb } from './Breadcrumbs'
 import { Picture, productPictureProps } from './Picture'
@@ -77,7 +77,7 @@ export function ProductLanding({
 
   const img: ProductImage = item.images[activeImg] || primaryImage(item as CatalogProduct)
   const related = item.relatedProducts
-    .map((s) => getProduct(s))
+    .map((s) => getAnyItem(s))
     .filter(Boolean)
     .slice(0, 4)
 
@@ -119,7 +119,7 @@ export function ProductLanding({
   ]
 
   return (
-    <>
+    <div className="has-sticky-product-bar">
       <Seo
         title={item.seo.title}
         description={item.seo.description}
@@ -375,6 +375,6 @@ export function ProductLanding({
           WhatsApp order
         </a>
       </div>
-    </>
+    </div>
   )
 }
