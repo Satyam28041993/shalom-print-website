@@ -23,6 +23,10 @@ Update there:
 
 Logo asset: `public/logo.jpg` (also referenced by `brand.logoPath`).
 
+## Live URL
+
+Production: **https://shalomprint.printsahaj.com** (set in `brand.siteUrl`, canonical/OG, `robots.txt`, `sitemap.xml`, LocalBusiness JSON-LD).
+
 ## Scripts
 
 ```bash
@@ -31,6 +35,13 @@ npm run dev      # http://localhost:5173
 npm run build
 npm run preview  # http://localhost:4173
 ```
+
+## Hostinger deploy (static)
+
+1. `npm run build`
+2. Upload **contents** of `dist/` into the subdomain document root (includes `.htaccess`, `robots.txt`, `sitemap.xml`).
+3. Ensure the subdomain has SSL (Let's Encrypt) so the HTTPS redirect works.
+4. `mod_rewrite` must be enabled (default on Hostinger Apache/LiteSpeed).
 
 ## Pages
 

@@ -10,6 +10,8 @@ export const brand = {
   shortName: 'Shalom',
   tagline: 'Digital Printing Solutions',
   positioning: 'Vasai ka pehla online printer',
+  /** Live production origin — used for canonical, OG, sitemap, JSON-LD */
+  siteUrl: 'https://shalomprint.printsahaj.com',
   logoPath: '/logo.jpg',
   city: 'Vasai',
   region: 'Vasai–Virar–Nallasopara',
@@ -25,12 +27,41 @@ export const brand = {
     'Vasai West, Palghar – 401202',
     'Maharashtra (placeholder address)',
   ],
+  /** Structured address fields for LocalBusiness JSON-LD (placeholders) */
+  address: {
+    streetAddress: 'Shop No. __, Near ___ Circle',
+    addressLocality: 'Vasai West',
+    addressRegion: 'Maharashtra',
+    postalCode: '401202',
+    addressCountry: 'IN',
+  },
+  geo: {
+    /** Approximate Vasai West placeholders — swap when pin is final */
+    latitude: 19.3919,
+    longitude: 72.8397,
+  },
   mapEmbedUrl: '',
   mapPlaceholderNote: 'Google Maps pin coming soon',
 
   hours: [
     { days: 'Mon – Sat', time: '10:00 AM – 8:00 PM' },
     { days: 'Sunday', time: '11:00 AM – 5:00 PM' },
+  ],
+  /** OpeningHoursSpecification-style placeholders for JSON-LD */
+  openingHoursSpec: [
+    {
+      dayOfWeek: [
+        'Monday',
+        'Tuesday',
+        'Wednesday',
+        'Thursday',
+        'Friday',
+        'Saturday',
+      ],
+      opens: '10:00',
+      closes: '20:00',
+    },
+    { dayOfWeek: ['Sunday'], opens: '11:00', closes: '17:00' },
   ],
 
   promiseHours: 4,

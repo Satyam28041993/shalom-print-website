@@ -3,6 +3,8 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
+  // Subdomain document root (https://shalomprint.printsahaj.com/)
+  base: '/',
   server: {
     host: '0.0.0.0',
     port: 5173,
@@ -14,5 +16,9 @@ export default defineConfig({
     strictPort: true,
     // Temporary preview tunnels (trycloudflare / localtunnel) — not a custom domain
     allowedHosts: true,
+  },
+  build: {
+    // Ensure public/.htaccess, robots.txt, sitemap.xml land in dist root
+    assetsDir: 'assets',
   },
 })
