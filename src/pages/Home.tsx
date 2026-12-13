@@ -275,15 +275,17 @@ export function Home() {
           <div className="work-grid">
             {gallery.map((w) => (
               <a className="work-tile work-tile--photo" href={w.linksTo} key={w.key}>
-                <Picture
-                  webpSrcSet={`${w.webp_small.url} 600w, ${w.webp_large.url} 1200w`}
-                  jpgSrc={w.jpg_fallback.url}
-                  alt={w.alt}
-                  width={w.webp_large.w}
-                  height={w.webp_large.h}
-                  sizes="(max-width: 800px) 50vw, 25vw"
-                  loading="lazy"
-                />
+                <div className="work-tile__media">
+                  <Picture
+                    webpSrcSet={`${w.webp_small.url} 600w, ${w.webp_large.url} 1200w`}
+                    jpgSrc={w.jpg_fallback.url}
+                    alt={w.alt}
+                    width={w.webp_large.w}
+                    height={w.webp_large.h}
+                    sizes="(max-width: 800px) 50vw, 25vw"
+                    loading="lazy"
+                  />
+                </div>
                 <span className="work-tile__tag">Sample</span>
                 <h3>{w.title}</h3>
               </a>

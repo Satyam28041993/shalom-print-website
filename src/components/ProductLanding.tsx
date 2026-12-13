@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { brand } from '../config/brand'
 import type { CatalogProduct, ProductImage } from '../data/catalog'
 import { getAnyItem, primaryImage } from '../data/catalog'
@@ -74,6 +74,11 @@ export function ProductLanding({
     selectedQty,
     selectedSize,
   ])
+
+  useEffect(() => {
+    document.documentElement.classList.add('has-product-sticky')
+    return () => document.documentElement.classList.remove('has-product-sticky')
+  }, [])
 
   const img: ProductImage = item.images[activeImg] || primaryImage(item as CatalogProduct)
   const related = item.relatedProducts
