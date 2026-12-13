@@ -462,24 +462,6 @@ export const howItWorks = [
   },
 ] as const
 
-export const reviewsPlaceholder = [
-  {
-    name: 'Ravi · Café owner, Virar',
-    text: 'Ordered labels, proof on WhatsApp, picked up same evening.',
-    rating: 5,
-  },
-  {
-    name: 'Sneha · Boutique, Vasai West',
-    text: 'Die-cut stickers looked sharp; no shop queue.',
-    rating: 5,
-  },
-  {
-    name: 'Amit · Traders, Nallasopara',
-    text: 'Visiting cards + GST bill for our firm. Smooth.',
-    rating: 5,
-  },
-] as const
-
 export const workPlaceholders = [
   { title: 'Café packaging labels', tag: 'Product labels' },
   { title: 'Event die-cut stickers', tag: 'Die-cut' },

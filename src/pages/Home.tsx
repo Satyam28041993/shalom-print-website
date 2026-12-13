@@ -3,12 +3,7 @@ import { Hero } from '../components/Hero'
 import { Picture, productPictureProps } from '../components/Picture'
 import { ProductCard } from '../components/ProductCard'
 import { Seo, localBusinessJsonLd } from '../components/Seo'
-import {
-  brand,
-  howItWorks,
-  reviewsPlaceholder,
-  whyDifferent,
-} from '../config/brand'
+import { brand, howItWorks, whyDifferent } from '../config/brand'
 import {
   categories,
   getPageSeo,
@@ -266,7 +261,7 @@ export function Home() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">Samples</p>
-            <h2>Samples &amp; early feedback</h2>
+            <h2>Sample work</h2>
             <p>
               Sample visuals for the kinds of jobs we print — tap through to
               product pages.
@@ -289,17 +284,6 @@ export function Home() {
                 <span className="work-tile__tag">Sample</span>
                 <h3>{w.title}</h3>
               </a>
-            ))}
-          </div>
-          <div className="reviews">
-            {reviewsPlaceholder.map((r) => (
-              <blockquote className="review" key={r.name}>
-                <div className="review__stars" aria-label={`${r.rating} stars`}>
-                  {'★'.repeat(r.rating)}
-                </div>
-                <p>{r.text}</p>
-                <footer className="review__name">{r.name}</footer>
-              </blockquote>
             ))}
           </div>
           <p style={{ marginTop: '1.5rem' }}>

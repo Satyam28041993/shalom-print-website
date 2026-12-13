@@ -6,7 +6,7 @@
     "tagline": "Vasai ka pehla online printer",
     "imageBase": "/img/",
     "specUrl": "/img/products_spec_v2.json",
-    "priceRule": "All prices are placeholders ('from ₹X*' or the existing placeholder values). Do not present as final.",
+    "priceRule": "Show real starting prices from the catalog, or “Get price on WhatsApp” when no rate is set.",
     "contacts": {
       "kamlesh": "+91 72191 28867",
       "satyam": "+91 96507 44197",
@@ -1193,7 +1193,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per tag",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -1594,7 +1594,7 @@
         "minimumOrder": "50 sheets"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per sheet",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -1784,7 +1784,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per envelope",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -1976,7 +1976,7 @@
         "minimumOrder": "10 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per card",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -2164,7 +2164,7 @@
         "minimumOrder": "10 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per certificate",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -2353,7 +2353,7 @@
         "minimumOrder": "25 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per card",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -2543,7 +2543,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per flyer",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -2732,7 +2732,7 @@
         "minimumOrder": "25 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per brochure",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -2921,7 +2921,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per poster",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -3112,7 +3112,7 @@
         "minimumOrder": "5 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per menu",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
@@ -3304,7 +3304,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -3499,7 +3499,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -3693,7 +3693,7 @@
         "minimumOrder": "1 sheet"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -3888,7 +3888,7 @@
         "minimumOrder": "1 sheet"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -4057,7 +4057,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -4226,7 +4226,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -4394,7 +4394,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -4590,7 +4590,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -4757,7 +4757,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -4953,7 +4953,7 @@
         "minimumOrder": "25 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -5120,7 +5120,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -5288,7 +5288,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -5458,7 +5458,7 @@
         "minimumOrder": "20 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -5626,7 +5626,7 @@
         "minimumOrder": "20 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -5794,7 +5794,7 @@
         "minimumOrder": "10 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -5963,7 +5963,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -6129,7 +6129,7 @@
         "minimumOrder": "10 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -6294,7 +6294,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -6461,7 +6461,7 @@
         "minimumOrder": "20 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -6626,7 +6626,7 @@
         "minimumOrder": "10 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -6793,7 +6793,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -6960,7 +6960,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -7127,7 +7127,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -7294,7 +7294,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -7459,7 +7459,7 @@
         "minimumOrder": "250 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -7624,7 +7624,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -7791,7 +7791,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -7956,7 +7956,7 @@
         "minimumOrder": "25 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -8121,7 +8121,7 @@
         "minimumOrder": "1 sheet"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -8291,7 +8291,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*/sq ft",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -8487,7 +8487,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -8653,7 +8653,7 @@
         "minimumOrder": "10 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -8819,7 +8819,7 @@
         "minimumOrder": "25 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -8986,7 +8986,7 @@
         "minimumOrder": "10 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -9153,7 +9153,7 @@
         "minimumOrder": "5 books"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -9322,7 +9322,7 @@
         "minimumOrder": "1 page"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -9491,7 +9491,7 @@
         "minimumOrder": "25 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -9687,7 +9687,7 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -9854,7 +9854,7 @@
         "minimumOrder": "100 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -10021,7 +10021,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -10187,7 +10187,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -10354,7 +10354,7 @@
         "minimumOrder": "1 pc"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -10520,7 +10520,7 @@
         "minimumOrder": "25 pcs"
       },
       "price": {
-        "label": "from ₹X*",
+        "label": "Get price on WhatsApp",
         "isPlaceholder": true,
         "unit": "per piece",
         "note": "Placeholder rate. Do not show as final."
@@ -10669,7 +10669,7 @@
         "How it works – 4-step strip linking to /how-it-works",
         "Why we're different (existing 5 points)",
         "Trade/business band",
-        "Samples gallery (4 images) and early feedback",
+        "Samples gallery (4 images) sample tiles",
         "Short FAQ (3–4) linking to /faq",
         "Contact strip + footer"
       ],
@@ -15598,7 +15598,7 @@
         }
       },
       {
-        "section": "Home › Samples & early feedback (4 gallery cards)",
+        "section": "Home › Samples › Sample work (4 gallery cards)",
         "currentState": "Gradient + 'PLACEHOLDER PHOTO' tag",
         "use": [
           {
@@ -20297,7 +20297,7 @@
     },
     "takeaways": [
       "Lead with benefit + minimum order (Sticker Mule style): 'from 1 sheet', 'from 20 pcs' — Shalom's low MOQ is the selling point.",
-      "Show 'from ₹X' on every card and product page (Vistaprint, MOO) and keep the PLACEHOLDER tag.",
+      "Show the real starting price (or Get price on WhatsApp) on every card and product page (Vistaprint, MOO) and keep the PLACEHOLDER tag.",
       "Group the menu by what the customer wants, not by machine: Stickers & Labels, Cards & Stationery, Flyers & Marketing, Invitations & Events.",
       "Put file guidelines and FAQ near the order button — it removes WhatsApp back-and-forth.",
       "Mobile: sticky Order/WhatsApp bar; category filters as chips."
