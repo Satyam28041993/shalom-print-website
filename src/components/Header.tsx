@@ -33,7 +33,8 @@ export function Header() {
 
   const scheduleCloseMega = () => {
     clearCloseTimer()
-    closeTimer.current = setTimeout(() => setMegaOpen(false), 180)
+    /* Enough time to travel from the Products link into the fixed panel */
+    closeTimer.current = setTimeout(() => setMegaOpen(false), 260)
   }
 
   useEffect(() => {
@@ -101,6 +102,13 @@ export function Header() {
               >
                 Products
               </a>
+              {megaOpen ? (
+                <div
+                  className="nav-mega__bridge"
+                  aria-hidden="true"
+                  onMouseEnter={() => openMega()}
+                />
+              ) : null}
               <div
                 id={megaId}
                 className="nav-mega__panel nav-mega__panel--v2"
