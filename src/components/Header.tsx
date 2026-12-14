@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { brand } from '../config/brand'
 import { menuStructure } from '../data/catalog'
@@ -16,11 +16,31 @@ export function Header() {
   const [activeCol, setActiveCol] = useState(0)
   const [openCat, setOpenCat] = useState<string | null>(null)
   const megaId = useId()
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
+
+  const clearCloseTimer = () => {
+    if (closeTimer.current) {
+      clearTimeout(closeTimer.current)
+      closeTimer.current = null
+    }
+  }
+
+  const openMega = (colIndex?: number) => {
+    clearCloseTimer()
+    setMegaOpen(true)
+    if (typeof colIndex === 'number') setActiveCol(colIndex)
+  }
+
+  const scheduleCloseMega = () => {
+    clearCloseTimer()
+    closeTimer.current = setTimeout(() => setMegaOpen(false), 180)
+  }
 
   useEffect(() => {
     setOpen(false)
     setMegaOpen(false)
     setOpenCat(null)
+    clearCloseTimer()
   }, [pathname])
 
   useEffect(() => {
@@ -29,6 +49,17 @@ export function Header() {
       document.body.style.overflow = ''
     }
   }, [open])
+
+  useEffect(() => () => clearCloseTimer(), [])
+
+  useEffect(() => {
+    if (!megaOpen) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMegaOpen(false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [megaOpen])
 
   const stickersIdx = menuStructure.findIndex((c) =>
     c.url.includes('stickers-labels'),
@@ -55,24 +86,30 @@ export function Header() {
               className={`nav-mega${megaOpen ? ' is-open' : ''}${
                 pathname.startsWith('/products') ? ' is-active' : ''
               }`}
-              onMouseEnter={() => {
-                setMegaOpen(true)
-                if (stickersIdx >= 0) setActiveCol(stickersIdx)
-              }}
-              onMouseLeave={() => setMegaOpen(false)}
+              onMouseEnter={() =>
+                openMega(stickersIdx >= 0 ? stickersIdx : activeCol)
+              }
+              onMouseLeave={scheduleCloseMega}
             >
-              <button
-                type="button"
+              <a
+                href="/products"
                 className="nav-mega__trigger"
                 aria-expanded={megaOpen}
                 aria-controls={megaId}
-                onClick={() => setMegaOpen((v) => !v)}
+                onFocus={() => openMega(stickersIdx >= 0 ? stickersIdx : 0)}
+                onClick={() => setMegaOpen(false)}
               >
                 Products
-              </button>
-              <div id={megaId} className="nav-mega__panel nav-mega__panel--v2" hidden={!megaOpen}>
+              </a>
+              <div
+                id={megaId}
+                className="nav-mega__panel nav-mega__panel--v2"
+                hidden={!megaOpen}
+                onMouseEnter={() => openMega()}
+                onMouseLeave={scheduleCloseMega}
+              >
                 <div className="nav-mega__layout">
-                  <div className="nav-mega__cats" role="tablist">
+                  <div className="nav-mega__cats" role="tablist" aria-label="Product categories">
                     {menuStructure.map((c, i) => (
                       <button
                         key={c.url}
@@ -81,6 +118,7 @@ export function Header() {
                         className={`nav-mega__cat${i === activeCol ? ' is-active' : ''}`}
                         aria-selected={i === activeCol}
                         onMouseEnter={() => setActiveCol(i)}
+                        onFocus={() => setActiveCol(i)}
                         onClick={() => setActiveCol(i)}
                       >
                         <img src={c.thumb} alt="" width={36} height={36} loading="lazy" />
@@ -90,9 +128,13 @@ export function Header() {
                   </div>
                   <div className="nav-mega__panel-body">
                     <div className="nav-mega__panel-head">
-                      <a href={col.url}>{col.label}</a>
+                      <a href={`/products?cat=${encodeURIComponent(col.url)}`}>
+                        {col.label}
+                      </a>
                       {col.url.includes('stickers-labels') ? (
-                        <a href="/products/stickers-labels">Stickers &amp; labels hub →</a>
+                        <a href="/products/stickers-labels">
+                          Stickers &amp; labels hub →
+                        </a>
                       ) : (
                         <a href={col.url}>View category →</a>
                       )}
@@ -137,7 +179,7 @@ export function Header() {
                   </div>
                 </div>
                 <div className="nav-mega__footer">
-                  <a href="/products">View all products →</a>
+                  <a href="/products">Browse full product catalogue →</a>
                 </div>
               </div>
             </div>
@@ -199,6 +241,13 @@ export function Header() {
         <nav className="wrap nav-drawer__inner" aria-label="Mobile">
           <div className="nav-drawer__section">
             <p className="nav-drawer__label">Products</p>
+            <a
+              className="nav-drawer__link nav-drawer__link--strong"
+              href="/products"
+              onClick={() => setOpen(false)}
+            >
+              Full catalogue
+            </a>
             {menuStructure.map((c) => {
               const expanded = openCat === c.url
               const g = c.groups || []
@@ -222,6 +271,13 @@ export function Header() {
                   </button>
                   {expanded ? (
                     <div className="nav-acc__body">
+                      <a
+                        className="nav-acc__hub"
+                        href={`/products?cat=${encodeURIComponent(c.url)}`}
+                        onClick={() => setOpen(false)}
+                      >
+                        Open on catalogue page
+                      </a>
                       {c.url.includes('stickers-labels') ? (
                         <a
                           className="nav-acc__hub"
@@ -261,27 +317,11 @@ export function Header() {
                           </ul>
                         </div>
                       ))}
-                      {c.url.includes('stickers-labels') ? (
-                        <a
-                          className="nav-acc__hub"
-                          href="/products/stickers-labels"
-                          onClick={() => setOpen(false)}
-                        >
-                          View all label types →
-                        </a>
-                      ) : null}
                     </div>
                   ) : null}
                 </div>
               )
             })}
-            <a
-              className="nav-drawer__link"
-              href="/products"
-              onClick={() => setOpen(false)}
-            >
-              All products
-            </a>
           </div>
 
           <a
