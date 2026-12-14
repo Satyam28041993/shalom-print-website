@@ -1,7 +1,6 @@
 import { Calculator } from '../components/Calculator'
 import { Hero } from '../components/Hero'
 import { Picture, productPictureProps } from '../components/Picture'
-import { ProductCard } from '../components/ProductCard'
 import { Seo, localBusinessJsonLd } from '../components/Seo'
 import { brand, howItWorks, whyDifferent } from '../config/brand'
 import {
@@ -38,16 +37,12 @@ type TradeImg = {
   jpg_fallback: { url: string }
 }
 
-const featuredSlugs = [
+const homeProductSlugs = [
   'sheet-stickers',
   'die-cut-stickers',
   'product-labels',
   'visiting-cards',
-  'flyers-pamphlets',
-  'flex-banners',
-  'invitation-cards',
-  't-shirt-printing',
-]
+] as const
 
 export function Home() {
   const seo = getPageSeo('/')
@@ -63,10 +58,6 @@ export function Home() {
   const gallery = (slotBySection('Samples')?.use || []) as GalleryItem[]
   const howImgs = (slotBySection('How it works')?.use || []) as HowImg[]
   const trade = slotBySection('Trade band')?.use as TradeImg
-  const featured = featuredSlugs
-    .map((s) => getProduct(s))
-    .filter(Boolean)
-    .slice(0, 8)
 
   return (
     <>
@@ -117,35 +108,27 @@ export function Home() {
           </div>
 
           <div className="product-grid home-product-grid">
-            {(['sheet-stickers', 'die-cut-stickers', 'product-labels', 'visiting-cards'] as const).map(
-              (slug) => {
-                const p = getProduct(slug)
-                const img = homeProducts?.[slug]
-                if (!p || !img) return null
-                return (
-                  <a key={slug} className="product-tile" href={p.url}>
-                    <div className="product-tile__media">
-                      <Picture
-                        {...productPictureProps(img, {
-                          sizes: '(max-width: 560px) 100vw, 280px',
-                        })}
-                      />
-                    </div>
-                    <div>
-                      <h3>{p.name}</h3>
-                      <p>{p.pitch}</p>
-                      <div className="product-tile__price">{p.price.label}</div>
-                    </div>
-                  </a>
-                )
-              },
-            )}
-          </div>
-
-          <div className="product-cards" style={{ marginTop: '1.5rem' }}>
-            {featured.map((p) =>
-              p ? <ProductCard key={p.slug} product={p} /> : null,
-            )}
+            {homeProductSlugs.map((slug) => {
+              const p = getProduct(slug)
+              const img = homeProducts?.[slug]
+              if (!p || !img) return null
+              return (
+                <a key={slug} className="product-tile" href={p.url}>
+                  <div className="product-tile__media">
+                    <Picture
+                      {...productPictureProps(img, {
+                        sizes: '(max-width: 560px) 100vw, 280px',
+                      })}
+                    />
+                  </div>
+                  <div>
+                    <h3>{p.name}</h3>
+                    <p>{p.pitch}</p>
+                    <div className="product-tile__price">{p.price.label}</div>
+                  </div>
+                </a>
+              )
+            })}
           </div>
           <p style={{ marginTop: '1.25rem' }}>
             <a className="btn btn-ghost" href="/products">
