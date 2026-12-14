@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { brand } from '../config/brand'
 import type { CatalogProduct, ProductImage } from '../data/catalog'
 import { getAnyItem, primaryImage } from '../data/catalog'
@@ -48,6 +48,8 @@ export function ProductLanding({
   const [material, setMaterial] = useState('')
   const [finish, setFinish] = useState('')
   const [qty, setQty] = useState('')
+  const [stickyVisible, setStickyVisible] = useState(false)
+  const priceBoxRef = useRef<HTMLDivElement>(null)
 
   const sizes = item.options.sizes.map(cleanLabel)
   const materials = item.options.materials.map(cleanLabel)
@@ -79,6 +81,20 @@ export function ProductLanding({
     document.documentElement.classList.add('has-product-sticky')
     return () => document.documentElement.classList.remove('has-product-sticky')
   }, [])
+
+  useEffect(() => {
+    const el = priceBoxRef.current
+    if (!el || typeof IntersectionObserver === 'undefined') return
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        /* Hide sticky while the in-page price box is on screen */
+        setStickyVisible(!entry.isIntersecting)
+      },
+      { root: null, threshold: 0, rootMargin: '0px 0px -12px 0px' },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [item.slug])
 
   const img: ProductImage = item.images[activeImg] || primaryImage(item as CatalogProduct)
   const related = item.relatedProducts
@@ -180,7 +196,7 @@ export function ProductLanding({
             <p className="product-buy__pitch">{item.pitch}</p>
             <p className="product-buy__desc">{item.shortDescription}</p>
 
-            <div className="price-box">
+            <div className="price-box" ref={priceBoxRef}>
               <div className="price-box__label">{item.price.label}</div>
               <div className="price-box__unit">{item.price.unit}</div>
               {item.price.isPlaceholder ? (
@@ -365,7 +381,11 @@ export function ProductLanding({
         </div>
       </section>
 
-      <div className="sticky-product-bar" aria-label="Quick order">
+      <div
+        className={`sticky-product-bar${stickyVisible ? ' is-visible' : ''}`}
+        aria-label="Quick order"
+        aria-hidden={!stickyVisible}
+      >
         <div>
           <strong>{item.price.label}</strong>
         </div>
@@ -374,6 +394,7 @@ export function ProductLanding({
           href={whatsappChatUrl(waMessage)}
           target="_blank"
           rel="noreferrer"
+          tabIndex={stickyVisible ? 0 : -1}
         >
           WhatsApp order
         </a>

@@ -3,11 +3,69 @@ import { Breadcrumbs } from '../components/Breadcrumbs'
 import { Seo, canonicalUrl, localBusinessJsonLd } from '../components/Seo'
 import { brand } from '../config/brand'
 import {
+  allCatalogItems,
   areaPages,
+  categories,
   getLocalPage,
+  getPageSeo,
   servicePages,
 } from '../data/catalog'
 import { whatsappChatUrl } from '../utils/whatsapp'
+
+function normalizePath(path: string) {
+  if (!path) return '/'
+  const withSlash = path.startsWith('/') ? path : `/${path}`
+  return withSlash.replace(/\/+$/, '') || '/'
+}
+
+function resolveInternalLink(href: string) {
+  const path = normalizePath(href)
+  const category = categories.find((c) => normalizePath(c.url) === path)
+  if (category) {
+    return {
+      href: category.url,
+      label: category.name,
+      blurb: category.blurb,
+      thumb: category.thumb.url,
+      kind: 'category' as const,
+    }
+  }
+
+  const product = allCatalogItems.find((p) => normalizePath(p.url) === path)
+  if (product) {
+    const thumb =
+      product.images[0]?.thumb_400?.url ||
+      product.images[0]?.webp_small?.url ||
+      ''
+    return {
+      href: product.url,
+      label: product.name,
+      blurb: product.pitch,
+      thumb,
+      kind: 'product' as const,
+    }
+  }
+
+  const local = getLocalPage(path)
+  if (local) {
+    return {
+      href: local.url,
+      label: local.h1,
+      blurb: local.intro,
+      thumb: '',
+      kind: 'local' as const,
+    }
+  }
+
+  const pageSeo = getPageSeo(path)
+  return {
+    href: path.startsWith('/') ? path : href,
+    label: pageSeo.title.split('|')[0].trim() || path,
+    blurb: pageSeo.description,
+    thumb: '',
+    kind: 'page' as const,
+  }
+}
 
 export function LocalSeoPage() {
   const { pathname } = useLocation()
@@ -78,21 +136,47 @@ export function LocalSeoPage() {
 
       <section className="section">
         <div className="wrap prose-block">
-          {page.sections.map((sec) => (
-            <div key={sec.h2} className="local-sec">
-              <h2>{sec.h2}</h2>
-              <p>{sec.body}</p>
-              {sec.links?.length ? (
-                <ul className="local-links">
-                  {sec.links.map((href) => (
-                    <li key={href}>
-                      <a href={href}>{href.replace(/^\//, '').replace(/\//g, ' › ')}</a>
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-            </div>
-          ))}
+          {page.sections.map((sec) => {
+            const resolved = (sec.links || []).map(resolveInternalLink)
+            const asCategoryCards = resolved.every((l) => l.kind === 'category')
+            return (
+              <div key={sec.h2} className="local-sec">
+                <h2>{sec.h2}</h2>
+                <p>{sec.body}</p>
+                {resolved.length ? (
+                  asCategoryCards ? (
+                    <div className="local-cat-grid">
+                      {resolved.map((link) => (
+                        <a className="local-cat-card" href={link.href} key={link.href}>
+                          {link.thumb ? (
+                            <img
+                              src={link.thumb}
+                              alt=""
+                              width={64}
+                              height={64}
+                              loading="lazy"
+                            />
+                          ) : null}
+                          <span>
+                            <strong>{link.label}</strong>
+                            {link.blurb ? <em>{link.blurb}</em> : null}
+                          </span>
+                        </a>
+                      ))}
+                    </div>
+                  ) : (
+                    <ul className="local-links">
+                      {resolved.map((link) => (
+                        <li key={link.href}>
+                          <a href={link.href}>{link.label}</a>
+                        </li>
+                      ))}
+                    </ul>
+                  )
+                ) : null}
+              </div>
+            )
+          })}
 
           {page.faqs?.length ? (
             <div className="faq-group">

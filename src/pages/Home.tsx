@@ -186,7 +186,8 @@ export function Home() {
             <h2>Built for Vasai&apos;s print pain</h2>
             <p>
               People waste 2–3 hours standing at a shop for artwork approval.
-              We flip that: order from home, proof on WhatsApp, ready same day.
+              We flip that: order from home, proof on WhatsApp, same-day or
+              next-day for most jobs.
             </p>
           </div>
           <div className="why-grid">

@@ -2,7 +2,7 @@
 
 Working brand site for a new digital sheet printing shop in Vasai (near Mumbai).
 
-**Positioning:** Vasai ka pehla online printer — order from home, instant price, WhatsApp proof, ready in ~4 hours.
+**Positioning:** Vasai ka pehla online printer — order from home, instant price, WhatsApp proof, same-day or next-day for most jobs.
 
 ## Swap brand / prices in one file
 
