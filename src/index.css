@@ -347,7 +347,7 @@ p {
 }
 
 .nav-mega__panel {
-  /* Full catalogue panel under the header (Flipkart-style), not clipped by nav */
+  /* Full catalogue panel under the header — not clipped by nav */
   position: fixed;
   top: var(--header-h);
   left: 50%;
@@ -379,6 +379,7 @@ p {
 .nav-mega__panel--v2 {
   display: flex;
   flex-direction: column;
+  max-height: min(78vh, 640px);
 }
 
 .nav-mega__panel--v2 .nav-mega__layout,
@@ -392,14 +393,22 @@ p {
   border-top: 1px solid var(--line);
   border-radius: 16px 16px 0 0;
   box-shadow: var(--shadow);
-  max-height: min(70vh, 580px);
+  flex: 1 1 auto;
+  min-height: 0;
+  /* Leave the footer fully outside the scroll region */
+  max-height: calc(min(78vh, 640px) - 3.25rem);
   overflow: hidden;
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
 }
 
 .nav-mega__panel--v2 .nav-mega__footer {
+  flex: 0 0 auto;
   border-bottom: 1px solid var(--line);
   border-radius: 0 0 16px 16px;
   box-shadow: var(--shadow);
+  position: relative;
+  z-index: 2;
 }
 
 .nav-mega__layout {
@@ -448,12 +457,15 @@ p {
 }
 
 .nav-mega__panel-body {
-  padding: 0.85rem 1rem 1rem;
+  position: relative;
+  /* Extra bottom pad so the last By use row clears above the catalogue footer */
+  padding: 0.85rem 1rem 1.75rem;
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
   min-height: 0;
-  max-height: min(70vh, 580px);
+  height: 100%;
+  max-height: none;
   -webkit-overflow-scrolling: touch;
   scrollbar-gutter: stable;
   scrollbar-width: thin;
@@ -2029,7 +2041,7 @@ main {
   color: var(--white);
 }
 
-/* Amazon / Flipkart-style products catalogue page */
+/* Products catalogue browse */
 .catalog-section {
   padding-top: 1.25rem;
 }

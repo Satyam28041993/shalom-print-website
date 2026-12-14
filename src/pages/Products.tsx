@@ -80,9 +80,10 @@ export function Products() {
           />
           <h1>Product catalogue</h1>
           <p className="page-lead">
-            Same layout as the Products menu — pick a category on the left, then
-            open any print type. Order online in {brand.city}, proof on
-            WhatsApp.
+            Browse every print we make — stickers, labels, cards, flyers,
+            packaging and more. Pick a category, choose your print type, and get
+            a proof on WhatsApp. Made in {brand.city}, delivered same-day or
+            next-day for most jobs.
           </p>
         </div>
       </div>
