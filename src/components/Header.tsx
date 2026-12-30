@@ -73,13 +73,7 @@ export function Header() {
       <header className="site-header">
         <div className="wrap site-header__inner">
           <a href="/" className="brand-lockup" onClick={() => setOpen(false)}>
-            <img src={brand.logoPath} alt="" width={44} height={44} />
-            <span className="brand-lockup__text">
-              <span className="brand-lockup__name">
-                SHALOM <span>PRINT</span>
-              </span>
-              <span className="brand-lockup__tag">{brand.tagline}</span>
-            </span>
+            <img src={brand.headerLogoPath} alt={brand.name} width={117} height={54} />
           </a>
 
           <nav className="nav-desktop" aria-label="Primary">

@@ -8,12 +8,15 @@
 export const brand = {
   name: 'Shalom Print',
   shortName: 'Shalom',
-  tagline: 'Digital Printing Solutions',
+  tagline: 'Printing • Designing • Advertising',
   positioning: 'Vasai ka pehla online printer',
   /** Live production origin — used for canonical, OG, sitemap, JSON-LD */
   siteUrl: 'https://shalomprint.in',
-  logoPath: '/logo.jpg',
-  ogImagePath: '/og-image.jpg',
+  /** Header logo */
+  headerLogoPath: '/shalom-print-logo.svg',
+  /** Square logo for Google (JSON-LD) */
+  logoPath: '/shalom-print-logo.png',
+  ogImagePath: '/shalom-print-share.jpg',
   city: 'Vasai',
   region: 'Vasai–Virar–Nallasopara',
   nearCity: 'Mumbai',
@@ -468,3 +471,44 @@ export const workPlaceholders = [
   { title: 'Real-estate visiting cards', tag: 'Visiting cards' },
   { title: '12×18 promo sheets', tag: 'Sheet stickers' },
 ] as const
+
+/**
+ * Sheet sticker calculator: price = sheets needed × rate per sheet.
+ * Change rates, sheet size and gaps here only.
+ */
+export type SheetMaterialId =
+  | 'paper'
+  | 'nt'
+  | 'transparent'
+  | 'silver-paper'
+  | 'silver-nt'
+  | 'board'
+
+export interface SheetMaterial {
+  id: SheetMaterialId
+  name: string
+  hint: string
+  /** ₹ per sheet, print only */
+  rate: number
+  /** ₹ per sheet with lamination; null when lamination is not offered */
+  laminatedRate: number | null
+}
+
+export const sheetPrint = {
+  sheetLabel: '12 × 18 inch',
+  sheetWidthMm: 304.8,
+  sheetHeightMm: 457.2,
+  /** Blank edge on all four sides, for cutting */
+  marginMm: 10,
+  /** Space between two stickers */
+  gapMm: 3,
+  minSideMm: 10,
+  materials: [
+    { id: 'paper', name: 'Normal Paper', hint: 'Sookhi jagah ke liye, sabse sasta', rate: 15, laminatedRate: 17 },
+    { id: 'nt', name: 'NT (Non-Tearable)', hint: 'Paani se kharab nahi, fatega nahi', rate: 20, laminatedRate: 22 },
+    { id: 'transparent', name: 'Transparent', hint: 'Aar-paar dikhega, bottle aur glass par', rate: 20, laminatedRate: 22 },
+    { id: 'silver-paper', name: 'Silver Paper', hint: 'Chamakdar silver look', rate: 30, laminatedRate: 32 },
+    { id: 'silver-nt', name: 'Silver NT', hint: 'Silver look, paani se kharab nahi', rate: 25, laminatedRate: 27 },
+    { id: 'board', name: 'Board Paper', hint: 'Mota paper, bina gum ke (chipkega nahi)', rate: 20, laminatedRate: null },
+  ] satisfies SheetMaterial[] as SheetMaterial[],
+}

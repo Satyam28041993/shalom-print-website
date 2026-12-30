@@ -1,4 +1,4 @@
-import { Calculator } from '../components/Calculator'
+import { StickerCalculator } from '../components/StickerCalculator'
 import { Hero } from '../components/Hero'
 import { Picture, productPictureProps } from '../components/Picture'
 import { Seo, localBusinessJsonLd } from '../components/Seo'
@@ -71,7 +71,7 @@ export function Home() {
 
       <section className="section calc-section" id="calculator">
         <div className="wrap">
-          <Calculator />
+          <StickerCalculator />
           <p style={{ marginTop: '1rem' }}>
             <a href="/instant-price">Open full Instant price page →</a>
           </p>

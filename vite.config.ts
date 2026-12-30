@@ -17,6 +17,7 @@ export default defineConfig({
     // Temporary preview tunnels (trycloudflare / localtunnel) — not a custom domain
     allowedHosts: true,
   },
+  worker: { format: 'es' },
   build: {
     // Ensure public/.htaccess, robots.txt, sitemap.xml land in dist root
     assetsDir: 'assets',
