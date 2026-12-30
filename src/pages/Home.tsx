@@ -271,7 +271,7 @@ export function Home() {
             ))}
           </div>
           <p style={{ marginTop: '1.5rem' }}>
-            <a className="btn btn-ghost" href="/order">
+            <a className="btn btn-ghost" href="/instant-price">
               Start an order
             </a>
           </p>

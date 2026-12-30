@@ -109,7 +109,7 @@ export function calculateQuote(input: QuoteInput): QuoteBreakdown {
   const defaultArea = defaultSize.widthIn * defaultSize.heightIn
   const area = size.widthIn * size.heightIn
   const areaFactor =
-    product.id === 'sheet-sticker' || product.id === 'visiting-card'
+    product.id === 'visiting-card'
       ? 1
       : Math.max(0.55, Math.min(2.8, area / defaultArea))
 
@@ -180,7 +180,7 @@ export function formatInr(n: number): string {
   }).format(rounded)
 }
 
-export function defaultQuoteInput(productId: ProductId = 'diecut-sticker'): QuoteInput {
+export function defaultQuoteInput(productId: ProductId = 'visiting-card'): QuoteInput {
   const p = getProduct(productId)
   return {
     productId,

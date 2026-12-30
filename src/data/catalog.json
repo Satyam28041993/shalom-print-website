@@ -541,12 +541,12 @@
         "minimumOrder": "1 sheet"
       },
       "price": {
-        "label": "from ₹17/sheet*",
+        "label": "from ₹15/sheet*",
         "isPlaceholder": true,
         "unit": "per sheet",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
       },
-      "calculatorLink": "/order?product=sheet-sticker",
+      "calculatorLink": "/instant-price",
       "features": [
         "Starts from just 1 sheet — no 500-piece trap",
         "Chromo, vinyl or synthetic material",
@@ -760,12 +760,12 @@
         "minimumOrder": "20 pcs"
       },
       "price": {
-        "label": "from ₹2.40/pc*",
+        "label": "from ₹15/sheet*",
         "isPlaceholder": true,
         "unit": "per sticker",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
       },
-      "calculatorLink": "/order?product=diecut-sticker",
+      "calculatorLink": "/instant-price",
       "features": [
         "Any shape: circle, square, rounded, custom contour",
         "Kiss-cut or full die-cut in-house",
@@ -978,12 +978,12 @@
         "minimumOrder": "50 pcs"
       },
       "price": {
-        "label": "from ₹1.80/pc*",
+        "label": "from ₹15/sheet*",
         "isPlaceholder": true,
         "unit": "per label",
         "note": "Placeholder rate. Do not show as final. Instant price calculator exists only for 4 existing products."
       },
-      "calculatorLink": "/order?product=product-label",
+      "calculatorLink": "/instant-price",
       "features": [
         "Waterproof options for bottles and jars",
         "Rectangle, round, oval or custom shapes",

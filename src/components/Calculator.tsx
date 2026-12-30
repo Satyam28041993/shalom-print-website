@@ -31,7 +31,7 @@ export function Calculator({
   onChange,
 }: CalculatorProps) {
   const [input, setInput] = useState<QuoteInput>(() => ({
-    ...defaultQuoteInput(initial?.productId ?? 'diecut-sticker'),
+    ...defaultQuoteInput(initial?.productId ?? 'visiting-card'),
     ...initial,
   }))
 

@@ -1,5 +1,5 @@
 import { useMemo, useState, type FormEvent } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { Link, Navigate, useSearchParams } from 'react-router-dom'
 import { Calculator } from '../components/Calculator'
 import { Contacts } from '../components/Contacts'
 import { Seo } from '../components/Seo'
@@ -22,7 +22,7 @@ export function Order() {
   const [params] = useSearchParams()
   const fromUrl = parseQuoteParams(params.toString())
   const [input, setInput] = useState<QuoteInput>(
-    () => fromUrl ?? defaultQuoteInput('diecut-sticker'),
+    () => fromUrl ?? defaultQuoteInput('visiting-card'),
   )
   const [name, setName] = useState('')
   const [mobile, setMobile] = useState('')
@@ -59,6 +59,9 @@ export function Order() {
     window.open(whatsappOrderUrl(message), '_blank', 'noopener,noreferrer')
   }
 
+  // Old sticker links: stickers are now priced per sheet on /instant-price.
+  if (params.has('product') && !fromUrl) return <Navigate to="/instant-price" replace />
+
   return (
     <div className="order-page">
       <Seo title={seo.title} description={seo.description} path="/order" />
@@ -69,6 +72,10 @@ export function Order() {
           Confirm specs (pre-filled from the calculator), add your artwork +
           contact, then open WhatsApp with a ready order summary. No online
           payment yet — we&apos;ll confirm proof &amp; pay link on chat.
+        </p>
+        <p>
+          Stickers ya labels chahiye?{' '}
+          <a href="/instant-price">Unka daam yahan dekhiye</a>.
         </p>
 
         <div className="order-layout">

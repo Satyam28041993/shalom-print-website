@@ -97,7 +97,7 @@ export function Hero() {
           </ul>
 
           <p className="sr-only">
-            Continue to <Link to="/order">order page</Link> after pricing.
+            Visiting cards: <Link to="/order">order page</Link>.
           </p>
         </div>
       </div>

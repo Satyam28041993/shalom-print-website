@@ -114,11 +114,7 @@ export const colors = {
   blush: '#FCE4F0',
 } as const
 
-export type ProductId =
-  | 'sheet-sticker'
-  | 'diecut-sticker'
-  | 'product-label'
-  | 'visiting-card'
+export type ProductId = 'visiting-card'
 
 export type MaterialId = 'chromo' | 'vinyl' | 'synthetic'
 export type LaminationId = 'none' | 'matte' | 'gloss' | 'velvet'
@@ -193,165 +189,10 @@ export const shapes: Record<ShapeId, { label: string; hint: string }> = {
 
 /**
  * PLACEHOLDER pricing — clearly marked in UI.
- * Sheet stickers ~₹15–17/sheet chromo at bulk for 12×18.
+ * Stickers and labels are not here: they are priced by `sheetPrint` below.
  * Visiting cards priced per 100 pack equivalent via unit rate.
  */
 export const products: ProductConfig[] = [
-  {
-    id: 'sheet-sticker',
-    name: 'Sheet stickers (12×18)',
-    shortName: 'Sheet stickers',
-    blurb: 'Full 12×18 chromo or vinyl sheets — cut yourself or we cut.',
-    fromPriceLabel: 'from ₹17/sheet*',
-    photoPlaceholder: 'Sheet sticker photo',
-    unitLabel: 'sheet',
-    materials: ['chromo', 'vinyl'],
-    defaultMaterial: 'chromo',
-    laminations: ['none', 'matte', 'gloss', 'velvet'],
-    defaultLamination: 'none',
-    sizes: [
-      { id: '12x18', label: '12×18"', widthIn: 12, heightIn: 18 },
-      { id: 'a4', label: 'A4 sheet', widthIn: 8.27, heightIn: 11.69 },
-    ],
-    defaultSizeId: '12x18',
-    quantities: [1, 5, 10, 25, 50, 100],
-    defaultQty: 10,
-    allowCustomQty: true,
-    minQty: 1,
-    baseBreaks: {
-      chromo: [
-        { minQty: 1, unitInr: 28 },
-        { minQty: 5, unitInr: 22 },
-        { minQty: 10, unitInr: 19 },
-        { minQty: 25, unitInr: 17 },
-        { minQty: 50, unitInr: 16 },
-        { minQty: 100, unitInr: 15 },
-      ],
-      vinyl: [
-        { minQty: 1, unitInr: 55 },
-        { minQty: 5, unitInr: 45 },
-        { minQty: 10, unitInr: 38 },
-        { minQty: 25, unitInr: 34 },
-        { minQty: 50, unitInr: 32 },
-        { minQty: 100, unitInr: 30 },
-      ],
-      synthetic: [],
-    },
-    laminationAddOn: { none: 0, matte: 4, gloss: 4, velvet: 8 },
-    localDeliveryInr: 40,
-    freeDeliveryAboveInr: 499,
-  },
-  {
-    id: 'diecut-sticker',
-    name: 'Die-cut stickers',
-    shortName: 'Die-cut stickers',
-    blurb: 'Kiss-cut or full die-cut — any shape, finished in-house.',
-    fromPriceLabel: 'from ₹2.40/pc*',
-    photoPlaceholder: 'Die-cut sticker photo',
-    unitLabel: 'sticker',
-    materials: ['chromo', 'vinyl', 'synthetic'],
-    defaultMaterial: 'vinyl',
-    laminations: ['none', 'matte', 'gloss', 'velvet'],
-    defaultLamination: 'matte',
-    shapes: ['rect', 'circle', 'diecut', 'rounded'],
-    defaultShape: 'diecut',
-    sizes: [
-      { id: '1x1', label: '1×1"', widthIn: 1, heightIn: 1 },
-      { id: '1.5x1.5', label: '1.5×1.5"', widthIn: 1.5, heightIn: 1.5 },
-      { id: '2x2', label: '2×2"', widthIn: 2, heightIn: 2 },
-      { id: '2x3', label: '2×3"', widthIn: 2, heightIn: 3 },
-      { id: '3x3', label: '3×3"', widthIn: 3, heightIn: 3 },
-      { id: '4x4', label: '4×4"', widthIn: 4, heightIn: 4 },
-    ],
-    defaultSizeId: '2x2',
-    quantities: [20, 50, 100, 250, 500, 1000],
-    defaultQty: 100,
-    allowCustomQty: true,
-    minQty: 20,
-    baseBreaks: {
-      chromo: [
-        { minQty: 20, unitInr: 4.5 },
-        { minQty: 50, unitInr: 3.6 },
-        { minQty: 100, unitInr: 2.9 },
-        { minQty: 250, unitInr: 2.5 },
-        { minQty: 500, unitInr: 2.2 },
-        { minQty: 1000, unitInr: 1.9 },
-      ],
-      vinyl: [
-        { minQty: 20, unitInr: 6.5 },
-        { minQty: 50, unitInr: 5.2 },
-        { minQty: 100, unitInr: 4.2 },
-        { minQty: 250, unitInr: 3.6 },
-        { minQty: 500, unitInr: 3.2 },
-        { minQty: 1000, unitInr: 2.9 },
-      ],
-      synthetic: [
-        { minQty: 20, unitInr: 5.5 },
-        { minQty: 50, unitInr: 4.4 },
-        { minQty: 100, unitInr: 3.5 },
-        { minQty: 250, unitInr: 3.0 },
-        { minQty: 500, unitInr: 2.7 },
-        { minQty: 1000, unitInr: 2.4 },
-      ],
-    },
-    laminationAddOn: { none: 0, matte: 0.4, gloss: 0.4, velvet: 0.9 },
-    shapeMultiplier: { rect: 1, circle: 1.05, diecut: 1.15, rounded: 1.2 },
-    localDeliveryInr: 40,
-    freeDeliveryAboveInr: 499,
-  },
-  {
-    id: 'product-label',
-    name: 'Product labels',
-    shortName: 'Product labels',
-    blurb: 'Bottle, jar & pack labels — waterproof options available.',
-    fromPriceLabel: 'from ₹1.80/pc*',
-    photoPlaceholder: 'Product label photo',
-    unitLabel: 'label',
-    materials: ['chromo', 'vinyl', 'synthetic'],
-    defaultMaterial: 'synthetic',
-    laminations: ['none', 'matte', 'gloss', 'velvet'],
-    defaultLamination: 'gloss',
-    shapes: ['rect', 'circle', 'rounded', 'diecut'],
-    defaultShape: 'rect',
-    sizes: [
-      { id: '1x2', label: '1×2"', widthIn: 1, heightIn: 2 },
-      { id: '2x2', label: '2×2"', widthIn: 2, heightIn: 2 },
-      { id: '2x3', label: '2×3"', widthIn: 2, heightIn: 3 },
-      { id: '3x4', label: '3×4"', widthIn: 3, heightIn: 4 },
-    ],
-    defaultSizeId: '2x3',
-    quantities: [50, 100, 250, 500, 1000],
-    defaultQty: 100,
-    allowCustomQty: true,
-    minQty: 50,
-    baseBreaks: {
-      chromo: [
-        { minQty: 50, unitInr: 3.2 },
-        { minQty: 100, unitInr: 2.6 },
-        { minQty: 250, unitInr: 2.2 },
-        { minQty: 500, unitInr: 1.9 },
-        { minQty: 1000, unitInr: 1.6 },
-      ],
-      vinyl: [
-        { minQty: 50, unitInr: 4.8 },
-        { minQty: 100, unitInr: 3.9 },
-        { minQty: 250, unitInr: 3.3 },
-        { minQty: 500, unitInr: 2.9 },
-        { minQty: 1000, unitInr: 2.5 },
-      ],
-      synthetic: [
-        { minQty: 50, unitInr: 4.0 },
-        { minQty: 100, unitInr: 3.2 },
-        { minQty: 250, unitInr: 2.7 },
-        { minQty: 500, unitInr: 2.3 },
-        { minQty: 1000, unitInr: 1.8 },
-      ],
-    },
-    laminationAddOn: { none: 0, matte: 0.35, gloss: 0.35, velvet: 0.75 },
-    shapeMultiplier: { rect: 1, circle: 1.05, rounded: 1.2, diecut: 1.15 },
-    localDeliveryInr: 40,
-    freeDeliveryAboveInr: 499,
-  },
   {
     id: 'visiting-card',
     name: 'Visiting cards',
