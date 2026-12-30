@@ -1,49 +1,44 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { whatsappChatUrl } from '../utils/whatsapp'
-import { Photo } from './Photo'
 
 const HERO_WA_TEXT = 'Hi Shalom Print, I would like to place a printing order'
 const INTERVAL_MS = 4000
 
 const SLIDES = [
   {
-    photo: 'product-labels-2v3',
+    photo: 'labels',
     name: 'Product labels',
-    href: '/products/product-labels',
     alt: 'Masala jars with a front brand label and a back label showing ingredients, MRP and barcode',
   },
   {
-    photo: 'sheet-stickers-2v3',
+    photo: 'sheets',
     name: 'Sticker sheets',
-    href: '/products/sheet-stickers',
     alt: 'Stack of printed 12x18 sheets with rows of honey labels',
   },
   {
-    photo: 'visiting-cards-2v3',
+    photo: 'cards',
     name: 'Visiting cards',
-    href: '/products/visiting-cards',
     alt: 'Navy and gold visiting card with its white contact side',
   },
   {
-    photo: 'flyers-pamphlets-2v3',
+    photo: 'flyers',
     name: 'Flyers',
-    href: '/products/flyers-pamphlets',
     alt: 'Gym opening flyer and restaurant offer flyer',
   },
   {
-    photo: 'die-cut-stickers-1v3',
+    photo: 'stickers',
     name: 'Logo stickers',
-    href: '/products/die-cut-stickers',
-    alt: 'Die-cut logo stickers for a cafe, gym, pet shop and riding club',
+    alt: 'Die-cut logo stickers for a cafe, gym, pet shop and an online store',
   },
 ]
 
-/** Swipeable photo strip. A copy of the first slide at the end makes it loop. */
-function HeroSlides() {
+export function Hero() {
   const track = useRef<HTMLDivElement>(null)
+  const touching = useRef(false)
   const [index, setIndex] = useState(0)
-  const [paused, setPaused] = useState(false)
+  const [playing, setPlaying] = useState(true)
 
+  // A copy of the first photo sits at the end, so the strip can loop forwards.
   const step = useCallback((dir: 1 | -1) => {
     const el = track.current
     if (!el) return
@@ -60,17 +55,18 @@ function HeroSlides() {
     el.scrollTo({ left: (at + dir) * w, behavior: 'smooth' })
   }, [])
 
+  // Restarts after every change, so a swipe or tap always gets its full time.
   useEffect(() => {
-    const el = track.current
-    if (!el || paused || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (!playing) return
     const id = window.setInterval(() => {
-      const r = el.getBoundingClientRect()
-      if (!document.hidden && r.bottom > 0) step(1)
+      const el = track.current
+      if (!el || touching.current || document.hidden) return
+      if (el.getBoundingClientRect().bottom > 0) step(1)
     }, INTERVAL_MS)
     return () => window.clearInterval(id)
-  }, [paused, step])
+  }, [playing, index, step])
 
-  // Keep the current slide in place when the width changes
+  // Keep the current photo in place when the width changes
   useEffect(() => {
     const el = track.current
     if (!el) return
@@ -85,101 +81,104 @@ function HeroSlides() {
     return () => ro.disconnect()
   }, [])
 
+  const release = () => {
+    touching.current = false
+  }
+
   return (
-    <div
-      className="hero-slides"
-      role="group"
-      aria-roledescription="carousel"
-      aria-label="What we print"
-      onPointerEnter={(e) => e.pointerType === 'mouse' && setPaused(true)}
-      onPointerLeave={(e) => e.pointerType === 'mouse' && setPaused(false)}
-      onTouchStart={() => setPaused(true)}
-      onTouchEnd={() => setPaused(false)}
-      onFocus={() => setPaused(true)}
-      onBlur={() => setPaused(false)}
-    >
+    <section className="hero" aria-labelledby="hero-heading">
       <div
-        className="hero-slides__track"
+        className="hero__track"
         ref={track}
+        onTouchStart={() => {
+          touching.current = true
+        }}
+        onTouchEnd={release}
+        onTouchCancel={release}
         onScroll={(e) => {
           const el = e.currentTarget
           setIndex(Math.round(el.scrollLeft / el.clientWidth) % SLIDES.length)
         }}
       >
         {[...SLIDES, SLIDES[0]].map((s, i) => (
-          <a
-            key={i}
-            href={s.href}
-            className="hero-slides__slide"
-            tabIndex={i === index ? 0 : -1}
-            aria-hidden={i === index ? undefined : true}
-            draggable={false}
-          >
-            <Photo
-              name={s.photo}
-              alt={s.alt}
-              eager={i === 0}
-              sizes="(max-width: 899px) 100vw, 760px"
+          <picture key={i}>
+            <source
+              media="(max-width: 699px)"
+              type="image/webp"
+              srcSet={`/img/bg-${s.photo}-m-864.webp`}
             />
-            <span>{s.name}</span>
-          </a>
+            <source
+              type="image/webp"
+              srcSet={`/img/bg-${s.photo}-1200.webp 1200w, /img/bg-${s.photo}-1920.webp 1920w`}
+              sizes="100vw"
+            />
+            <img
+              src={`/img/bg-${s.photo}-1920.jpg`}
+              alt={i === SLIDES.length ? '' : s.alt}
+              width={1920}
+              height={922}
+              loading={i < 2 ? 'eager' : 'lazy'}
+              fetchPriority={i === 0 ? 'high' : 'low'}
+              draggable={false}
+            />
+          </picture>
         ))}
       </div>
-      <div className="hero-slides__nav">
+
+      <div className="hero__text">
+        <h1 id="hero-heading">Stickers, labels and cards, printed in Vasai</h1>
+        <p>
+          See your sticker price online and approve the design on WhatsApp. Pick up in Vasai
+          East, or get it delivered in Vasai, Virar and Nallasopara.
+        </p>
+        <div className="hero__cta">
+          <a className="btn btn-primary" href="#calculator">
+            See your price
+          </a>
+          <a
+            className="btn btn-ghost"
+            href={whatsappChatUrl(HERO_WA_TEXT)}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div className="hero__nav" role="group" aria-label="Banner photos">
         <button type="button" aria-label="Previous photo" onClick={() => step(-1)}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M15 5l-7 7 7 7" />
           </svg>
         </button>
-        <div>
-          {SLIDES.map((s, i) => (
-            <button
-              type="button"
-              key={s.photo}
-              aria-label={`Show ${s.name.toLowerCase()}`}
-              aria-current={i === index}
-              onClick={() => {
-                const el = track.current
-                el?.scrollTo({ left: i * el.clientWidth, behavior: 'smooth' })
-              }}
-            />
-          ))}
-        </div>
+        {SLIDES.map((s, i) => (
+          <button
+            type="button"
+            className="hero__dot"
+            key={s.photo}
+            aria-label={`Show ${s.name.toLowerCase()}`}
+            aria-current={i === index}
+            onClick={() => {
+              const el = track.current
+              el?.scrollTo({ left: i * el.clientWidth, behavior: 'smooth' })
+            }}
+          />
+        ))}
         <button type="button" aria-label="Next photo" onClick={() => step(1)}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M9 5l7 7-7 7" />
           </svg>
         </button>
-      </div>
-    </div>
-  )
-}
-
-export function Hero() {
-  return (
-    <section className="hero" aria-labelledby="hero-heading">
-      <div className="hero__inner">
-        <div className="hero__text">
-          <h1 id="hero-heading">Stickers, labels and cards, printed in Vasai</h1>
-          <p>
-            See your sticker price online and approve the design on WhatsApp. Collect it
-            from our Vasai East shop or get it delivered in Vasai, Virar and Nallasopara.
-          </p>
-          <div className="hero__cta">
-            <a className="btn btn-primary" href="#calculator">
-              See your price
-            </a>
-            <a
-              className="btn btn-ghost"
-              href={whatsappChatUrl(HERO_WA_TEXT)}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Order on WhatsApp
-            </a>
-          </div>
-        </div>
-        <HeroSlides />
+        <button
+          type="button"
+          aria-label={playing ? 'Stop the slideshow' : 'Play the slideshow'}
+          onClick={() => setPlaying((p) => !p)}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d={playing ? 'M9 6v12M15 6v12' : 'M8 5l11 7-11 7z'} />
+          </svg>
+        </button>
       </div>
     </section>
   )

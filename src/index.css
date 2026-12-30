@@ -719,24 +719,56 @@ p {
   }
 }
 
-/* Hero */
+/* Hero: photos fill the banner, text sits on their plain side */
 .hero {
-  background: #eadfd1;
+  position: relative;
+  background: #d8c4ac;
 }
 
-.hero__inner {
-  max-width: 1440px;
-  margin: 0 auto;
+.hero__track {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
 }
 
+.hero__track::-webkit-scrollbar {
+  display: none;
+}
+
+.hero__track picture {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.hero__track img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+/* Lets a swipe that starts on the text still move the photos */
 .hero__text {
-  padding: 2.2rem 1.25rem 1.75rem;
+  position: relative;
+  padding: 2.2rem 1.25rem calc(100vw + 0.5rem);
+  pointer-events: none;
+}
+
+.hero__text a {
+  pointer-events: auto;
 }
 
 .hero h1 {
   max-width: 13ch;
   margin-bottom: 1rem;
-  font-size: clamp(2.3rem, 4.6vw, 4rem);
+  font-size: clamp(2.3rem, 4.7vw, 4.6rem);
   font-weight: 700;
   line-height: 1.04;
   letter-spacing: -0.045em;
@@ -745,8 +777,8 @@ p {
 
 .hero p {
   max-width: 27rem;
-  margin-bottom: 1.6rem;
-  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  margin-bottom: 1.4rem;
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
 }
 
 .hero__cta {
@@ -755,62 +787,18 @@ p {
   gap: 0.7rem;
 }
 
-.hero-slides {
-  position: relative;
-  min-width: 0;
-}
-
-.hero-slides__track {
-  display: flex;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-}
-
-.hero-slides__track::-webkit-scrollbar {
-  display: none;
-}
-
-.hero-slides__slide {
-  position: relative;
-  flex: 0 0 100%;
-  aspect-ratio: 4 / 3;
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
-}
-
-.hero-slides__slide img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.hero-slides__slide span {
+.hero__nav {
   position: absolute;
-  left: 1rem;
-  top: 1rem;
-  padding: 0.4rem 0.9rem;
-  border-radius: 99px;
-  background: var(--white);
-  font-weight: 600;
-  font-size: 0.95rem;
-}
-
-.hero-slides__nav,
-.hero-slides__nav div {
+  left: 1.25rem;
+  bottom: 0.75rem;
   display: flex;
   align-items: center;
+  padding: 0 0.25rem;
+  border-radius: 99px;
+  background: var(--white);
 }
 
-.hero-slides__nav {
-  justify-content: center;
-  gap: 0.75rem;
-  padding: 0.4rem 0.75rem;
-}
-
-.hero-slides__nav button {
+.hero__nav button {
   display: grid;
   place-items: center;
   width: 44px;
@@ -822,8 +810,8 @@ p {
   cursor: pointer;
 }
 
-.hero-slides__nav svg {
-  width: 24px;
+.hero__nav svg {
+  width: 20px;
   fill: none;
   stroke: currentColor;
   stroke-width: 2.2;
@@ -831,39 +819,47 @@ p {
   stroke-linejoin: round;
 }
 
-.hero-slides__nav div button {
-  width: 28px;
+.hero__nav .hero__dot {
+  width: 24px;
 }
 
-.hero-slides__nav div button::before {
+.hero__dot::before {
   content: '';
-  width: 9px;
-  height: 9px;
-  border-radius: 9px;
-  background: rgba(35, 31, 32, 0.32);
+  width: 8px;
+  height: 8px;
+  border-radius: 8px;
+  background: rgba(35, 31, 32, 0.3);
   transition: width 0.25s, background 0.25s;
 }
 
-.hero-slides__nav div button[aria-current='true']::before {
-  width: 24px;
+.hero__dot[aria-current='true']::before {
+  width: 20px;
   background: var(--magenta);
 }
 
-@media (min-width: 900px) {
-  .hero__inner {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+@media (min-width: 700px) {
+  .hero {
+    display: flex;
     align-items: center;
-    gap: clamp(1.5rem, 3vw, 3rem);
-    padding: 2.25rem max(1.25rem, calc((100% - var(--max)) / 2 + 1.25rem)) 1.25rem;
+    height: clamp(26rem, 48vw, max(30rem, calc(100svh - var(--header-h))));
+  }
+
+  .hero__track img {
+    object-position: 100% 15%;
   }
 
   .hero__text {
-    padding: 0 0 3rem;
+    padding: 0 0 2.5rem max(1.25rem, min(6vw, calc((100% - var(--max)) / 2 + 1.25rem)));
   }
 
-  .hero-slides__track {
-    border-radius: 18px;
+  .hero p {
+    max-width: min(36vw, 28rem);
+  }
+
+  .hero__nav {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 1.25rem;
   }
 }
 
@@ -3568,7 +3564,7 @@ html.has-product-sticky {
 .sheet-calc__sheet {
   margin: 0 auto;
   width: 100%;
-  max-width: 330px;
+  max-width: 300px;
   text-align: center;
 }
 
@@ -3619,7 +3615,6 @@ html.has-product-sticky {
   }
 
   .sheet-calc__sheet {
-    order: -1;
     max-width: 280px;
   }
 

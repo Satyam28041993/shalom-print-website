@@ -479,6 +479,41 @@ export function StickerCalculator({ heading: Heading = 'h2' }: { heading?: 'h1' 
       )}
 
       <aside className="sheet-calc__side">
+        <figure className={`sheet-calc__sheet${view ? '' : ' is-empty'}`}>
+          <SheetPreview {...(view ?? SAMPLE_VIEW)} />
+          <figcaption>
+            {view
+              ? `${view.layout.perSheet} stickers on one ${sheetPrint.sheetLabel} sheet`
+              : 'Your stickers will show here'}
+          </figcaption>
+          {view && (
+            <div className="sheet-calc__save" role="group" aria-label="Download sheet preview">
+              <span>Download preview</span>
+              <button
+                type="button"
+                className="option-chip compact"
+                disabled={busy !== null}
+                onClick={() => void download('image', () => downloadSheetImage(view))}
+              >
+                {busy === 'image' ? 'Preparing…' : 'Image'}
+              </button>
+              <button
+                type="button"
+                className="option-chip compact"
+                disabled={busy !== null}
+                onClick={() => void download('pdf', () => downloadSheetPdf(view))}
+              >
+                {busy === 'pdf' ? 'Preparing…' : 'PDF'}
+              </button>
+            </div>
+          )}
+          {downloadError && (
+            <p className="ask__note is-warn" role="alert">
+              The download didn’t work. Please try again.
+            </p>
+          )}
+        </figure>
+
         <div className="sheet-calc__answer" id="sticker-price">
           <div aria-live="polite">
             {quote ? (
@@ -560,41 +595,6 @@ export function StickerCalculator({ heading: Heading = 'h2' }: { heading?: 'h1' 
             </>
           )}
         </div>
-
-        <figure className={`sheet-calc__sheet${view ? '' : ' is-empty'}`}>
-          <SheetPreview {...(view ?? SAMPLE_VIEW)} />
-          <figcaption>
-            {view
-              ? `${view.layout.perSheet} stickers on one ${sheetPrint.sheetLabel} sheet`
-              : 'Your stickers will show here'}
-          </figcaption>
-          {view && (
-            <div className="sheet-calc__save" role="group" aria-label="Download sheet preview">
-              <span>Download preview</span>
-              <button
-                type="button"
-                className="option-chip compact"
-                disabled={busy !== null}
-                onClick={() => void download('image', () => downloadSheetImage(view))}
-              >
-                {busy === 'image' ? 'Preparing…' : 'Image'}
-              </button>
-              <button
-                type="button"
-                className="option-chip compact"
-                disabled={busy !== null}
-                onClick={() => void download('pdf', () => downloadSheetPdf(view))}
-              >
-                {busy === 'pdf' ? 'Preparing…' : 'PDF'}
-              </button>
-            </div>
-          )}
-          {downloadError && (
-            <p className="ask__note is-warn" role="alert">
-              The download didn’t work. Please try again.
-            </p>
-          )}
-        </figure>
       </aside>
     </div>
   )
