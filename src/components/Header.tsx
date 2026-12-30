@@ -73,10 +73,13 @@ export function Header() {
       <header className="site-header">
         <div className="wrap site-header__inner">
           <a href="/" className="brand-lockup" onClick={() => setOpen(false)}>
-            <img src={brand.headerLogoPath} alt={brand.name} width={117} height={54} />
+            <img src={brand.headerLogoPath} alt={brand.name} width={146} height={60} />
           </a>
 
           <nav className="nav-desktop" aria-label="Primary">
+            <a href="/" className={pathname === '/' ? 'is-active' : undefined}>
+              Home
+            </a>
             <div
               className={`nav-mega${megaOpen ? ' is-open' : ''}${
                 pathname.startsWith('/products') ? ' is-active' : ''
@@ -193,6 +196,16 @@ export function Header() {
               How it works
             </a>
             <a
+              href="/blog"
+              className={
+                isActive(pathname, '/blog') || isActive(pathname, '/guide')
+                  ? 'is-active'
+                  : undefined
+              }
+            >
+              Blog
+            </a>
+            <a
               href="/about"
               className={isActive(pathname, '/about') ? 'is-active' : undefined}
             >
@@ -241,6 +254,13 @@ export function Header() {
         hidden={!open}
       >
         <nav className="wrap nav-drawer__inner" aria-label="Mobile">
+          <a
+            className={`nav-drawer__link${pathname === '/' ? ' is-active' : ''}`}
+            href="/"
+            onClick={() => setOpen(false)}
+          >
+            Home
+          </a>
           <div className="nav-drawer__section">
             <p className="nav-drawer__label">Products</p>
             <a
@@ -332,6 +352,13 @@ export function Header() {
             onClick={() => setOpen(false)}
           >
             How it works
+          </a>
+          <a
+            className={`nav-drawer__link${isActive(pathname, '/blog') ? ' is-active' : ''}`}
+            href="/blog"
+            onClick={() => setOpen(false)}
+          >
+            Blog
           </a>
           <a
             className={`nav-drawer__link${isActive(pathname, '/about') ? ' is-active' : ''}`}

@@ -1,233 +1,104 @@
-import { StickerCalculator } from '../components/StickerCalculator'
+import { ArticleCard } from '../components/ArticleCard'
 import { Hero } from '../components/Hero'
-import { Picture, productPictureProps } from '../components/Picture'
+import { Photo } from '../components/Photo'
 import { Seo, localBusinessJsonLd } from '../components/Seo'
-import { brand, howItWorks, whyDifferent } from '../config/brand'
-import {
-  categories,
-  getPageSeo,
-  getProduct,
-  products,
-  slotBySection,
-} from '../data/catalog'
+import { StickerCalculator } from '../components/StickerCalculator'
+import { brand, faqs, howItWorks } from '../config/brand'
+import { articles } from '../data/articles'
+import { categories, getPageSeo } from '../data/catalog'
 import { whatsappChatUrl } from '../utils/whatsapp'
 
-type GalleryItem = {
-  key: string
-  alt: string
-  title: string
-  linksTo: string
-  webp_large: { url: string; w: number; h: number }
-  webp_small: { url: string; w: number; h: number }
-  jpg_fallback: { url: string; w: number; h: number }
+const CATEGORY_PHOTO: Record<string, string> = {
+  'stickers-labels': 'die-cut-stickers-1v2',
+  'cards-stationery': 'visiting-cards-1v2',
+  'marketing-print': 'flyers-pamphlets-1v2',
+  'invitations-events': 'invitation-cards-1v2',
+  'packaging-bags': 'printed-boxes-1v2',
+  'signage-merch': 'mug-printing-1v2',
 }
 
-type HowImg = {
-  step: number
-  alt: string
-  webp_large: { url: string; w: number; h: number }
-  webp_small: { url: string; w: number; h: number }
-  jpg_fallback: { url: string }
+const websiteJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: brand.name,
+  url: `${brand.siteUrl}/`,
 }
-
-type TradeImg = {
-  alt: string
-  webp_large: { url: string; w: number; h: number }
-  webp_small: { url: string; w: number; h: number }
-  jpg_fallback: { url: string }
-}
-
-const homeProductSlugs = [
-  'sheet-stickers',
-  'die-cut-stickers',
-  'product-labels',
-  'visiting-cards',
-] as const
 
 export function Home() {
   const seo = getPageSeo('/')
-  const homeProducts = slotBySection('Products grid')?.use as Record<
-    string,
-    {
-      alt: string
-      webp_large: { url: string; w: number; h: number }
-      webp_small: { url: string; w: number; h: number }
-      jpg_fallback: { url: string; w: number; h: number }
-    }
-  >
-  const gallery = (slotBySection('Samples')?.use || []) as GalleryItem[]
-  const howImgs = (slotBySection('How it works')?.use || []) as HowImg[]
-  const trade = slotBySection('Trade band')?.use as TradeImg
-
   return (
     <>
       <Seo
         title={seo.title}
         description={seo.description}
         path="/"
-        jsonLd={localBusinessJsonLd()}
+        jsonLd={[localBusinessJsonLd(), websiteJsonLd]}
       />
       <Hero />
 
       <section className="section calc-section" id="calculator">
         <div className="wrap">
           <StickerCalculator />
-          <p style={{ marginTop: '1rem' }}>
-            <a href="/instant-price">Open full Instant price page →</a>
-          </p>
         </div>
       </section>
 
-      <section className="section" id="products" style={{ background: 'var(--white)' }}>
+      <section className="section home-products" id="products">
         <div className="wrap">
-          <div className="section-head">
-            <p className="eyebrow">Products</p>
+          <div className="home-head">
             <h2>What we print</h2>
-            <p>
-              Stickers, labels, visiting cards, flyers and more — each with its
-              own page, options and WhatsApp order.
-            </p>
+            <a className="text-link" href="/products">
+              See all products
+            </a>
           </div>
-
-          <div className="cat-tiles">
+          <div className="category-grid">
             {categories.map((c) => (
-              <a className="cat-tile" href={c.url} key={c.slug}>
-                <img
-                  src={c.thumb.url}
-                  alt=""
-                  width={72}
-                  height={72}
-                  loading="lazy"
-                />
-                <div>
-                  <h3>{c.name}</h3>
-                  <p>{c.blurb}</p>
-                </div>
+              <a className="category-card" href={c.url} key={c.slug}>
+                <span className="category-card__media">
+                  <Photo
+                    name={CATEGORY_PHOTO[c.slug]}
+                    alt=""
+                    sizes="(max-width: 640px) 50vw, 390px"
+                  />
+                </span>
+                <h3>{c.name}</h3>
+                <p>{c.blurb}</p>
               </a>
             ))}
           </div>
-
-          <div className="product-grid home-product-grid">
-            {homeProductSlugs.map((slug) => {
-              const p = getProduct(slug)
-              const img = homeProducts?.[slug]
-              if (!p || !img) return null
-              return (
-                <a key={slug} className="product-tile" href={p.url}>
-                  <div className="product-tile__media">
-                    <Picture
-                      {...productPictureProps(img, {
-                        sizes: '(max-width: 560px) 100vw, 280px',
-                      })}
-                    />
-                  </div>
-                  <div>
-                    <h3>{p.name}</h3>
-                    <p>{p.pitch}</p>
-                    <div className="product-tile__price">{p.price.label}</div>
-                  </div>
-                </a>
-              )
-            })}
-          </div>
-          <p style={{ marginTop: '1.25rem' }}>
-            <a className="btn btn-ghost" href="/products">
-              View all {products.length} products
-            </a>
-          </p>
         </div>
       </section>
 
-      <section className="section" id="how">
-        <div className="wrap">
-          <div className="section-head">
-            <p className="eyebrow">How it works</p>
-            <h2>Four steps. No shop queue.</h2>
-            <p>
-              Upload from home, approve on WhatsApp, pick up or get delivery
-              across {brand.deliveryAreas}.
-            </p>
+      <section className="section home-how" id="how">
+        <div className="wrap home-how__grid">
+          <div className="home-how__photo">
+            <Photo
+              name="print-proof"
+              alt="Label proof with crop marks, colour swatches and a loupe"
+              sizes="(max-width: 900px) 100vw, 560px"
+            />
           </div>
-          <ol className="how-grid">
-            {howItWorks.map((s) => {
-              const img = howImgs.find((i) => i.step === s.step)
-              return (
-                <li className="how-card" key={s.step}>
-                  {img ? (
-                    <div className="how-card__media">
-                      <Picture
-                        webpSrcSet={`${img.webp_small.url} ${img.webp_small.w}w, ${img.webp_large.url} ${img.webp_large.w}w`}
-                        jpgSrc={img.jpg_fallback.url}
-                        alt={img.alt}
-                        width={800}
-                        height={600}
-                        sizes="(max-width: 639px) 140px, (max-width: 1023px) 45vw, 220px"
-                        loading="lazy"
-                      />
-                    </div>
-                  ) : null}
-                  <div className="step__num">0{s.step}</div>
+          <div>
+            <h2>You approve it before we print it</h2>
+            <ol>
+              {howItWorks.map((s) => (
+                <li key={s.step}>
                   <h3>{s.title}</h3>
                   <p>{s.body}</p>
                 </li>
-              )
-            })}
-          </ol>
-          <p style={{ marginTop: '1.25rem' }}>
-            <a href="/how-it-works">Full how it works →</a>
-          </p>
+              ))}
+            </ol>
+          </div>
         </div>
       </section>
 
-      <section className="section" id="why">
+      <section className="home-trade" id="trade">
+        <Photo name="print-press" alt="" sizes="100vw" height={675} />
         <div className="wrap">
-          <div className="section-head">
-            <p className="eyebrow">Why we&apos;re different</p>
-            <h2>Built for Vasai&apos;s print pain</h2>
-            <p>
-              People waste 2–3 hours standing at a shop for artwork approval.
-              We flip that: order from home, proof on WhatsApp, same-day or
-              next-day for most jobs.
-            </p>
-          </div>
-          <div className="why-grid">
-            {whyDifferent.map((item) => (
-              <article className="why-item" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.body}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section
-        className="trade-strip trade-strip--photo"
-        id="trade"
-        style={
-          trade
-            ? {
-                backgroundImage: `linear-gradient(100deg, rgba(14,42,52,0.92), rgba(35,31,32,0.88) 50%, rgba(58,16,40,0.9)), url(${trade.webp_large.url})`,
-              }
-            : undefined
-        }
-      >
-        <div className="wrap trade-strip__inner">
-          <div>
-            <p className="eyebrow" style={{ color: 'var(--yellow)' }}>
-              Businesses &amp; trade
-            </p>
-            <h2>Trade rates, monthly billing, saved files.</h2>
-            <p>
-              Agencies, cafés, clinics, and local shops — repeat jobs from your
-              last approved artwork. GST invoices every time.
-            </p>
-            <div className="trade-points">
-              <span className="pill">Trade rate sheet</span>
-              <span className="pill">Monthly billing</span>
-              <span className="pill">Repeat from saved files</span>
-            </div>
-          </div>
+          <h2>Printing for your business every month?</h2>
+          <p>
+            Agencies, cafés, clinics and shops get trade rates, monthly billing and quick
+            repeat orders from saved files, with a GST invoice each time.
+          </p>
           <a
             className="btn btn-primary"
             href={whatsappChatUrl(
@@ -236,45 +107,43 @@ export function Home() {
             target="_blank"
             rel="noreferrer"
           >
-            Talk trade on WhatsApp
+            Ask for trade rates
           </a>
         </div>
       </section>
 
-      <section className="section" id="work">
+      <section className="section home-blog">
         <div className="wrap">
-          <div className="section-head">
-            <p className="eyebrow">Samples</p>
-            <h2>Sample work</h2>
-            <p>
-              Sample visuals for the kinds of jobs we print — tap through to
-              product pages.
-            </p>
+          <div className="home-head">
+            <h2>Good to know before you order</h2>
+            <a className="text-link" href="/blog">
+              Read the blog
+            </a>
           </div>
-          <div className="work-grid">
-            {gallery.map((w) => (
-              <a className="work-tile work-tile--photo" href={w.linksTo} key={w.key}>
-                <div className="work-tile__media">
-                  <Picture
-                    webpSrcSet={`${w.webp_small.url} 600w, ${w.webp_large.url} 1200w`}
-                    jpgSrc={w.jpg_fallback.url}
-                    alt={w.alt}
-                    width={w.webp_large.w}
-                    height={w.webp_large.h}
-                    sizes="(max-width: 800px) 50vw, 25vw"
-                    loading="lazy"
-                  />
-                </div>
-                <span className="work-tile__tag">Sample</span>
-                <h3>{w.title}</h3>
-              </a>
+          <div className="article-grid">
+            {articles.slice(0, 3).map((a) => (
+              <ArticleCard key={a.slug} article={a} />
             ))}
           </div>
-          <p style={{ marginTop: '1.5rem' }}>
-            <a className="btn btn-ghost" href="/instant-price">
-              Start an order
+        </div>
+      </section>
+
+      <section className="section home-faq">
+        <div className="wrap home-faq__grid">
+          <div>
+            <h2>Questions we hear every day</h2>
+            <a className="text-link" href="/faq">
+              See all questions
             </a>
-          </p>
+          </div>
+          <div className="faq light-faq">
+            {faqs.map((f) => (
+              <details key={f.q}>
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
     </>

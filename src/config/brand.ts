@@ -13,7 +13,9 @@ export const brand = {
   /** Live production origin — used for canonical, OG, sitemap, JSON-LD */
   siteUrl: 'https://shalomprint.in',
   /** Header logo */
-  headerLogoPath: '/shalom-print-logo.svg',
+  headerLogoPath: '/shalom-print-logo-header.svg',
+  footerLogoPath: '/shalom-print-logo-footer.svg',
+  printLogoPath: '/shalom-print-logo.svg',
   /** Square logo for Google (JSON-LD) */
   logoPath: '/shalom-print-logo.png',
   ogImagePath: '/shalom-print-share-en.jpg',
@@ -99,19 +101,6 @@ export const brand = {
       'chromo sticker printing Mumbai',
     ],
   },
-} as const
-
-/** CMYK-inspired palette from logo variant 1 */
-export const colors = {
-  cyan: '#00AEEF',
-  magenta: '#EC008C',
-  yellow: '#FFF200',
-  black: '#231F20',
-  charcoal: '#414042',
-  white: '#FFFFFF',
-  paper: '#F7F8FA',
-  mist: '#E8F7FC',
-  blush: '#FCE4F0',
 } as const
 
 export type ProductId = 'visiting-card'
@@ -244,7 +233,7 @@ export const faqs = [
   },
   {
     q: 'Where do you deliver?',
-    a: 'Pickup from our Vasai shop, or local delivery across Vasai–Virar–Nallasopara. Delivery fee is shown up front in the price (free above the threshold in the calculator).',
+    a: 'Pickup from our Vasai shop, or local delivery across Vasai, Virar and Nallasopara. We confirm the delivery charge on WhatsApp before you pay.',
   },
   {
     q: 'What is the minimum quantity?',
@@ -256,7 +245,7 @@ export const faqs = [
   },
   {
     q: 'Are these final prices?',
-    a: 'Starting rates on this site help you plan. WhatsApp us for a firm GST-inclusive quote on your exact size, material and quantity — no hidden small-order fees.',
+    a: 'The sticker calculator shows our real rate per sheet, without GST. Other rates on this site are starting rates to help you plan. WhatsApp us for a firm quote on your exact size, material and quantity — no hidden small-order fees.',
   },
 ] as const
 
@@ -304,13 +293,6 @@ export const howItWorks = [
     title: 'Pickup or delivery',
     body: `Same-day or next-day for most jobs. Pickup in Vasai or delivery across ${brand.deliveryAreas}.`,
   },
-] as const
-
-export const workPlaceholders = [
-  { title: 'Café packaging labels', tag: 'Product labels' },
-  { title: 'Event die-cut stickers', tag: 'Die-cut' },
-  { title: 'Real-estate visiting cards', tag: 'Visiting cards' },
-  { title: '12×18 promo sheets', tag: 'Sheet stickers' },
 ] as const
 
 /**

@@ -1,19 +1,16 @@
 import { Breadcrumbs } from '../components/Breadcrumbs'
 import { Picture, productPictureProps } from '../components/Picture'
 import { Seo } from '../components/Seo'
-import { getPageSeo, stickerLabelGroups } from '../data/catalog'
+import { stickerLabelGroups } from '../data/catalog'
 
 export function StickersLabelsHub() {
-  const seo =
-    getPageSeo('/products/category/stickers-labels') ||
-    getPageSeo('/products/stickers-labels')
   const groups = stickerLabelGroups()
 
   return (
     <>
       <Seo
-        title={seo.title}
-        description={seo.description}
+        title="Every Sticker & Label Type We Print | Shalom Print"
+        description="Browse 33 sticker and label types by industry, use and material: food, cosmetic, bottle, barcode, waterproof, transparent, hologram and more. Printed in Vasai."
         path="/products/stickers-labels"
       />
       <div className="page-band">

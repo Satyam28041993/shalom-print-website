@@ -286,25 +286,24 @@ export function ProductLanding({
         </div>
       </section>
 
-      <section className="section">
-        <div className="wrap prose-block">
-          <h2>Features</h2>
-          <ul className="feature-grid">
-            {item.features.map((f) => (
-              <li key={f}>{f}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="section" style={{ background: 'var(--white)' }}>
-        <div className="wrap prose-block">
-          <h2>Use cases</h2>
-          <ul className="use-list">
-            {item.useCases.map((u) => (
-              <li key={u}>{u}</li>
-            ))}
-          </ul>
+      <section className="section product-facts">
+        <div className="wrap product-facts__grid">
+          {(
+            [
+              ['What you get', item.features],
+              ['Good for', item.useCases],
+              ['Your print file', item.fileGuidelines],
+            ] as const
+          ).map(([title, list]) => (
+            <div key={title}>
+              <h2>{title}</h2>
+              <ul>
+                {list.map((l) => (
+                  <li key={l}>{l}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -323,19 +322,8 @@ export function ProductLanding({
       </section>
 
       <section className="section" style={{ background: 'var(--white)' }}>
-        <div className="wrap prose-block">
-          <h2>File guidelines</h2>
-          <ul className="guide-list">
-            {item.fileGuidelines.map((g) => (
-              <li key={g}>{g}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="wrap prose-block">
-          <h2>FAQ</h2>
+        <div className="wrap home-faq__grid">
+          <h2>Common questions</h2>
           <div className="faq light-faq">
             {item.faqs.map((faq) => (
               <details key={faq.q}>
@@ -348,7 +336,7 @@ export function ProductLanding({
       </section>
 
       {related.length ? (
-        <section className="section" style={{ background: 'var(--white)' }}>
+        <section className="section">
           <div className="wrap">
             <div className="section-head">
               <h2>Related products</h2>

@@ -31,6 +31,9 @@ const LocalSeoPage = lazy(() =>
 const GuidePage = lazy(() =>
   import('./pages/GuidePage').then((m) => ({ default: m.GuidePage })),
 )
+const Blog = lazy(() =>
+  import('./pages/Blog').then((m) => ({ default: m.Blog })),
+)
 const About = lazy(() =>
   import('./pages/About').then((m) => ({ default: m.About })),
 )
@@ -99,6 +102,7 @@ export default function App() {
               />
             ))}
             <Route path="/guide/:slug" element={<GuidePage />} />
+            <Route path="/blog" element={<Blog />} />
             <Route path="/about" element={<About />} />
             <Route path="/how-it-works" element={<HowItWorks />} />
             <Route path="/faq" element={<FaqPage />} />

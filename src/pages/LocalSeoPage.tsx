@@ -216,9 +216,9 @@ export function LocalSeoPage() {
                   {a.area}
                 </a>
               ))}
-              {servicePages.slice(0, 4).map((s) => (
+              {servicePages.filter((s) => s.url !== page.url).map((s) => (
                 <a key={s.url} className="filter-chip" href={s.url}>
-                  {s.h1.split('—')[0].trim().slice(0, 28)}
+                  {s.h1.split('—')[0].trim()}
                 </a>
               ))}
             </div>

@@ -88,7 +88,7 @@ function Step({
   )
 }
 
-export function StickerCalculator() {
+export function StickerCalculator({ heading: Heading = 'h2' }: { heading?: 'h1' | 'h2' }) {
   const [width, setWidth] = useState('')
   const [height, setHeight] = useState('')
   const [unit, setUnit] = useState<SizeUnit>('inch')
@@ -214,7 +214,7 @@ export function StickerCalculator() {
     <div className="sheet-calc">
       <div className="sheet-calc__head">
         <p className="eyebrow">Sticker price</p>
-        <h2>Enter your size. See your price.</h2>
+        <Heading>Enter your size. See your price.</Heading>
         <p>Tell us what you need, just like you would at our counter.</p>
       </div>
 

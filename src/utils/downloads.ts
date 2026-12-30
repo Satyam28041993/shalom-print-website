@@ -67,7 +67,7 @@ export async function downloadSheetPdf(view: SheetView) {
 
 async function logoImage() {
   const img = new Image()
-  img.src = brand.headerLogoPath
+  img.src = brand.printLogoPath
   await img.decode()
   const canvas = makeCanvas(900, (900 * img.naturalHeight) / img.naturalWidth)
   canvas.getContext('2d')!.drawImage(img, 0, 0, canvas.width, canvas.height)

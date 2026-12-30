@@ -9,7 +9,7 @@ export function InstantPrice() {
       <Seo title={seo.title} description={seo.description} path="/instant-price" />
       <section className="section calc-section">
         <div className="wrap">
-          <StickerCalculator />
+          <StickerCalculator heading="h1" />
         </div>
       </section>
     </>

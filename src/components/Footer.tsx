@@ -1,113 +1,103 @@
-import { brand, faqs } from '../config/brand'
-import {
-  areaPages,
-  categories,
-  guidePages,
-  servicePages,
-} from '../data/catalog'
-import { Contacts } from './Contacts'
+import { brand } from '../config/brand'
+import { areaPages, categories, servicePages } from '../data/catalog'
+import { whatsappChatUrl } from '../utils/whatsapp'
+
+const PAGES = [
+  ['/', 'Home'],
+  ['/instant-price', 'Sticker price'],
+  ['/how-it-works', 'How it works'],
+  ['/blog', 'Blog'],
+  ['/about', 'About'],
+  ['/faq', 'FAQ'],
+  ['/contact', 'Contact'],
+]
 
 export function Footer() {
   return (
     <footer className="site-footer" id="site-footer">
-      <div className="wrap footer-grid footer-grid--wide">
-        <div>
-          <p className="eyebrow" style={{ color: 'var(--yellow)' }}>
-            Visit / contact
-          </p>
-          <h2>{brand.name}</h2>
-          <p style={{ marginBottom: '0.75rem' }}>{brand.tagline}</p>
-          <address style={{ fontStyle: 'normal' }}>
-            {brand.addressLines.map((line) => (
-              <div key={line}>{line}</div>
+      <div className="wrap site-footer__main">
+        <div className="site-footer__brand">
+          <a href="/">
+            <img
+              src={brand.footerLogoPath}
+              alt={brand.name}
+              width={156}
+              height={64}
+              loading="lazy"
+            />
+          </a>
+          <address>{brand.addressLines.join(', ')}</address>
+          <p>
+            {brand.contacts.map((c) => (
+              <a key={c.phoneE164} href={`tel:+${c.phoneE164}`}>
+                {c.phoneDisplay}
+              </a>
             ))}
-          </address>
-          <Contacts tone="dark" />
-          <p style={{ marginTop: '0.85rem' }}>
-            <a
-              className="btn btn-secondary"
-              style={{ minHeight: 42, padding: '0.45rem 0.95rem' }}
-              href="/contact"
-            >
-              Contact page
-            </a>
           </p>
         </div>
-
-        <div>
-          <h3>Products</h3>
-          <ul className="footer-list">
-            <li>
-              <a href="/products">All products</a>
-            </li>
-            <li>
-              <a href="/products/stickers-labels">Stickers &amp; labels hub</a>
-            </li>
+        <nav aria-label="Products">
+          <h2>Products</h2>
+          <ul className="is-split">
             {categories.map((c) => (
               <li key={c.slug}>
                 <a href={c.url}>{c.name}</a>
               </li>
             ))}
-            <li>
-              <a href="/instant-price">Instant price</a>
-            </li>
           </ul>
-        </div>
-
+        </nav>
+        <nav aria-label="Pages">
+          <h2>Shalom Print</h2>
+          <ul className="is-split">
+            {PAGES.map(([href, label]) => (
+              <li key={href}>
+                <a href={href}>{label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
         <div>
-          <h3>Services &amp; guides</h3>
-          <ul className="footer-list">
-            {servicePages.map((s) => (
-              <li key={s.url}>
-                <a href={s.url}>{s.h1.split('—')[0].trim()}</a>
-              </li>
-            ))}
-            {guidePages.map((g) => (
-              <li key={g.url}>
-                <a href={g.url}>{g.seo.title.split('|')[0].trim()}</a>
-              </li>
-            ))}
-            <li>
-              <a href="/how-it-works">How it works</a>
-            </li>
-            <li>
-              <a href="/faq">FAQ</a>
-            </li>
-            <li>
-              <a href="/about">About</a>
-            </li>
-          </ul>
-        </div>
-
-        <div className="faq" id="faq">
-          <h3>FAQs</h3>
-          {faqs.slice(0, 3).map((item) => (
-            <details key={item.q}>
-              <summary>{item.q}</summary>
-              <p>{item.a}</p>
-            </details>
+          <h2>Open</h2>
+          {brand.hours.map((h) => (
+            <p key={h.days}>
+              {h.days}
+              <br />
+              {h.time}
+            </p>
           ))}
-          <p style={{ marginTop: '0.75rem' }}>
-            <a href="/faq">More FAQs →</a>
-          </p>
+          <a
+            className="btn btn-wa"
+            href={whatsappChatUrl(`Hi ${brand.name}! I want to place an order.`)}
+            target="_blank"
+            rel="noreferrer"
+          >
+            WhatsApp us
+          </a>
         </div>
       </div>
-
-      <div className="wrap footer-areas">
-        <strong>We deliver in:</strong>{' '}
-        {areaPages.map((a, i) => (
-          <span key={a.url}>
-            <a href={a.url}>{a.area}</a>
-            {i < areaPages.length - 1 ? ', ' : ''}
-          </span>
-        ))}
-        . Delivery available in Naigaon, Palghar and Mira Road &amp; Bhayandar.
-      </div>
-
-      <div className="wrap footer-meta">
-        © {new Date().getFullYear()} {brand.name} · Evershine City, Vasai East ·{' '}
-        {brand.region}. Starting rates help you plan — WhatsApp for a firm
-        quote. Large sizes available beyond 13×19″ sheets.
+      <div className="wrap site-footer__more">
+        <details>
+          <summary>Printing services in Vasai</summary>
+          <p>
+          {servicePages.map((s) => (
+            <a key={s.url} href={s.url}>
+              {s.h1.split('—')[0].trim()}
+            </a>
+          ))}
+          </p>
+        </details>
+        <details>
+          <summary>Areas we deliver to</summary>
+          <p>
+          {areaPages.map((a) => (
+            <a key={a.url} href={a.url}>
+              {a.area}
+            </a>
+          ))}
+          </p>
+        </details>
+        <p className="site-footer__legal">
+          © {new Date().getFullYear()} {brand.name}
+        </p>
       </div>
     </footer>
   )

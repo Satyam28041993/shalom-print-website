@@ -11,6 +11,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://shalomprint.in/blog/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://shalomprint.in/bulk-sticker-printing-vasai/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -57,6 +62,16 @@
   </url>
   <url>
     <loc>https://shalomprint.in/guide/visiting-card-design-and-printing-guide/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shalomprint.in/guide/visiting-card-size/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shalomprint.in/guide/waterproof-sticker-material/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

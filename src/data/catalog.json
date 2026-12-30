@@ -63,7 +63,7 @@
       "url": "/products/category/stickers-labels",
       "filterUrl": "/products?category=stickers-labels",
       "thumb": {
-        "url": "/img/sheet-stickers-1-thumb-400.webp",
+        "url": "/img/sheet-stickers-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 30052
@@ -159,7 +159,7 @@
         "dtf-uv-dtf-transfer-stickers"
       ],
       "seo": {
-        "title": "Stickers & Labels Printing in Vasai | Shalom Print",
+        "title": "Custom Stickers & Labels Printing in Vasai | Shalom Print",
         "description": "Sheet stickers, die-cut stickers, product labels and hang tags, plus labels for every industry and use. Printed in Vasai. Proof on WhatsApp."
       },
       "keywords": {
@@ -199,7 +199,7 @@
       "url": "/products/category/cards-stationery",
       "filterUrl": "/products?category=cards-stationery",
       "thumb": {
-        "url": "/img/visiting-cards-1-thumb-400.webp",
+        "url": "/img/visiting-cards-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 11182
@@ -224,7 +224,7 @@
         "colour-xerox-lamination-binding"
       ],
       "seo": {
-        "title": "Cards & Stationery Printing in Vasai | Shalom Print",
+        "title": "Visiting Card & Stationery Printing, Vasai | Shalom Print",
         "description": "Visiting cards, letterheads, envelopes, bill books and everyday office printing. Printed in Vasai. Proof on WhatsApp."
       },
       "keywords": {
@@ -261,7 +261,7 @@
       "url": "/products/category/marketing-print",
       "filterUrl": "/products?category=marketing-print",
       "thumb": {
-        "url": "/img/flyers-pamphlets-1-thumb-400.webp",
+        "url": "/img/flyers-pamphlets-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 26070
@@ -294,7 +294,7 @@
         "tent-cards-danglers"
       ],
       "seo": {
-        "title": "Flyers & Marketing Printing in Vasai | Shalom Print",
+        "title": "Pamphlet, Flyer, Brochure & Banner Printing | Shalom Print",
         "description": "Flyers, brochures, posters, menu cards, banners, standees and calendars. Print in Vasai, Virar & Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "keywords": {
@@ -332,7 +332,7 @@
       "url": "/products/category/invitations-events",
       "filterUrl": "/products?category=invitations-events",
       "thumb": {
-        "url": "/img/invitation-cards-1-thumb-400.webp",
+        "url": "/img/invitation-cards-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 35076
@@ -353,7 +353,7 @@
         "invitation-cards"
       ],
       "seo": {
-        "title": "Invitations & Events Printing in Vasai | Shalom Print",
+        "title": "Invitation Cards, ID Cards & Certificates | Shalom Print",
         "description": "Invitation cards, ID cards, certificates and event essentials. Print in Vasai, Virar & Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "keywords": {
@@ -390,7 +390,7 @@
       "url": "/products/category/packaging-bags",
       "filterUrl": "/products?category=packaging-bags",
       "thumb": {
-        "url": "/img/printed-boxes-1-thumb-400.webp",
+        "url": "/img/printed-boxes-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 24730
@@ -411,7 +411,7 @@
         "pouch-printing"
       ],
       "seo": {
-        "title": "Packaging & Bags Printing in Vasai | Shalom Print",
+        "title": "Printed Boxes, Paper Bags & Pouches in Vasai | Shalom Print",
         "description": "Printed boxes, paper and carry bags, and pouches in short runs. Print in Vasai, Virar & Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "keywords": {
@@ -448,7 +448,7 @@
       "url": "/products/category/signage-merch",
       "filterUrl": "/products?category=signage-merch",
       "thumb": {
-        "url": "/img/t-shirt-printing-1-thumb-400.webp",
+        "url": "/img/mug-printing-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 25004
@@ -471,7 +471,7 @@
         "wristbands-badges-lanyards"
       ],
       "seo": {
-        "title": "Signage & Custom Gifts Printing in Vasai | Shalom Print",
+        "title": "T-Shirt, Mug & Name Plate Printing in Vasai | Shalom Print",
         "description": "T-shirt and mug printing, name plates, signage, wristbands and badges. Print in Vasai, Virar & Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "keywords": {
@@ -600,33 +600,33 @@
         "school-labels"
       ],
       "seo": {
-        "title": "Sheet stickers Printing in Vasai | Shalom Print",
+        "title": "Sticker Sheet Printing, 12×18 & A3 | Vasai | Shalom Print",
         "description": "Print 12×18 sticker sheets in Vasai. Chromo, vinyl or synthetic, matte/gloss/velvet. From 1 sheet. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "images": [
         {
           "key": "sheet-stickers-1",
-          "alt": "Stack of colourful printed sticker sheets on a wooden desk with scissors",
+          "alt": "Printed sticker sheets with round marigold labels, one label lifted from the sheet",
           "webp_large": {
-            "url": "/img/sheet-stickers-1-1200.webp",
+            "url": "/img/sheet-stickers-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 121646
           },
           "webp_small": {
-            "url": "/img/sheet-stickers-1-600.webp",
+            "url": "/img/sheet-stickers-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 46992
           },
           "jpg_fallback": {
-            "url": "/img/sheet-stickers-1-1200.jpg",
+            "url": "/img/sheet-stickers-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 149378
           },
           "thumb_400": {
-            "url": "/img/sheet-stickers-1-thumb-400.webp",
+            "url": "/img/sheet-stickers-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 30052
@@ -678,7 +678,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/sheet-stickers-1-thumb-400.webp",
+        "url": "/img/sheet-stickers-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 30052
@@ -819,33 +819,33 @@
         "logo-stickers"
       ],
       "seo": {
-        "title": "Die-cut stickers Printing in Vasai | Shalom Print",
+        "title": "Die-Cut Stickers, Custom Shapes | Vasai | Shalom Print",
         "description": "Custom die-cut and kiss-cut stickers in Vasai. Any shape, vinyl, matte/gloss/velvet. From 20 pcs. Free proof on WhatsApp."
       },
       "images": [
         {
           "key": "die-cut-stickers-1",
-          "alt": "Pile of vinyl die-cut stickers in different shapes with one peeling off",
+          "alt": "Custom die-cut vinyl stickers of a mango, kingfisher, chai glass, hibiscus and auto rickshaw",
           "webp_large": {
-            "url": "/img/die-cut-stickers-1-1200.webp",
+            "url": "/img/die-cut-stickers-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 94402
           },
           "webp_small": {
-            "url": "/img/die-cut-stickers-1-600.webp",
+            "url": "/img/die-cut-stickers-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 38974
           },
           "jpg_fallback": {
-            "url": "/img/die-cut-stickers-1-1200.jpg",
+            "url": "/img/die-cut-stickers-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 144447
           },
           "thumb_400": {
-            "url": "/img/die-cut-stickers-1-thumb-400.webp",
+            "url": "/img/die-cut-stickers-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 25046
@@ -897,7 +897,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/die-cut-stickers-1-thumb-400.webp",
+        "url": "/img/die-cut-stickers-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 25046
@@ -1037,33 +1037,33 @@
         "cosmetic-labels"
       ],
       "seo": {
-        "title": "Product labels Printing in Vasai | Shalom Print",
+        "title": "Product Label Printing for Jars & Bottles | Shalom Print",
         "description": "Waterproof product labels for jars, bottles and boxes in Vasai. Custom shapes, vinyl/synthetic, from 50 pcs. Proof on WhatsApp."
       },
       "images": [
         {
           "key": "product-labels-1",
-          "alt": "Glass jars of pickle with printed wrap-around labels",
+          "alt": "Three pickle jars with printed illustrated product labels",
           "webp_large": {
-            "url": "/img/product-labels-1-1200.webp",
+            "url": "/img/product-labels-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 95436
           },
           "webp_small": {
-            "url": "/img/product-labels-1-600.webp",
+            "url": "/img/product-labels-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 33908
           },
           "jpg_fallback": {
-            "url": "/img/product-labels-1-1200.jpg",
+            "url": "/img/product-labels-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 136685
           },
           "thumb_400": {
-            "url": "/img/product-labels-1-thumb-400.webp",
+            "url": "/img/product-labels-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 23148
@@ -1115,7 +1115,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/product-labels-1-thumb-400.webp",
+        "url": "/img/product-labels-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 23148
@@ -1252,33 +1252,33 @@
         "candle-handmade-product-labels"
       ],
       "seo": {
-        "title": "Hang tags Printing in Vasai | Shalom Print",
+        "title": "Hang Tag Printing for Clothes & Gifts | Vasai | Shalom Print",
         "description": "Custom hang tags in Vasai: white or kraft card, hole punching, custom shapes. From 50 pcs. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "images": [
         {
           "key": "hang-tags-1",
-          "alt": "Kraft hang tags tied with twine on folded clothes and a candle",
+          "alt": "Kraft and white hang tags tied to folded cotton garments",
           "webp_large": {
-            "url": "/img/hang-tags-1-1200.webp",
+            "url": "/img/hang-tags-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 86350
           },
           "webp_small": {
-            "url": "/img/hang-tags-1-600.webp",
+            "url": "/img/hang-tags-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 30000
           },
           "jpg_fallback": {
-            "url": "/img/hang-tags-1-1200.jpg",
+            "url": "/img/hang-tags-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 149853
           },
           "thumb_400": {
-            "url": "/img/hang-tags-1-thumb-400.webp",
+            "url": "/img/hang-tags-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 18294
@@ -1308,7 +1308,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/hang-tags-1-thumb-400.webp",
+        "url": "/img/hang-tags-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 18294
@@ -1441,33 +1441,33 @@
         "qr-code-stickers"
       ],
       "seo": {
-        "title": "Visiting cards Printing in Vasai | Shalom Print",
+        "title": "Visiting Cards: 300 GSM, Matte, Gloss, Velvet | Shalom Print",
         "description": "Visiting cards in Vasai: 300 GSM, matte/gloss/velvet, single or both sides. From 100 cards. WhatsApp proof, same-day or next-day for most jobs."
       },
       "images": [
         {
           "key": "visiting-cards-1",
-          "alt": "Premium matte business cards with S monogram on a dark desk",
+          "alt": "Stack of thick visiting cards with coloured edges",
           "webp_large": {
-            "url": "/img/visiting-cards-1-1200.webp",
+            "url": "/img/visiting-cards-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 48100
           },
           "webp_small": {
-            "url": "/img/visiting-cards-1-600.webp",
+            "url": "/img/visiting-cards-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 17686
           },
           "jpg_fallback": {
-            "url": "/img/visiting-cards-1-1200.jpg",
+            "url": "/img/visiting-cards-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 97477
           },
           "thumb_400": {
-            "url": "/img/visiting-cards-1-thumb-400.webp",
+            "url": "/img/visiting-cards-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 11182
@@ -1519,7 +1519,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/visiting-cards-1-thumb-400.webp",
+        "url": "/img/visiting-cards-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 11182
@@ -1652,7 +1652,7 @@
         "bill-books"
       ],
       "seo": {
-        "title": "Letterheads Printing in Vasai | Shalom Print",
+        "title": "Letterhead Printing in Vasai, A4 Business | Shalom Print",
         "description": "A4 letterhead printing in Vasai. 100/120 GSM paper, full colour, from 50 sheets. Proof on WhatsApp, GST invoice on every order."
       },
       "images": [
@@ -1843,7 +1843,7 @@
         "wedding-event-stickers"
       ],
       "seo": {
-        "title": "Envelopes Printing in Vasai | Shalom Print",
+        "title": "Envelope Printing with Logo & Address | Vasai | Shalom Print",
         "description": "Printed envelopes in Vasai: white or kraft, logo and address printing, DL to A4. From 100 pcs. Proof on WhatsApp first."
       },
       "images": [
@@ -1877,21 +1877,21 @@
         },
         {
           "key": "envelopes-2",
-          "alt": "Hand sliding a letter into a printed envelope with S logo",
+          "alt": "Printed envelopes and matching letterheads",
           "webp_large": {
-            "url": "/img/envelopes-2-1200.webp",
+            "url": "/img/envelopes-2v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 30016
           },
           "webp_small": {
-            "url": "/img/envelopes-2-600.webp",
+            "url": "/img/envelopes-2v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 13298
           },
           "jpg_fallback": {
-            "url": "/img/envelopes-2-1200.jpg",
+            "url": "/img/envelopes-2v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 74148
@@ -2033,7 +2033,7 @@
         "wristbands-badges-lanyards"
       ],
       "seo": {
-        "title": "ID cards Printing in Vasai | Shalom Print",
+        "title": "ID Card Printing for Schools & Offices | Vasai | Shalom Print",
         "description": "Staff, school and event ID cards in Vasai. Photo + name printing, lamination, lanyards. From 10 cards. Proof on WhatsApp."
       },
       "images": [
@@ -2220,7 +2220,7 @@
         "posters"
       ],
       "seo": {
-        "title": "Certificates Printing in Vasai | Shalom Print",
+        "title": "Certificate Printing in Vasai | Shalom Print",
         "description": "Certificate printing in Vasai on cream or white card with border designs. Names merged from list. From 10 pcs, same-day or next-day for most jobs."
       },
       "images": [
@@ -2409,33 +2409,33 @@
         "menu-cards"
       ],
       "seo": {
-        "title": "Invitation cards Printing in Vasai | Shalom Print",
+        "title": "Invitation Card Printing in Vasai | Shalom Print",
         "description": "Wedding and event invitation cards in Vasai. Thick card, folded options, Hindi/Marathi/English. From 25 cards. WhatsApp proof."
       },
       "images": [
         {
           "key": "invitation-cards-1",
-          "alt": "Maroon and gold wedding invitations with diya and marigold petals",
+          "alt": "Maroon and gold wedding invitation cards with a printed envelope",
           "webp_large": {
-            "url": "/img/invitation-cards-1-1200.webp",
+            "url": "/img/invitation-cards-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 142300
           },
           "webp_small": {
-            "url": "/img/invitation-cards-1-600.webp",
+            "url": "/img/invitation-cards-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 57432
           },
           "jpg_fallback": {
-            "url": "/img/invitation-cards-1-1200.jpg",
+            "url": "/img/invitation-cards-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 153289
           },
           "thumb_400": {
-            "url": "/img/invitation-cards-1-thumb-400.webp",
+            "url": "/img/invitation-cards-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 35076
@@ -2465,7 +2465,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/invitation-cards-1-thumb-400.webp",
+        "url": "/img/invitation-cards-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 35076
@@ -2599,33 +2599,33 @@
         "visiting-cards"
       ],
       "seo": {
-        "title": "Flyers & pamphlets Printing in Vasai | Shalom Print",
+        "title": "Pamphlet & Flyer Printing in Vasai | Shalom Print",
         "description": "Flyers and pamphlets printed in Vasai: A6 to A4, gloss/matte paper, both sides. From 100 pcs. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "images": [
         {
           "key": "flyers-pamphlets-1",
-          "alt": "Stack of colourful A5 flyers with one held in hand",
+          "alt": "Stack of printed flyers and a tri-fold brochure",
           "webp_large": {
-            "url": "/img/flyers-pamphlets-1-1200.webp",
+            "url": "/img/flyers-pamphlets-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 99658
           },
           "webp_small": {
-            "url": "/img/flyers-pamphlets-1-600.webp",
+            "url": "/img/flyers-pamphlets-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 38658
           },
           "jpg_fallback": {
-            "url": "/img/flyers-pamphlets-1-1200.jpg",
+            "url": "/img/flyers-pamphlets-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 142051
           },
           "thumb_400": {
-            "url": "/img/flyers-pamphlets-1-thumb-400.webp",
+            "url": "/img/flyers-pamphlets-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 26070
@@ -2655,7 +2655,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/flyers-pamphlets-1-thumb-400.webp",
+        "url": "/img/flyers-pamphlets-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 26070
@@ -2789,7 +2789,7 @@
         "booklets-catalogues"
       ],
       "seo": {
-        "title": "Brochures Printing in Vasai | Shalom Print",
+        "title": "Brochure Printing in Vasai | Shalom Print",
         "description": "Brochure printing in Vasai: bi-fold and tri-fold, creased and folded in-house. From 25 pcs. Proof on WhatsApp first."
       },
       "images": [
@@ -2979,7 +2979,7 @@
         "standees"
       ],
       "seo": {
-        "title": "Posters Printing in Vasai | Shalom Print",
+        "title": "Poster Printing in Vasai, A3 & Custom | Shalom Print",
         "description": "Poster printing in Vasai: A3, 13×19 and A4. Gloss or matte, from 1 poster. Same-day or next-day for most jobs after WhatsApp proof approval."
       },
       "images": [
@@ -3170,7 +3170,7 @@
         "tent-cards-danglers"
       ],
       "seo": {
-        "title": "Menu cards Printing in Vasai | Shalom Print",
+        "title": "Menu Card Printing for Restaurants | Vasai | Shalom Print",
         "description": "Menu card printing in Vasai: laminated A4/A5 and table tents, from 5 pcs. Easy reorders for new prices. Proof on WhatsApp."
       },
       "images": [
@@ -3749,7 +3749,7 @@
         "wedding-event-stickers"
       ],
       "seo": {
-        "title": "Kids name labels printing in Vasai | Shalom Print",
+        "title": "Name Stickers for Kids | Vasai | Shalom Print",
         "description": "Name stickers for lunchboxes, bottles and school things. Printed in Vasai, Virar & Nallasopara. From 1 sheet. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -3944,7 +3944,7 @@
         "sheet-stickers"
       ],
       "seo": {
-        "title": "School labels printing in Vasai | Shalom Print",
+        "title": "School Labels & Notebook Name Stickers | Shalom Print",
         "description": "Notebook, book and subject labels in school colours. Printed in Vasai, Virar & Nallasopara. From 1 sheet. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -4282,7 +4282,7 @@
         "thermal-shipping-labels"
       ],
       "seo": {
-        "title": "Barcode & MRP labels printing in Vasai | Shalom Print",
+        "title": "Barcode Sticker & MRP Label Printing | Vasai | Shalom Print",
         "description": "Barcode, MRP and price labels for retail and packaging. Printed in Vasai, Virar & Nallasopara. From 100 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -4813,7 +4813,7 @@
         "transparent-clear-stickers"
       ],
       "seo": {
-        "title": "Beverage & water bottle labels in Vasai | Shalom Print",
+        "title": "Bottle Label Printing for Water & Drinks | Shalom Print",
         "description": "Waterproof labels for water, juice and drink bottles. Printed in Vasai, Virar & Nallasopara. From 50 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -5682,7 +5682,7 @@
         "logo-stickers"
       ],
       "seo": {
-        "title": "Transparent & clear stickers in Vasai | Shalom Print",
+        "title": "Transparent Sticker Printing | Vasai | Shalom Print",
         "description": "See-through stickers for glass, bottles and packaging. Printed in Vasai, Virar & Nallasopara. From 20 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -5850,7 +5850,7 @@
         "reflective-stickers"
       ],
       "seo": {
-        "title": "Vinyl & waterproof stickers in Vasai | Shalom Print",
+        "title": "Waterproof & Vinyl Sticker Printing | Vasai | Shalom Print",
         "description": "Tough waterproof stickers for bikes, bottles and outdoors. Printed in Vasai, Virar & Nallasopara. From 10 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -6517,7 +6517,7 @@
         "packaging-box-stickers"
       ],
       "seo": {
-        "title": "Holographic & hologram stickers in Vasai | Shalom Print",
+        "title": "Hologram & Holographic Stickers | Vasai | Shalom Print",
         "description": "Rainbow hologram stickers that catch the eye and prevent copying. Printed in Vasai, Virar & Nallasopara. From 20 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -7350,7 +7350,7 @@
         "packaging-box-stickers"
       ],
       "seo": {
-        "title": "Fabric, garment & wash-care labels in Vasai | Shalom Print",
+        "title": "Wash Care & Garment Label Printing | Vasai | Shalom Print",
         "description": "Woven-look, satin and wash-care labels for clothing. Printed in Vasai, Virar & Nallasopara. From 100 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -8347,7 +8347,7 @@
         "signage-name-plates"
       ],
       "seo": {
-        "title": "Flex banners & hoardings printing in Vasai | Shalom Print",
+        "title": "Flex Banners & Hoardings for Shops | Vasai | Shalom Print",
         "description": "Star flex, vinyl and LD-foam banners for shops, events and sales. Printed in Vasai, Virar & Nallasopara. From 1 pc. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -8543,7 +8543,7 @@
         "brochures"
       ],
       "seo": {
-        "title": "Standees & roll-up banners printing in Vasai | Shalom Print",
+        "title": "Roll-Up Standee Printing in Vasai | Shalom Print",
         "description": "Roll-up and X-banner standees that set up in a minute. Printed in Vasai, Virar & Nallasopara. From 1 pc. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -9209,7 +9209,7 @@
         "certificates"
       ],
       "seo": {
-        "title": "Bill books & invoice books printing in Vasai | Shalom Print",
+        "title": "Bill Book Printing in Vasai | Shalom Print",
         "description": "Duplicate and triplicate bill books with your firm name. Printed in Vasai, Virar & Nallasopara. From 5 books. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -9378,7 +9378,7 @@
         "letterheads"
       ],
       "seo": {
-        "title": "Colour xerox, lamination & binding in Vasai | Shalom Print",
+        "title": "Xerox, Colour Xerox & Lamination in Vasai | Shalom Print",
         "description": "Colour and B/W prints, lamination, spiral and thermal binding. Printed in Vasai, Virar & Nallasopara. From 1 page. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -9547,33 +9547,33 @@
         "jar-bottle-labels"
       ],
       "seo": {
-        "title": "Printed boxes & cartons printing in Vasai | Shalom Print",
+        "title": "Box Printing & Custom Cartons in Vasai | Shalom Print",
         "description": "Custom printed gift boxes, sweet boxes and mailer boxes. Printed in Vasai, Virar & Nallasopara. From 25 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
         {
           "key": "printed-boxes-1",
-          "alt": "Printed boxes & cartons — sample 1",
+          "alt": "Printed sweet boxes and a matching paper carry bag",
           "webp_large": {
-            "url": "/img/printed-boxes-1-1200.webp",
+            "url": "/img/printed-boxes-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 91932
           },
           "webp_small": {
-            "url": "/img/printed-boxes-1-600.webp",
+            "url": "/img/printed-boxes-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 36456
           },
           "jpg_fallback": {
-            "url": "/img/printed-boxes-1-1200.jpg",
+            "url": "/img/printed-boxes-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 149121
           },
           "thumb_400": {
-            "url": "/img/printed-boxes-1-thumb-400.webp",
+            "url": "/img/printed-boxes-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 24730
@@ -9609,7 +9609,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/printed-boxes-1-thumb-400.webp",
+        "url": "/img/printed-boxes-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 24730
@@ -9743,7 +9743,7 @@
         "logo-stickers"
       ],
       "seo": {
-        "title": "Paper & carry bags printing in Vasai | Shalom Print",
+        "title": "Paper Bag Printing in Vasai | Shalom Print",
         "description": "Printed paper bags and carry bags with your logo. Printed in Vasai, Virar & Nallasopara. From 50 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -9910,7 +9910,7 @@
         "food-bakery-labels"
       ],
       "seo": {
-        "title": "Pouch printing printing in Vasai | Shalom Print",
+        "title": "Pouch Printing in Vasai | Shalom Print",
         "description": "Printed stand-up and zipper pouches for food and products. Printed in Vasai, Virar & Nallasopara. From 100 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -10077,7 +10077,7 @@
         "wristbands-badges-lanyards"
       ],
       "seo": {
-        "title": "T-shirt printing printing in Vasai | Shalom Print",
+        "title": "Custom T-Shirt Printing in Vasai | Shalom Print",
         "description": "Custom T-shirts for teams, events and gifts — single piece onwards. Printed in Vasai, Virar & Nallasopara. From 1 pc. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
@@ -10243,33 +10243,33 @@
         "wedding-event-stickers"
       ],
       "seo": {
-        "title": "Mug & gift printing printing in Vasai | Shalom Print",
+        "title": "Photo Mug & Gift Printing in Vasai | Shalom Print",
         "description": "Photo mugs, magic mugs and personalised gifts. Printed in Vasai, Virar & Nallasopara. From 1 pc. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "images": [
         {
           "key": "mug-printing-1",
-          "alt": "Mug & gift printing — sample 1",
+          "alt": "Printed mug, printed T-shirt and a metal name plate",
           "webp_large": {
-            "url": "/img/mug-printing-1-1200.webp",
+            "url": "/img/mug-printing-1v2-1200.webp",
             "w": 1200,
             "h": 900,
             "bytes": 86164
           },
           "webp_small": {
-            "url": "/img/mug-printing-1-600.webp",
+            "url": "/img/mug-printing-1v2-600.webp",
             "w": 600,
             "h": 450,
             "bytes": 35588
           },
           "jpg_fallback": {
-            "url": "/img/mug-printing-1-1200.jpg",
+            "url": "/img/mug-printing-1v2-1200.jpg",
             "w": 1200,
             "h": 900,
             "bytes": 150844
           },
           "thumb_400": {
-            "url": "/img/mug-printing-1-thumb-400.webp",
+            "url": "/img/mug-printing-1v2-thumb-400.webp",
             "w": 400,
             "h": 400,
             "bytes": 20116
@@ -10277,7 +10277,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/mug-printing-1-thumb-400.webp",
+        "url": "/img/mug-printing-1v2-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 20116
@@ -10657,8 +10657,8 @@
       "url": "/",
       "type": "static",
       "seo": {
-        "title": "Digital Printing in Vasai | Shalom Print",
-        "description": "Vasai's first online printer. Stickers, labels, visiting cards, flyers & more. Proof on WhatsApp, same-day or next-day for most jobs. Delivery in Vasai–Virar."
+        "title": "Sticker, Label & Digital Printing in Vasai | Shalom Print",
+        "description": "Sticker, label, visiting card and digital printing in Vasai East. See your sticker price online, approve on WhatsApp, and collect or get delivery in Vasai, Virar and Nallasopara."
       },
       "outline": [
         "Header with mega menu",
@@ -10690,7 +10690,7 @@
       "url": "/products",
       "type": "listing",
       "seo": {
-        "title": "All Printing Products in Vasai | Shalom Print",
+        "title": "Printing Products & Services in Vasai | Shalom Print",
         "description": "Stickers, labels, visiting cards, letterheads, flyers, brochures, posters, invitations and more. Order online in Vasai, proof on WhatsApp."
       },
       "filters": {
@@ -10772,7 +10772,7 @@
       "url": "/faq",
       "type": "static",
       "seo": {
-        "title": "FAQ | Printing in Vasai | Shalom Print",
+        "title": "Printing FAQ: Price, Files and Delivery | Shalom Print",
         "description": "Answers on GST bills, file formats, delivery in Vasai–Virar–Nallasopara, minimum quantities, turnaround and starting prices."
       },
       "outline": [
@@ -10868,8 +10868,8 @@
       "url": "/instant-price",
       "type": "static",
       "seo": {
-        "title": "Instant Price Calculator | Shalom Print Vasai",
-        "description": "Pick product, material, size, quantity and finish to see your price (without GST) instantly. No login, no call for price. Starting rates — WhatsApp for a firm quote."
+        "title": "Sticker Printing Price Calculator (Per Sheet) | Shalom Print",
+        "description": "Type your sticker size and quantity to see the price at once. Rates per 12×18 sheet from ₹15, without GST. Preview your design on the sheet and download a quotation."
       },
       "outline": [
         "Move the existing calculator section here (Pick it. See it. Price it.)",
@@ -10907,7 +10907,7 @@
       "url": "/products/category/stickers-labels",
       "type": "category",
       "seo": {
-        "title": "Stickers & Labels Printing in Vasai | Shalom Print",
+        "title": "Custom Stickers & Labels Printing in Vasai | Shalom Print",
         "description": "Sheet stickers, die-cut stickers, product labels and hang tags, plus labels for every industry and use. Printed in Vasai. Proof on WhatsApp."
       },
       "outline": [
@@ -10918,7 +10918,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/sheet-stickers-1-thumb-400.webp"
+        "/img/sheet-stickers-1v2-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -10955,7 +10955,7 @@
       "url": "/products/category/cards-stationery",
       "type": "category",
       "seo": {
-        "title": "Cards & Stationery Printing in Vasai | Shalom Print",
+        "title": "Visiting Card & Stationery Printing, Vasai | Shalom Print",
         "description": "Visiting cards, letterheads, envelopes, bill books and everyday office printing. Printed in Vasai. Proof on WhatsApp."
       },
       "outline": [
@@ -10966,7 +10966,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/visiting-cards-1-thumb-400.webp"
+        "/img/visiting-cards-1v2-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -11000,7 +11000,7 @@
       "url": "/products/category/marketing-print",
       "type": "category",
       "seo": {
-        "title": "Flyers & Marketing Printing in Vasai | Shalom Print",
+        "title": "Pamphlet, Flyer, Brochure & Banner Printing | Shalom Print",
         "description": "Flyers, brochures, posters, menu cards, banners, standees and calendars. Print in Vasai, Virar & Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11011,7 +11011,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/flyers-pamphlets-1-thumb-400.webp"
+        "/img/flyers-pamphlets-1v2-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -11046,7 +11046,7 @@
       "url": "/products/category/invitations-events",
       "type": "category",
       "seo": {
-        "title": "Invitations & Events Printing in Vasai | Shalom Print",
+        "title": "Invitation Cards, ID Cards & Certificates | Shalom Print",
         "description": "Invitation cards, ID cards, certificates and event essentials. Print in Vasai, Virar & Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11057,7 +11057,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/invitation-cards-1-thumb-400.webp"
+        "/img/invitation-cards-1v2-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -11091,7 +11091,7 @@
       "url": "/products/category/packaging-bags",
       "type": "category",
       "seo": {
-        "title": "Packaging & Bags Printing in Vasai | Shalom Print",
+        "title": "Printed Boxes, Paper Bags & Pouches in Vasai | Shalom Print",
         "description": "Printed boxes, paper and carry bags, and pouches in short runs. Print in Vasai, Virar & Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11102,7 +11102,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/printed-boxes-1-thumb-400.webp"
+        "/img/printed-boxes-1v2-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -11136,7 +11136,7 @@
       "url": "/products/category/signage-merch",
       "type": "category",
       "seo": {
-        "title": "Signage & Custom Gifts Printing in Vasai | Shalom Print",
+        "title": "T-Shirt, Mug & Name Plate Printing in Vasai | Shalom Print",
         "description": "T-shirt and mug printing, name plates, signage, wristbands and badges. Print in Vasai, Virar & Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11182,7 +11182,7 @@
       "url": "/products/sheet-stickers",
       "type": "product",
       "seo": {
-        "title": "Sheet stickers Printing in Vasai | Shalom Print",
+        "title": "Sticker Sheet Printing, 12×18 & A3 | Vasai | Shalom Print",
         "description": "Print 12×18 sticker sheets in Vasai. Chromo, vinyl or synthetic, matte/gloss/velvet. From 1 sheet. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11232,7 +11232,7 @@
       "url": "/products/die-cut-stickers",
       "type": "product",
       "seo": {
-        "title": "Die-cut stickers Printing in Vasai | Shalom Print",
+        "title": "Die-Cut Stickers, Custom Shapes | Vasai | Shalom Print",
         "description": "Custom die-cut and kiss-cut stickers in Vasai. Any shape, vinyl, matte/gloss/velvet. From 20 pcs. Free proof on WhatsApp."
       },
       "outline": [
@@ -11282,7 +11282,7 @@
       "url": "/products/product-labels",
       "type": "product",
       "seo": {
-        "title": "Product labels Printing in Vasai | Shalom Print",
+        "title": "Product Label Printing for Jars & Bottles | Shalom Print",
         "description": "Waterproof product labels for jars, bottles and boxes in Vasai. Custom shapes, vinyl/synthetic, from 50 pcs. Proof on WhatsApp."
       },
       "outline": [
@@ -11332,7 +11332,7 @@
       "url": "/products/hang-tags",
       "type": "product",
       "seo": {
-        "title": "Hang tags Printing in Vasai | Shalom Print",
+        "title": "Hang Tag Printing for Clothes & Gifts | Vasai | Shalom Print",
         "description": "Custom hang tags in Vasai: white or kraft card, hole punching, custom shapes. From 50 pcs. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11381,7 +11381,7 @@
       "url": "/products/visiting-cards",
       "type": "product",
       "seo": {
-        "title": "Visiting cards Printing in Vasai | Shalom Print",
+        "title": "Visiting Cards: 300 GSM, Matte, Gloss, Velvet | Shalom Print",
         "description": "Visiting cards in Vasai: 300 GSM, matte/gloss/velvet, single or both sides. From 100 cards. WhatsApp proof, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11433,7 +11433,7 @@
       "url": "/products/letterheads",
       "type": "product",
       "seo": {
-        "title": "Letterheads Printing in Vasai | Shalom Print",
+        "title": "Letterhead Printing in Vasai, A4 Business | Shalom Print",
         "description": "A4 letterhead printing in Vasai. 100/120 GSM paper, full colour, from 50 sheets. Proof on WhatsApp, GST invoice on every order."
       },
       "outline": [
@@ -11482,7 +11482,7 @@
       "url": "/products/envelopes",
       "type": "product",
       "seo": {
-        "title": "Envelopes Printing in Vasai | Shalom Print",
+        "title": "Envelope Printing with Logo & Address | Vasai | Shalom Print",
         "description": "Printed envelopes in Vasai: white or kraft, logo and address printing, DL to A4. From 100 pcs. Proof on WhatsApp first."
       },
       "outline": [
@@ -11531,7 +11531,7 @@
       "url": "/products/id-cards",
       "type": "product",
       "seo": {
-        "title": "ID cards Printing in Vasai | Shalom Print",
+        "title": "ID Card Printing for Schools & Offices | Vasai | Shalom Print",
         "description": "Staff, school and event ID cards in Vasai. Photo + name printing, lamination, lanyards. From 10 cards. Proof on WhatsApp."
       },
       "outline": [
@@ -11580,7 +11580,7 @@
       "url": "/products/certificates",
       "type": "product",
       "seo": {
-        "title": "Certificates Printing in Vasai | Shalom Print",
+        "title": "Certificate Printing in Vasai | Shalom Print",
         "description": "Certificate printing in Vasai on cream or white card with border designs. Names merged from list. From 10 pcs, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11628,7 +11628,7 @@
       "url": "/products/invitation-cards",
       "type": "product",
       "seo": {
-        "title": "Invitation cards Printing in Vasai | Shalom Print",
+        "title": "Invitation Card Printing in Vasai | Shalom Print",
         "description": "Wedding and event invitation cards in Vasai. Thick card, folded options, Hindi/Marathi/English. From 25 cards. WhatsApp proof."
       },
       "outline": [
@@ -11678,7 +11678,7 @@
       "url": "/products/flyers-pamphlets",
       "type": "product",
       "seo": {
-        "title": "Flyers & pamphlets Printing in Vasai | Shalom Print",
+        "title": "Pamphlet & Flyer Printing in Vasai | Shalom Print",
         "description": "Flyers and pamphlets printed in Vasai: A6 to A4, gloss/matte paper, both sides. From 100 pcs. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "outline": [
@@ -11727,7 +11727,7 @@
       "url": "/products/brochures",
       "type": "product",
       "seo": {
-        "title": "Brochures Printing in Vasai | Shalom Print",
+        "title": "Brochure Printing in Vasai | Shalom Print",
         "description": "Brochure printing in Vasai: bi-fold and tri-fold, creased and folded in-house. From 25 pcs. Proof on WhatsApp first."
       },
       "outline": [
@@ -11775,7 +11775,7 @@
       "url": "/products/posters",
       "type": "product",
       "seo": {
-        "title": "Posters Printing in Vasai | Shalom Print",
+        "title": "Poster Printing in Vasai, A3 & Custom | Shalom Print",
         "description": "Poster printing in Vasai: A3, 13×19 and A4. Gloss or matte, from 1 poster. Same-day or next-day for most jobs after WhatsApp proof approval."
       },
       "outline": [
@@ -11824,7 +11824,7 @@
       "url": "/products/menu-cards",
       "type": "product",
       "seo": {
-        "title": "Menu cards Printing in Vasai | Shalom Print",
+        "title": "Menu Card Printing for Restaurants | Vasai | Shalom Print",
         "description": "Menu card printing in Vasai: laminated A4/A5 and table tents, from 5 pcs. Easy reorders for new prices. Proof on WhatsApp."
       },
       "outline": [
@@ -11970,7 +11970,7 @@
       "url": "/products/stickers-labels/kids-name-labels",
       "type": "label-subcategory",
       "seo": {
-        "title": "Kids name labels printing in Vasai | Shalom Print",
+        "title": "Name Stickers for Kids | Vasai | Shalom Print",
         "description": "Name stickers for lunchboxes, bottles and school things. Printed in Vasai, Virar & Nallasopara. From 1 sheet. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -12019,7 +12019,7 @@
       "url": "/products/stickers-labels/school-labels",
       "type": "label-subcategory",
       "seo": {
-        "title": "School labels printing in Vasai | Shalom Print",
+        "title": "School Labels & Notebook Name Stickers | Shalom Print",
         "description": "Notebook, book and subject labels in school colours. Printed in Vasai, Virar & Nallasopara. From 1 sheet. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -12115,7 +12115,7 @@
       "url": "/products/stickers-labels/barcode-mrp-labels",
       "type": "label-subcategory",
       "seo": {
-        "title": "Barcode & MRP labels printing in Vasai | Shalom Print",
+        "title": "Barcode Sticker & MRP Label Printing | Vasai | Shalom Print",
         "description": "Barcode, MRP and price labels for retail and packaging. Printed in Vasai, Virar & Nallasopara. From 100 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -12260,7 +12260,7 @@
       "url": "/products/stickers-labels/beverage-water-bottle-labels",
       "type": "label-subcategory",
       "seo": {
-        "title": "Beverage & water bottle labels in Vasai | Shalom Print",
+        "title": "Bottle Label Printing for Water & Drinks | Shalom Print",
         "description": "Waterproof labels for water, juice and drink bottles. Printed in Vasai, Virar & Nallasopara. From 50 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -12501,7 +12501,7 @@
       "url": "/products/stickers-labels/transparent-clear-stickers",
       "type": "label-subcategory",
       "seo": {
-        "title": "Transparent & clear stickers in Vasai | Shalom Print",
+        "title": "Transparent Sticker Printing | Vasai | Shalom Print",
         "description": "See-through stickers for glass, bottles and packaging. Printed in Vasai, Virar & Nallasopara. From 20 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -12549,7 +12549,7 @@
       "url": "/products/stickers-labels/vinyl-waterproof-stickers",
       "type": "label-subcategory",
       "seo": {
-        "title": "Vinyl & waterproof stickers in Vasai | Shalom Print",
+        "title": "Waterproof & Vinyl Sticker Printing | Vasai | Shalom Print",
         "description": "Tough waterproof stickers for bikes, bottles and outdoors. Printed in Vasai, Virar & Nallasopara. From 10 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -12741,7 +12741,7 @@
       "url": "/products/stickers-labels/holographic-hologram-stickers",
       "type": "label-subcategory",
       "seo": {
-        "title": "Holographic & hologram stickers in Vasai | Shalom Print",
+        "title": "Hologram & Holographic Stickers | Vasai | Shalom Print",
         "description": "Rainbow hologram stickers that catch the eye and prevent copying. Printed in Vasai, Virar & Nallasopara. From 20 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -12981,7 +12981,7 @@
       "url": "/products/stickers-labels/fabric-garment-labels",
       "type": "label-subcategory",
       "seo": {
-        "title": "Fabric, garment & wash-care labels in Vasai | Shalom Print",
+        "title": "Wash Care & Garment Label Printing | Vasai | Shalom Print",
         "description": "Woven-look, satin and wash-care labels for clothing. Printed in Vasai, Virar & Nallasopara. From 100 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13269,7 +13269,7 @@
       "url": "/products/flex-banners",
       "type": "product",
       "seo": {
-        "title": "Flex banners & hoardings printing in Vasai | Shalom Print",
+        "title": "Flex Banners & Hoardings for Shops | Vasai | Shalom Print",
         "description": "Star flex, vinyl and LD-foam banners for shops, events and sales. Printed in Vasai, Virar & Nallasopara. From 1 pc. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13321,7 +13321,7 @@
       "url": "/products/standees",
       "type": "product",
       "seo": {
-        "title": "Standees & roll-up banners printing in Vasai | Shalom Print",
+        "title": "Roll-Up Standee Printing in Vasai | Shalom Print",
         "description": "Roll-up and X-banner standees that set up in a minute. Printed in Vasai, Virar & Nallasopara. From 1 pc. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13513,7 +13513,7 @@
       "url": "/products/bill-books",
       "type": "product",
       "seo": {
-        "title": "Bill books & invoice books printing in Vasai | Shalom Print",
+        "title": "Bill Book Printing in Vasai | Shalom Print",
         "description": "Duplicate and triplicate bill books with your firm name. Printed in Vasai, Virar & Nallasopara. From 5 books. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13561,7 +13561,7 @@
       "url": "/products/colour-xerox-lamination-binding",
       "type": "product",
       "seo": {
-        "title": "Colour xerox, lamination & binding in Vasai | Shalom Print",
+        "title": "Xerox, Colour Xerox & Lamination in Vasai | Shalom Print",
         "description": "Colour and B/W prints, lamination, spiral and thermal binding. Printed in Vasai, Virar & Nallasopara. From 1 page. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13609,7 +13609,7 @@
       "url": "/products/printed-boxes",
       "type": "product",
       "seo": {
-        "title": "Printed boxes & cartons printing in Vasai | Shalom Print",
+        "title": "Box Printing & Custom Cartons in Vasai | Shalom Print",
         "description": "Custom printed gift boxes, sweet boxes and mailer boxes. Printed in Vasai, Virar & Nallasopara. From 25 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13658,7 +13658,7 @@
       "url": "/products/paper-carry-bags",
       "type": "product",
       "seo": {
-        "title": "Paper & carry bags printing in Vasai | Shalom Print",
+        "title": "Paper Bag Printing in Vasai | Shalom Print",
         "description": "Printed paper bags and carry bags with your logo. Printed in Vasai, Virar & Nallasopara. From 50 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13706,7 +13706,7 @@
       "url": "/products/pouch-printing",
       "type": "product",
       "seo": {
-        "title": "Pouch printing printing in Vasai | Shalom Print",
+        "title": "Pouch Printing in Vasai | Shalom Print",
         "description": "Printed stand-up and zipper pouches for food and products. Printed in Vasai, Virar & Nallasopara. From 100 pcs. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13754,7 +13754,7 @@
       "url": "/products/t-shirt-printing",
       "type": "product",
       "seo": {
-        "title": "T-shirt printing printing in Vasai | Shalom Print",
+        "title": "Custom T-Shirt Printing in Vasai | Shalom Print",
         "description": "Custom T-shirts for teams, events and gifts — single piece onwards. Printed in Vasai, Virar & Nallasopara. From 1 pc. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13802,7 +13802,7 @@
       "url": "/products/mug-printing",
       "type": "product",
       "seo": {
-        "title": "Mug & gift printing printing in Vasai | Shalom Print",
+        "title": "Photo Mug & Gift Printing in Vasai | Shalom Print",
         "description": "Photo mugs, magic mugs and personalised gifts. Printed in Vasai, Virar & Nallasopara. From 1 pc. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "outline": [
@@ -13947,7 +13947,7 @@
       "type": "local-seo",
       "area": "Vasai East",
       "seo": {
-        "title": "Printing in Vasai East | Stickers, Labels | Shalom Print",
+        "title": "Printing Shop for Vasai East: Stickers & Cards | Shalom Print",
         "description": "Stickers, labels, cards & banners printed for Vasai East. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "h1": "Printing in Vasai East — stickers, labels, cards and more",
@@ -13971,7 +13971,7 @@
         },
         {
           "h2": "Pickup and delivery for Vasai East",
-          "body": "Pickup from our Evershine City shop in Vasai East, or delivery to your home, shop or factory in Vasai East. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+          "body": "Pickup from our Evershine City shop in Vasai East, or delivery to your home, shop or factory in Vasai East. We confirm the delivery charge on WhatsApp before you pay."
         },
         {
           "h2": "Popular print jobs near Vasai East",
@@ -14038,7 +14038,7 @@
       "type": "local-seo",
       "area": "Vasai West",
       "seo": {
-        "title": "Printing in Vasai West | Stickers, Labels | Shalom Print",
+        "title": "Printing Shop for Vasai West: Stickers & Cards | Shalom Print",
         "description": "Online printing for Vasai West: stickers, labels, visiting cards, flex banners & more. Proof on WhatsApp, same-day or next-day for most jobs. Local delivery to Vasai West."
       },
       "h1": "Printing in Vasai West — stickers, labels, cards and more",
@@ -14062,7 +14062,7 @@
         },
         {
           "h2": "Pickup and delivery for Vasai West",
-          "body": "Local delivery to Vasai West, or pickup from our Vasai East shop. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+          "body": "Local delivery to Vasai West, or pickup from our Vasai East shop. We confirm the delivery charge on WhatsApp before you pay."
         },
         {
           "h2": "Popular print jobs near Vasai West",
@@ -14131,7 +14131,7 @@
       "type": "local-seo",
       "area": "Virar",
       "seo": {
-        "title": "Printing in Virar | Stickers, Labels, Cards | Shalom Print",
+        "title": "Printing Shop for Virar: Stickers & Cards | Shalom Print",
         "description": "Stickers, labels, cards & banners printed for Virar. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "h1": "Printing in Virar — stickers, labels, cards and more",
@@ -14155,7 +14155,7 @@
         },
         {
           "h2": "Pickup and delivery for Virar",
-          "body": "Local delivery across Virar East and Virar West. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+          "body": "Local delivery across Virar East and Virar West. We confirm the delivery charge on WhatsApp before you pay."
         },
         {
           "h2": "Popular print jobs near Virar",
@@ -14243,7 +14243,7 @@
       "type": "local-seo",
       "area": "Nallasopara",
       "seo": {
-        "title": "Printing in Nallasopara | Stickers, Labels | Shalom Print",
+        "title": "Printing Shop for Nallasopara: Stickers & Cards | Shalom Print",
         "description": "Stickers, labels, cards & banners printed for Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "h1": "Printing in Nallasopara — stickers, labels, cards and more",
@@ -14267,7 +14267,7 @@
         },
         {
           "h2": "Pickup and delivery for Nallasopara",
-          "body": "Local delivery across Nallasopara East and West. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+          "body": "Local delivery across Nallasopara East and West. We confirm the delivery charge on WhatsApp before you pay."
         },
         {
           "h2": "Popular print jobs near Nallasopara",
@@ -14339,7 +14339,7 @@
       "type": "local-seo",
       "area": "Naigaon",
       "seo": {
-        "title": "Printing in Naigaon | Stickers, Labels | Shalom Print",
+        "title": "Printing Shop for Naigaon: Stickers & Cards | Shalom Print",
         "description": "Stickers, labels, cards & banners printed for Naigaon. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "h1": "Printing in Naigaon — stickers, labels, cards and more",
@@ -14363,7 +14363,7 @@
         },
         {
           "h2": "Pickup and delivery for Naigaon",
-          "body": "Delivery available in Naigaon East and West. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+          "body": "Delivery available in Naigaon East and West. We confirm the delivery charge on WhatsApp before you pay."
         },
         {
           "h2": "Popular print jobs near Naigaon",
@@ -14427,7 +14427,7 @@
       "type": "local-seo",
       "area": "Palghar",
       "seo": {
-        "title": "Printing in Palghar | Stickers, Labels | Shalom Print",
+        "title": "Printing Shop for Palghar: Stickers & Cards | Shalom Print",
         "description": "Stickers, labels, cards & banners printed for Palghar. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "h1": "Printing in Palghar — stickers, labels, cards and more",
@@ -14451,7 +14451,7 @@
         },
         {
           "h2": "Pickup and delivery for Palghar",
-          "body": "Delivery available across Palghar district. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+          "body": "Delivery available across Palghar district. We confirm the delivery charge on WhatsApp before you pay."
         },
         {
           "h2": "Popular print jobs near Palghar",
@@ -14545,7 +14545,7 @@
         },
         {
           "h2": "Pickup and delivery for Mira Road & Bhayandar",
-          "body": "Delivery available in Mira Road, Bhayandar and nearby suburbs. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+          "body": "Delivery available in Mira Road, Bhayandar and nearby suburbs. We confirm the delivery charge on WhatsApp before you pay."
         },
         {
           "h2": "Popular print jobs near Mira Road & Bhayandar",
@@ -14607,7 +14607,7 @@
       "type": "local-seo",
       "h1": "Sticker printing in Vasai",
       "seo": {
-        "title": "Sticker Printing in Vasai | Shalom Print",
+        "title": "Sticker Printing in Vasai, Pickup Near You | Shalom Print",
         "description": "Sticker printing in Vasai: die-cut, vinyl, waterproof, transparent, logo & sheet stickers. From 1 sheet. Proof on WhatsApp, same-day or next-day for most jobs."
       },
       "intro": "Looking for sticker printing in Vasai? Shalom Print prints sheet stickers, die-cut and kiss-cut stickers, vinyl and waterproof stickers, transparent stickers, logo stickers and name stickers for kids — from just 1 sheet or 20 pieces.",
@@ -14685,7 +14685,7 @@
       "type": "local-seo",
       "h1": "Label printing in Vasai",
       "seo": {
-        "title": "Label Printing in Vasai | Product Labels | Shalom Print",
+        "title": "Label Printing in Vasai for Small Businesses | Shalom Print",
         "description": "Product label printing in Vasai for cosmetics, food, pharma, jars, bottles and packaging. Waterproof labels from 50 pcs. Proof on WhatsApp."
       },
       "intro": "Shalom Print is a label printing shop in Vasai for small brands, home businesses and factories. We print product labels for cosmetics, food and bakery, pharma and ayurvedic products, jars and bottles, beverages, home-care products and electrical goods.",
@@ -14760,7 +14760,7 @@
       "type": "local-seo",
       "h1": "Visiting card printing in Vasai East",
       "seo": {
-        "title": "Visiting Card Printing Vasai East | Shalom Print",
+        "title": "Visiting Card Printing in Vasai East | Shalom Print",
         "description": "Visiting cards in Vasai East on 300 GSM board. Matte, gloss or velvet. From 100 cards, same-day or next-day for most jobs. Free proof on WhatsApp."
       },
       "intro": "Need visiting cards in Vasai East? Order on WhatsApp, approve the proof and pick up at our Evershine City shop in same-day or next-day for most jobs.",
@@ -14833,7 +14833,7 @@
       "type": "local-seo",
       "h1": "Digital printing in Vasai",
       "seo": {
-        "title": "Digital Printing in Vasai | Shalom Print",
+        "title": "Digital Printing Shop in Vasai | Shalom Print",
         "description": "Digital printing in Vasai: stickers, labels, cards, flyers, brochures and posters. Short runs, fast proof on WhatsApp, same-day or next-day for most jobs."
       },
       "intro": "Digital printing means your file is printed directly on paper or sticker material — no plates, no big minimums. That makes it perfect for short runs, quick changes and same-day jobs in Vasai.",
@@ -14984,7 +14984,7 @@
       "type": "local-seo",
       "h1": "Flex banner printing in Vasai",
       "seo": {
-        "title": "Flex Banner Printing in Vasai | Shalom Print",
+        "title": "Flex Printing & Banner Printing in Vasai | Shalom Print",
         "description": "Flex and banner printing in Vasai, Virar, Naigaon & Palghar. Star flex, vinyl, LD foam. Eyelets and hemming included. Rate per sq ft."
       },
       "intro": "Shop boards, event backdrops, sale banners and hoardings — printed on star flex, normal flex, vinyl or LD foam, finished with eyelets and hemming.",
@@ -15062,7 +15062,7 @@
       "type": "local-seo",
       "h1": "T-shirt & mug printing in Vasai",
       "seo": {
-        "title": "T-Shirt & Mug Printing in Vasai | Shalom Print",
+        "title": "T-Shirt Printing & Mug Printing in Vasai | Shalom Print",
         "description": "Custom T-shirt, jersey and photo mug printing in Vasai, Virar & Nallasopara. From 1 piece. DTF print, names and numbers. Proof on WhatsApp."
       },
       "intro": "Single T-shirts for gifts, bulk team shirts, cricket jerseys and photo mugs — printed with DTF and sublimation.",
@@ -15210,7 +15210,7 @@
       "type": "local-seo",
       "h1": "Printing press & printing shop near you in Vasai",
       "seo": {
-        "title": "Printing Shop in Vasai East | Shalom Print",
+        "title": "Printing Press & Printing Shop in Vasai East | Shalom Print",
         "description": "Printing shop in Vasai East with stickers, labels, cards, flyers and banners. Open Mon–Sat 10–8, Sun 11–5. WhatsApp proof. Same-day or next-day for most jobs."
       },
       "intro": "Shalom Print is a modern printing shop in Evershine City, Vasai East. Open Mon–Sat 10 AM–8 PM and Sunday 11 AM–5 PM.",
@@ -15485,27 +15485,27 @@
         "use": {
           "sheet-stickers": {
             "key": "sheet-stickers-1",
-            "alt": "Stack of colourful printed sticker sheets on a wooden desk with scissors",
+            "alt": "Printed sticker sheets with round marigold labels, one label lifted from the sheet",
             "webp_large": {
-              "url": "/img/sheet-stickers-1-1200.webp",
+              "url": "/img/sheet-stickers-1v2-1200.webp",
               "w": 1200,
               "h": 900,
               "bytes": 121646
             },
             "webp_small": {
-              "url": "/img/sheet-stickers-1-600.webp",
+              "url": "/img/sheet-stickers-1v2-600.webp",
               "w": 600,
               "h": 450,
               "bytes": 46992
             },
             "jpg_fallback": {
-              "url": "/img/sheet-stickers-1-1200.jpg",
+              "url": "/img/sheet-stickers-1v2-1200.jpg",
               "w": 1200,
               "h": 900,
               "bytes": 149378
             },
             "thumb_400": {
-              "url": "/img/sheet-stickers-1-thumb-400.webp",
+              "url": "/img/sheet-stickers-1v2-thumb-400.webp",
               "w": 400,
               "h": 400,
               "bytes": 30052
@@ -15513,27 +15513,27 @@
           },
           "die-cut-stickers": {
             "key": "die-cut-stickers-1",
-            "alt": "Pile of vinyl die-cut stickers in different shapes with one peeling off",
+            "alt": "Custom die-cut vinyl stickers of a mango, kingfisher, chai glass, hibiscus and auto rickshaw",
             "webp_large": {
-              "url": "/img/die-cut-stickers-1-1200.webp",
+              "url": "/img/die-cut-stickers-1v2-1200.webp",
               "w": 1200,
               "h": 900,
               "bytes": 94402
             },
             "webp_small": {
-              "url": "/img/die-cut-stickers-1-600.webp",
+              "url": "/img/die-cut-stickers-1v2-600.webp",
               "w": 600,
               "h": 450,
               "bytes": 38974
             },
             "jpg_fallback": {
-              "url": "/img/die-cut-stickers-1-1200.jpg",
+              "url": "/img/die-cut-stickers-1v2-1200.jpg",
               "w": 1200,
               "h": 900,
               "bytes": 144447
             },
             "thumb_400": {
-              "url": "/img/die-cut-stickers-1-thumb-400.webp",
+              "url": "/img/die-cut-stickers-1v2-thumb-400.webp",
               "w": 400,
               "h": 400,
               "bytes": 25046
@@ -15541,27 +15541,27 @@
           },
           "product-labels": {
             "key": "product-labels-1",
-            "alt": "Glass jars of pickle with printed wrap-around labels",
+            "alt": "Three pickle jars with printed illustrated product labels",
             "webp_large": {
-              "url": "/img/product-labels-1-1200.webp",
+              "url": "/img/product-labels-1v2-1200.webp",
               "w": 1200,
               "h": 900,
               "bytes": 95436
             },
             "webp_small": {
-              "url": "/img/product-labels-1-600.webp",
+              "url": "/img/product-labels-1v2-600.webp",
               "w": 600,
               "h": 450,
               "bytes": 33908
             },
             "jpg_fallback": {
-              "url": "/img/product-labels-1-1200.jpg",
+              "url": "/img/product-labels-1v2-1200.jpg",
               "w": 1200,
               "h": 900,
               "bytes": 136685
             },
             "thumb_400": {
-              "url": "/img/product-labels-1-thumb-400.webp",
+              "url": "/img/product-labels-1v2-thumb-400.webp",
               "w": 400,
               "h": 400,
               "bytes": 23148
@@ -15569,27 +15569,27 @@
           },
           "visiting-cards": {
             "key": "visiting-cards-1",
-            "alt": "Premium matte business cards with S monogram on a dark desk",
+            "alt": "Stack of thick visiting cards with coloured edges",
             "webp_large": {
-              "url": "/img/visiting-cards-1-1200.webp",
+              "url": "/img/visiting-cards-1v2-1200.webp",
               "w": 1200,
               "h": 900,
               "bytes": 48100
             },
             "webp_small": {
-              "url": "/img/visiting-cards-1-600.webp",
+              "url": "/img/visiting-cards-1v2-600.webp",
               "w": 600,
               "h": 450,
               "bytes": 17686
             },
             "jpg_fallback": {
-              "url": "/img/visiting-cards-1-1200.jpg",
+              "url": "/img/visiting-cards-1v2-1200.jpg",
               "w": 1200,
               "h": 900,
               "bytes": 97477
             },
             "thumb_400": {
-              "url": "/img/visiting-cards-1-thumb-400.webp",
+              "url": "/img/visiting-cards-1v2-thumb-400.webp",
               "w": 400,
               "h": 400,
               "bytes": 11182
@@ -15877,24 +15877,21 @@
         "section": "About page (new)",
         "use": {
           "key": "about-shop",
-          "alt": "Inside the Shalom Print shop",
+          "alt": "Sheet of printed labels coming off a digital press",
           "webp_large": {
-            "url": "/img/about-shop-1200.webp",
+            "url": "/img/print-press-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 50442
+            "h": 675
           },
           "webp_small": {
-            "url": "/img/about-shop-600.webp",
+            "url": "/img/print-press-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 20860
+            "h": 338
           },
           "jpg_fallback": {
-            "url": "/img/about-shop-1200.jpg",
+            "url": "/img/print-press-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 100313
+            "h": 675
           },
           "thumb_400": {
             "url": "/img/about-shop-thumb-400.webp",
@@ -18709,7 +18706,7 @@
         "type": "local-seo",
         "area": "Vasai East",
         "seo": {
-          "title": "Printing in Vasai East | Stickers, Labels | Shalom Print",
+          "title": "Printing Shop for Vasai East: Stickers & Cards | Shalom Print",
           "description": "Stickers, labels, cards & banners printed for Vasai East. Proof on WhatsApp, same-day or next-day for most jobs."
         },
         "h1": "Printing in Vasai East — stickers, labels, cards and more",
@@ -18733,7 +18730,7 @@
           },
           {
             "h2": "Pickup and delivery for Vasai East",
-            "body": "Pickup from our Evershine City shop in Vasai East, or delivery to your home, shop or factory in Vasai East. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+            "body": "Pickup from our Evershine City shop in Vasai East, or delivery to your home, shop or factory in Vasai East. We confirm the delivery charge on WhatsApp before you pay."
           },
           {
             "h2": "Popular print jobs near Vasai East",
@@ -18800,7 +18797,7 @@
         "type": "local-seo",
         "area": "Vasai West",
         "seo": {
-          "title": "Printing in Vasai West | Stickers, Labels | Shalom Print",
+          "title": "Printing Shop for Vasai West: Stickers & Cards | Shalom Print",
           "description": "Online printing for Vasai West: stickers, labels, visiting cards, flex banners & more. Proof on WhatsApp, same-day or next-day for most jobs. Local delivery to Vasai West."
         },
         "h1": "Printing in Vasai West — stickers, labels, cards and more",
@@ -18824,7 +18821,7 @@
           },
           {
             "h2": "Pickup and delivery for Vasai West",
-            "body": "Local delivery to Vasai West, or pickup from our Vasai East shop. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+            "body": "Local delivery to Vasai West, or pickup from our Vasai East shop. We confirm the delivery charge on WhatsApp before you pay."
           },
           {
             "h2": "Popular print jobs near Vasai West",
@@ -18893,7 +18890,7 @@
         "type": "local-seo",
         "area": "Virar",
         "seo": {
-          "title": "Printing in Virar | Stickers, Labels, Cards | Shalom Print",
+          "title": "Printing Shop for Virar: Stickers & Cards | Shalom Print",
           "description": "Stickers, labels, cards & banners printed for Virar. Proof on WhatsApp, same-day or next-day for most jobs."
         },
         "h1": "Printing in Virar — stickers, labels, cards and more",
@@ -18917,7 +18914,7 @@
           },
           {
             "h2": "Pickup and delivery for Virar",
-            "body": "Local delivery across Virar East and Virar West. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+            "body": "Local delivery across Virar East and Virar West. We confirm the delivery charge on WhatsApp before you pay."
           },
           {
             "h2": "Popular print jobs near Virar",
@@ -19005,7 +19002,7 @@
         "type": "local-seo",
         "area": "Nallasopara",
         "seo": {
-          "title": "Printing in Nallasopara | Stickers, Labels | Shalom Print",
+          "title": "Printing Shop for Nallasopara: Stickers & Cards | Shalom Print",
           "description": "Stickers, labels, cards & banners printed for Nallasopara. Proof on WhatsApp, same-day or next-day for most jobs."
         },
         "h1": "Printing in Nallasopara — stickers, labels, cards and more",
@@ -19029,7 +19026,7 @@
           },
           {
             "h2": "Pickup and delivery for Nallasopara",
-            "body": "Local delivery across Nallasopara East and West. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+            "body": "Local delivery across Nallasopara East and West. We confirm the delivery charge on WhatsApp before you pay."
           },
           {
             "h2": "Popular print jobs near Nallasopara",
@@ -19101,7 +19098,7 @@
         "type": "local-seo",
         "area": "Naigaon",
         "seo": {
-          "title": "Printing in Naigaon | Stickers, Labels | Shalom Print",
+          "title": "Printing Shop for Naigaon: Stickers & Cards | Shalom Print",
           "description": "Stickers, labels, cards & banners printed for Naigaon. Proof on WhatsApp, same-day or next-day for most jobs."
         },
         "h1": "Printing in Naigaon — stickers, labels, cards and more",
@@ -19125,7 +19122,7 @@
           },
           {
             "h2": "Pickup and delivery for Naigaon",
-            "body": "Delivery available in Naigaon East and West. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+            "body": "Delivery available in Naigaon East and West. We confirm the delivery charge on WhatsApp before you pay."
           },
           {
             "h2": "Popular print jobs near Naigaon",
@@ -19189,7 +19186,7 @@
         "type": "local-seo",
         "area": "Palghar",
         "seo": {
-          "title": "Printing in Palghar | Stickers, Labels | Shalom Print",
+          "title": "Printing Shop for Palghar: Stickers & Cards | Shalom Print",
           "description": "Stickers, labels, cards & banners printed for Palghar. Proof on WhatsApp, same-day or next-day for most jobs."
         },
         "h1": "Printing in Palghar — stickers, labels, cards and more",
@@ -19213,7 +19210,7 @@
           },
           {
             "h2": "Pickup and delivery for Palghar",
-            "body": "Delivery available across Palghar district. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+            "body": "Delivery available across Palghar district. We confirm the delivery charge on WhatsApp before you pay."
           },
           {
             "h2": "Popular print jobs near Palghar",
@@ -19307,7 +19304,7 @@
           },
           {
             "h2": "Pickup and delivery for Mira Road & Bhayandar",
-            "body": "Delivery available in Mira Road, Bhayandar and nearby suburbs. Delivery charges are shown up front; local delivery is free above the goods threshold shown in the calculator."
+            "body": "Delivery available in Mira Road, Bhayandar and nearby suburbs. We confirm the delivery charge on WhatsApp before you pay."
           },
           {
             "h2": "Popular print jobs near Mira Road & Bhayandar",
@@ -19371,7 +19368,7 @@
         "type": "local-seo",
         "h1": "Sticker printing in Vasai",
         "seo": {
-          "title": "Sticker Printing in Vasai | Shalom Print",
+          "title": "Sticker Printing in Vasai, Pickup Near You | Shalom Print",
           "description": "Sticker printing in Vasai: die-cut, vinyl, waterproof, transparent, logo & sheet stickers. From 1 sheet. Proof on WhatsApp, same-day or next-day for most jobs."
         },
         "intro": "Looking for sticker printing in Vasai? Shalom Print prints sheet stickers, die-cut and kiss-cut stickers, vinyl and waterproof stickers, transparent stickers, logo stickers and name stickers for kids — from just 1 sheet or 20 pieces.",
@@ -19449,7 +19446,7 @@
         "type": "local-seo",
         "h1": "Label printing in Vasai",
         "seo": {
-          "title": "Label Printing in Vasai | Product Labels | Shalom Print",
+          "title": "Label Printing in Vasai for Small Businesses | Shalom Print",
           "description": "Product label printing in Vasai for cosmetics, food, pharma, jars, bottles and packaging. Waterproof labels from 50 pcs. Proof on WhatsApp."
         },
         "intro": "Shalom Print is a label printing shop in Vasai for small brands, home businesses and factories. We print product labels for cosmetics, food and bakery, pharma and ayurvedic products, jars and bottles, beverages, home-care products and electrical goods.",
@@ -19524,7 +19521,7 @@
         "type": "local-seo",
         "h1": "Visiting card printing in Vasai East",
         "seo": {
-          "title": "Visiting Card Printing Vasai East | Shalom Print",
+          "title": "Visiting Card Printing in Vasai East | Shalom Print",
           "description": "Visiting cards in Vasai East on 300 GSM board. Matte, gloss or velvet. From 100 cards, same-day or next-day for most jobs. Free proof on WhatsApp."
         },
         "intro": "Need visiting cards in Vasai East? Order on WhatsApp, approve the proof and pick up at our Evershine City shop in same-day or next-day for most jobs.",
@@ -19597,7 +19594,7 @@
         "type": "local-seo",
         "h1": "Digital printing in Vasai",
         "seo": {
-          "title": "Digital Printing in Vasai | Shalom Print",
+          "title": "Digital Printing Shop in Vasai | Shalom Print",
           "description": "Digital printing in Vasai: stickers, labels, cards, flyers, brochures and posters. Short runs, fast proof on WhatsApp, same-day or next-day for most jobs."
         },
         "intro": "Digital printing means your file is printed directly on paper or sticker material — no plates, no big minimums. That makes it perfect for short runs, quick changes and same-day jobs in Vasai.",
@@ -19748,7 +19745,7 @@
         "type": "local-seo",
         "h1": "Flex banner printing in Vasai",
         "seo": {
-          "title": "Flex Banner Printing in Vasai | Shalom Print",
+          "title": "Flex Printing & Banner Printing in Vasai | Shalom Print",
           "description": "Flex and banner printing in Vasai, Virar, Naigaon & Palghar. Star flex, vinyl, LD foam. Eyelets and hemming included. Rate per sq ft."
         },
         "intro": "Shop boards, event backdrops, sale banners and hoardings — printed on star flex, normal flex, vinyl or LD foam, finished with eyelets and hemming.",
@@ -19826,7 +19823,7 @@
         "type": "local-seo",
         "h1": "T-shirt & mug printing in Vasai",
         "seo": {
-          "title": "T-Shirt & Mug Printing in Vasai | Shalom Print",
+          "title": "T-Shirt Printing & Mug Printing in Vasai | Shalom Print",
           "description": "Custom T-shirt, jersey and photo mug printing in Vasai, Virar & Nallasopara. From 1 piece. DTF print, names and numbers. Proof on WhatsApp."
         },
         "intro": "Single T-shirts for gifts, bulk team shirts, cricket jerseys and photo mugs — printed with DTF and sublimation.",
@@ -19974,7 +19971,7 @@
         "type": "local-seo",
         "h1": "Printing press & printing shop near you in Vasai",
         "seo": {
-          "title": "Printing Shop in Vasai East | Shalom Print",
+          "title": "Printing Press & Printing Shop in Vasai East | Shalom Print",
           "description": "Printing shop in Vasai East with stickers, labels, cards, flyers and banners. Open Mon–Sat 10–8, Sun 11–5. WhatsApp proof. Same-day or next-day for most jobs."
         },
         "intro": "Shalom Print is a modern printing shop in Evershine City, Vasai East. Open Mon–Sat 10 AM–8 PM and Sunday 11 AM–5 PM.",
@@ -20120,8 +20117,8 @@
         "url": "/guide/types-of-labels-and-stickers",
         "type": "guide",
         "seo": {
-          "title": "Types of Labels & Stickers: Which One Do You Need? | Shalom",
-          "description": "Guide to sticker and label types: vinyl, chromo, synthetic, transparent, holographic, thermal. Choose the right material for your product."
+          "title": "Types of Stickers and Labels: Which One Do You Need?",
+          "description": "Paper, NT, transparent or silver? Kiss cut or die cut? A short guide to sticker and label types, with the right choice for jars, bottles, boxes and more."
         },
         "keywords": {
           "primary": [
@@ -20130,24 +20127,15 @@
             "sticker types"
           ]
         },
-        "answersQuestions": [
-          "What is kiss cut sticker?",
-          "Is vinyl waterproof?"
-        ],
-        "outline": [
-          "Paper vs vinyl vs synthetic",
-          "Matte vs gloss vs velvet",
-          "Sheet vs die-cut vs roll",
-          "Which label for which product (links to all sub-categories)"
-        ]
+        "outline": []
       },
       {
         "id": "guide-sticker-printing-price-guide",
         "url": "/guide/sticker-printing-price-guide",
         "type": "guide",
         "seo": {
-          "title": "Sticker Printing Price in India: What Decides the Cost",
-          "description": "What affects sticker and label printing price: size, material, quantity, finishing and cutting. Use our instant calculator."
+          "title": "Sticker Printing Price: How It Is Worked Out",
+          "description": "How sticker printing price is calculated: size, stickers per sheet, paper and lamination. Real rates per 12×18 sheet and worked examples for 100, 500 and 1,000 stickers."
         },
         "keywords": {
           "primary": [
@@ -20156,14 +20144,7 @@
             "how much does sticker printing cost"
           ]
         },
-        "answersQuestions": [
-          "How much does label printing cost?"
-        ],
-        "outline": [
-          "Price factors",
-          "Examples with placeholder prices",
-          "Link to /instant-price"
-        ]
+        "outline": []
       },
       {
         "id": "guide-how-to-prepare-artwork-for-printing",
@@ -20171,7 +20152,7 @@
         "type": "guide",
         "seo": {
           "title": "How to Prepare Artwork for Printing (Bleed, CMYK, DPI)",
-          "description": "File checklist for stickers, labels, cards and banners: 3 mm bleed, CMYK, 300 dpi, vector logos and cut lines."
+          "description": "How to make a print-ready file: correct size, 300 DPI, 3 mm bleed, CMYK colour and outlined text, with a checklist to use before you send it."
         },
         "keywords": {
           "primary": [
@@ -20180,16 +20161,7 @@
             "print ready pdf"
           ]
         },
-        "answersQuestions": [
-          "What is bleed?"
-        ],
-        "outline": [
-          "Formats",
-          "Bleed and safe area",
-          "Cut line for die-cut",
-          "Colour modes",
-          "Free file check on WhatsApp"
-        ]
+        "outline": []
       },
       {
         "id": "guide-visiting-card-design-and-printing-guide",
@@ -20197,7 +20169,7 @@
         "type": "guide",
         "seo": {
           "title": "Visiting Card: How to Make and Print One | Shalom Print",
-          "description": "Visiting card kaise banaye: sizes, paper, lamination and what to put on your card. Print in Vasai in same-day or next-day for most jobs."
+          "description": "What to put on a visiting card, simple design rules, 300 GSM paper and matte, gloss or velvet lamination, and how to get cards printed in Vasai."
         },
         "keywords": {
           "primary": [
@@ -20206,23 +20178,15 @@
             "business card printing guide"
           ]
         },
-        "answersQuestions": [
-          "What is the price of visiting cards?"
-        ],
-        "outline": [
-          "Standard size",
-          "What to include",
-          "Paper and lamination",
-          "Order on WhatsApp"
-        ]
+        "outline": []
       },
       {
         "id": "guide-digital-vs-offset-printing",
         "url": "/guide/digital-vs-offset-printing",
         "type": "guide",
         "seo": {
-          "title": "Digital vs Offset Printing: Which Is Better for You?",
-          "description": "Digital printing vs offset printing: cost, quality, quantity and speed explained for small businesses in Vasai."
+          "title": "What Is Offset Printing? Digital vs Offset Compared",
+          "description": "What offset printing is, how it differs from digital printing, and which one suits your quantity, budget and deadline."
         },
         "keywords": {
           "primary": [
@@ -20231,15 +20195,27 @@
             "what is digital printing"
           ]
         },
-        "answersQuestions": [
-          "What is digital printing vs offset?"
-        ],
-        "outline": [
-          "Digital basics",
-          "Offset basics",
-          "When to choose which",
-          "Our recommendation"
-        ]
+        "outline": []
+      },
+      {
+        "id": "guide-visiting-card-size",
+        "url": "/guide/visiting-card-size",
+        "type": "guide",
+        "seo": {
+          "title": "Visiting Card Size in India: inch, mm, cm and pixels",
+          "description": "The standard visiting card size in India is 3.5 × 2 inch (89 × 51 mm). See it in mm, cm and pixels, with bleed and safe area for printing."
+        },
+        "outline": []
+      },
+      {
+        "id": "guide-waterproof-sticker-material",
+        "url": "/guide/waterproof-sticker-material",
+        "type": "guide",
+        "seo": {
+          "title": "Waterproof Stickers: Which Material Should You Choose?",
+          "description": "Normal paper, NT, transparent or silver? A plain guide to waterproof sticker materials for bottles, jars, bikes and packaging, with our rate per sheet."
+        },
+        "outline": []
       }
     ]
   },
@@ -20313,7 +20289,7 @@
     {
       "label": "Stickers & Labels",
       "url": "/products/category/stickers-labels",
-      "thumb": "/img/sheet-stickers-1-thumb-400.webp",
+      "thumb": "/img/sheet-stickers-1v2-thumb-400.webp",
       "groups": [
         {
           "label": "Sticker basics",
@@ -20321,22 +20297,22 @@
             {
               "label": "Sheet stickers (12×18)",
               "url": "/products/sheet-stickers",
-              "thumb": "/img/sheet-stickers-1-thumb-400.webp"
+              "thumb": "/img/sheet-stickers-1v2-thumb-400.webp"
             },
             {
               "label": "Die-cut stickers",
               "url": "/products/die-cut-stickers",
-              "thumb": "/img/die-cut-stickers-1-thumb-400.webp"
+              "thumb": "/img/die-cut-stickers-1v2-thumb-400.webp"
             },
             {
               "label": "Product labels",
               "url": "/products/product-labels",
-              "thumb": "/img/product-labels-1-thumb-400.webp"
+              "thumb": "/img/product-labels-1v2-thumb-400.webp"
             },
             {
               "label": "Hang tags",
               "url": "/products/hang-tags",
-              "thumb": "/img/hang-tags-1-thumb-400.webp"
+              "thumb": "/img/hang-tags-1v2-thumb-400.webp"
             }
           ]
         },
@@ -20505,7 +20481,7 @@
     {
       "label": "Cards & Stationery",
       "url": "/products/category/cards-stationery",
-      "thumb": "/img/visiting-cards-1-thumb-400.webp",
+      "thumb": "/img/visiting-cards-1v2-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20513,7 +20489,7 @@
             {
               "label": "Visiting cards",
               "url": "/products/visiting-cards",
-              "thumb": "/img/visiting-cards-1-thumb-400.webp"
+              "thumb": "/img/visiting-cards-1v2-thumb-400.webp"
             },
             {
               "label": "Letterheads",
@@ -20542,7 +20518,7 @@
     {
       "label": "Flyers & Marketing",
       "url": "/products/category/marketing-print",
-      "thumb": "/img/flyers-pamphlets-1-thumb-400.webp",
+      "thumb": "/img/flyers-pamphlets-1v2-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20550,7 +20526,7 @@
             {
               "label": "Flyers & pamphlets",
               "url": "/products/flyers-pamphlets",
-              "thumb": "/img/flyers-pamphlets-1-thumb-400.webp"
+              "thumb": "/img/flyers-pamphlets-1v2-thumb-400.webp"
             },
             {
               "label": "Brochures",
@@ -20599,7 +20575,7 @@
     {
       "label": "Invitations & Events",
       "url": "/products/category/invitations-events",
-      "thumb": "/img/invitation-cards-1-thumb-400.webp",
+      "thumb": "/img/invitation-cards-1v2-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20617,7 +20593,7 @@
             {
               "label": "Invitation cards",
               "url": "/products/invitation-cards",
-              "thumb": "/img/invitation-cards-1-thumb-400.webp"
+              "thumb": "/img/invitation-cards-1v2-thumb-400.webp"
             }
           ]
         }
@@ -20626,7 +20602,7 @@
     {
       "label": "Packaging & Bags",
       "url": "/products/category/packaging-bags",
-      "thumb": "/img/printed-boxes-1-thumb-400.webp",
+      "thumb": "/img/printed-boxes-1v2-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20634,7 +20610,7 @@
             {
               "label": "Printed boxes & cartons",
               "url": "/products/printed-boxes",
-              "thumb": "/img/printed-boxes-1-thumb-400.webp"
+              "thumb": "/img/printed-boxes-1v2-thumb-400.webp"
             },
             {
               "label": "Paper & carry bags",
@@ -20653,7 +20629,7 @@
     {
       "label": "Signage & Custom Gifts",
       "url": "/products/category/signage-merch",
-      "thumb": "/img/t-shirt-printing-1-thumb-400.webp",
+      "thumb": "/img/mug-printing-1v2-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20666,7 +20642,7 @@
             {
               "label": "Mug & gift printing",
               "url": "/products/mug-printing",
-              "thumb": "/img/mug-printing-1-thumb-400.webp"
+              "thumb": "/img/mug-printing-1v2-thumb-400.webp"
             },
             {
               "label": "Signage & name plates",
@@ -20776,6 +20752,9 @@
     "/guide/sticker-printing-price-guide",
     "/guide/how-to-prepare-artwork-for-printing",
     "/guide/visiting-card-design-and-printing-guide",
-    "/guide/digital-vs-offset-printing"
+    "/guide/digital-vs-offset-printing",
+    "/blog",
+    "/guide/visiting-card-size",
+    "/guide/waterproof-sticker-material"
   ]
 }
