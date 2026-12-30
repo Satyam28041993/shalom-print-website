@@ -52,8 +52,8 @@ const rateTable = {
 export const articles: Article[] = [
   {
     slug: 'visiting-card-size',
-    image: 'visiting-cards-1v2',
-    imageAlt: 'Stack of visiting cards with coloured edges',
+    image: 'visiting-cards-1v3',
+    imageAlt: 'Visiting card stacks for a dental clinic, a jeweller and a property consultant',
     topic: 'Visiting cards',
     date: DATE,
     intro:
@@ -107,8 +107,8 @@ export const articles: Article[] = [
   },
   {
     slug: 'sticker-printing-price-guide',
-    image: 'sheet-stickers-1v2',
-    imageAlt: 'Printed sticker sheets with round labels',
+    image: 'sheet-stickers-1v3',
+    imageAlt: '12x18 sheets of round bakery stickers and shampoo labels with barcodes',
     topic: 'Stickers',
     date: DATE,
     intro: `Sticker printing price depends on how many stickers fit on one sheet. We print on ${sheetPrint.sheetLabel} sheets, so the price is simply the number of sheets multiplied by the rate for your paper.`,
@@ -157,8 +157,8 @@ export const articles: Article[] = [
   },
   {
     slug: 'waterproof-sticker-material',
-    image: 'product-labels-1v2',
-    imageAlt: 'Glass jars with printed product labels',
+    image: 'product-labels-1v3',
+    imageAlt: 'Shampoo bottle, honey jar and snack jar with brand, ingredient, MRP and barcode labels',
     topic: 'Stickers',
     date: DATE,
     intro:
@@ -202,8 +202,8 @@ export const articles: Article[] = [
   },
   {
     slug: 'types-of-labels-and-stickers',
-    image: 'die-cut-stickers-1v2',
-    imageAlt: 'Custom die-cut stickers in different shapes',
+    image: 'die-cut-stickers-1v3',
+    imageAlt: 'Die-cut logo stickers for a cafe, gym, pet shop and riding club',
     topic: 'Stickers',
     date: DATE,
     intro:
@@ -257,8 +257,8 @@ export const articles: Article[] = [
   },
   {
     slug: 'how-to-prepare-artwork-for-printing',
-    image: 'print-proof',
-    imageAlt: 'Label proof with crop marks, colour swatches and a loupe',
+    image: 'print-proof-v3',
+    imageAlt: 'Garam masala label proof with crop marks, colour bars, ingredients and barcode',
     topic: 'Design files',
     date: DATE,
     intro:
@@ -311,8 +311,8 @@ export const articles: Article[] = [
   },
   {
     slug: 'visiting-card-design-and-printing-guide',
-    image: 'envelopes-2v2',
-    imageAlt: 'Printed letterheads and envelopes with a brass pen',
+    image: 'envelopes-2v3',
+    imageAlt: 'Matching letterhead, envelope and visiting card for a property company',
     topic: 'Visiting cards',
     date: DATE,
     intro:
@@ -362,8 +362,8 @@ export const articles: Article[] = [
   },
   {
     slug: 'digital-vs-offset-printing',
-    image: 'print-press',
-    imageAlt: 'Sheet of printed labels coming off a press',
+    image: 'print-press-v3',
+    imageAlt: 'Sheet of honey labels coming off a press',
     topic: 'Printing basics',
     date: DATE,
     intro:

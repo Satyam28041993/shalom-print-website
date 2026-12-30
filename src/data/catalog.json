@@ -63,7 +63,7 @@
       "url": "/products/category/stickers-labels",
       "filterUrl": "/products?category=stickers-labels",
       "thumb": {
-        "url": "/img/sheet-stickers-1v2-thumb-400.webp",
+        "url": "/img/sheet-stickers-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 30052
@@ -199,7 +199,7 @@
       "url": "/products/category/cards-stationery",
       "filterUrl": "/products?category=cards-stationery",
       "thumb": {
-        "url": "/img/visiting-cards-1v2-thumb-400.webp",
+        "url": "/img/visiting-cards-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 11182
@@ -261,7 +261,7 @@
       "url": "/products/category/marketing-print",
       "filterUrl": "/products?category=marketing-print",
       "thumb": {
-        "url": "/img/flyers-pamphlets-1v2-thumb-400.webp",
+        "url": "/img/flyers-pamphlets-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 26070
@@ -332,7 +332,7 @@
       "url": "/products/category/invitations-events",
       "filterUrl": "/products?category=invitations-events",
       "thumb": {
-        "url": "/img/invitation-cards-1v2-thumb-400.webp",
+        "url": "/img/invitation-cards-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 35076
@@ -390,7 +390,7 @@
       "url": "/products/category/packaging-bags",
       "filterUrl": "/products?category=packaging-bags",
       "thumb": {
-        "url": "/img/printed-boxes-1v2-thumb-400.webp",
+        "url": "/img/printed-boxes-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 24730
@@ -448,7 +448,7 @@
       "url": "/products/category/signage-merch",
       "filterUrl": "/products?category=signage-merch",
       "thumb": {
-        "url": "/img/mug-printing-1v2-thumb-400.webp",
+        "url": "/img/mug-printing-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 25004
@@ -606,79 +606,50 @@
       "images": [
         {
           "key": "sheet-stickers-1",
-          "alt": "Printed sticker sheets with round marigold labels, one label lifted from the sheet",
+          "alt": "12x18 sheets of round bakery stickers and shampoo labels with barcodes",
           "webp_large": {
-            "url": "/img/sheet-stickers-1v2-1200.webp",
+            "url": "/img/sheet-stickers-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 121646
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/sheet-stickers-1v2-600.webp",
+            "url": "/img/sheet-stickers-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 46992
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/sheet-stickers-1v2-1200.jpg",
+            "url": "/img/sheet-stickers-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 149378
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/sheet-stickers-1v2-thumb-400.webp",
+            "url": "/img/sheet-stickers-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 30052
+            "h": 400
           }
         },
         {
           "key": "sheet-stickers-2",
-          "alt": "Hands peeling a kiss-cut sticker from a sheet onto a notebook",
+          "alt": "Stack of printed sheets with rows of honey labels, one label peeling off",
           "webp_large": {
-            "url": "/img/sheet-stickers-2-1200.webp",
+            "url": "/img/sheet-stickers-2v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 73256
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/sheet-stickers-2-600.webp",
+            "url": "/img/sheet-stickers-2v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 27092
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/sheet-stickers-2-1200.jpg",
+            "url": "/img/sheet-stickers-2v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 138001
-          }
-        },
-        {
-          "key": "sheet-stickers-3",
-          "alt": "Flat-lay of three themed sticker sheets with ruler and cutting mat",
-          "webp_large": {
-            "url": "/img/sheet-stickers-3-1200.webp",
-            "w": 1200,
-            "h": 900,
-            "bytes": 105148
-          },
-          "webp_small": {
-            "url": "/img/sheet-stickers-3-600.webp",
-            "w": 600,
-            "h": 450,
-            "bytes": 38238
-          },
-          "jpg_fallback": {
-            "url": "/img/sheet-stickers-3-1200.jpg",
-            "w": 1200,
-            "h": 900,
-            "bytes": 148073
+            "h": 900
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/sheet-stickers-1v2-thumb-400.webp",
+        "url": "/img/sheet-stickers-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 30052
@@ -825,52 +796,26 @@
       "images": [
         {
           "key": "die-cut-stickers-1",
-          "alt": "Custom die-cut vinyl stickers of a mango, kingfisher, chai glass, hibiscus and auto rickshaw",
+          "alt": "Die-cut logo stickers for a cafe, gym, pet shop and riding club",
           "webp_large": {
-            "url": "/img/die-cut-stickers-1v2-1200.webp",
+            "url": "/img/die-cut-stickers-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 94402
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/die-cut-stickers-1v2-600.webp",
+            "url": "/img/die-cut-stickers-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 38974
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/die-cut-stickers-1v2-1200.jpg",
+            "url": "/img/die-cut-stickers-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 144447
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/die-cut-stickers-1v2-thumb-400.webp",
+            "url": "/img/die-cut-stickers-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 25046
-          }
-        },
-        {
-          "key": "die-cut-stickers-2",
-          "alt": "Die-cut stickers on a steel water bottle and laptop",
-          "webp_large": {
-            "url": "/img/die-cut-stickers-2-1200.webp",
-            "w": 1200,
-            "h": 900,
-            "bytes": 62738
-          },
-          "webp_small": {
-            "url": "/img/die-cut-stickers-2-600.webp",
-            "w": 600,
-            "h": 450,
-            "bytes": 25530
-          },
-          "jpg_fallback": {
-            "url": "/img/die-cut-stickers-2-1200.jpg",
-            "w": 1200,
-            "h": 900,
-            "bytes": 127601
+            "h": 400
           }
         },
         {
@@ -897,7 +842,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/die-cut-stickers-1v2-thumb-400.webp",
+        "url": "/img/die-cut-stickers-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 25046
@@ -1043,79 +988,50 @@
       "images": [
         {
           "key": "product-labels-1",
-          "alt": "Three pickle jars with printed illustrated product labels",
+          "alt": "Shampoo bottle, honey jar and snack jar with brand, ingredient, MRP and barcode labels",
           "webp_large": {
-            "url": "/img/product-labels-1v2-1200.webp",
+            "url": "/img/product-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 95436
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/product-labels-1v2-600.webp",
+            "url": "/img/product-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 33908
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/product-labels-1v2-1200.jpg",
+            "url": "/img/product-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 136685
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/product-labels-1v2-thumb-400.webp",
+            "url": "/img/product-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 23148
+            "h": 400
           }
         },
         {
           "key": "product-labels-2",
-          "alt": "Rows of herbal oil bottles and cream jars with clean labels",
+          "alt": "Masala jars showing the front brand label and the back label with ingredients, MRP and barcode",
           "webp_large": {
-            "url": "/img/product-labels-2-1200.webp",
+            "url": "/img/product-labels-2v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 58120
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/product-labels-2-600.webp",
+            "url": "/img/product-labels-2v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 24358
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/product-labels-2-1200.jpg",
+            "url": "/img/product-labels-2v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 115630
-          }
-        },
-        {
-          "key": "product-labels-3",
-          "alt": "Hand sticking a label on a shipping box",
-          "webp_large": {
-            "url": "/img/product-labels-3-1200.webp",
-            "w": 1200,
-            "h": 900,
-            "bytes": 48048
-          },
-          "webp_small": {
-            "url": "/img/product-labels-3-600.webp",
-            "w": 600,
-            "h": 450,
-            "bytes": 17252
-          },
-          "jpg_fallback": {
-            "url": "/img/product-labels-3-1200.jpg",
-            "w": 1200,
-            "h": 900,
-            "bytes": 106467
+            "h": 900
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/product-labels-1v2-thumb-400.webp",
+        "url": "/img/product-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 23148
@@ -1258,57 +1174,31 @@
       "images": [
         {
           "key": "hang-tags-1",
-          "alt": "Kraft and white hang tags tied to folded cotton garments",
+          "alt": "Garment hang tags with brand name, size, MRP and barcode",
           "webp_large": {
-            "url": "/img/hang-tags-1v2-1200.webp",
+            "url": "/img/hang-tags-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 86350
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/hang-tags-1v2-600.webp",
+            "url": "/img/hang-tags-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 30000
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/hang-tags-1v2-1200.jpg",
+            "url": "/img/hang-tags-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 149853
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/hang-tags-1v2-thumb-400.webp",
+            "url": "/img/hang-tags-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 18294
-          }
-        },
-        {
-          "key": "hang-tags-2",
-          "alt": "Assorted hang tags in kraft and white card on linen",
-          "webp_large": {
-            "url": "/img/hang-tags-2-1200.webp",
-            "w": 1200,
-            "h": 900,
-            "bytes": 149568
-          },
-          "webp_small": {
-            "url": "/img/hang-tags-2-600.webp",
-            "w": 600,
-            "h": 450,
-            "bytes": 55602
-          },
-          "jpg_fallback": {
-            "url": "/img/hang-tags-2-1200.jpg",
-            "w": 1200,
-            "h": 900,
-            "bytes": 149115
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/hang-tags-1v2-thumb-400.webp",
+        "url": "/img/hang-tags-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 18294
@@ -1447,52 +1337,45 @@
       "images": [
         {
           "key": "visiting-cards-1",
-          "alt": "Stack of thick visiting cards with coloured edges",
+          "alt": "Visiting card stacks for a dental clinic, a jeweller and a property consultant",
           "webp_large": {
-            "url": "/img/visiting-cards-1v2-1200.webp",
+            "url": "/img/visiting-cards-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 48100
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/visiting-cards-1v2-600.webp",
+            "url": "/img/visiting-cards-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 17686
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/visiting-cards-1v2-1200.jpg",
+            "url": "/img/visiting-cards-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 97477
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/visiting-cards-1v2-thumb-400.webp",
+            "url": "/img/visiting-cards-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 11182
+            "h": 400
           }
         },
         {
           "key": "visiting-cards-2",
-          "alt": "Fan of colourful minimalist business cards on marble",
+          "alt": "Navy and gold visiting card with its white contact side and QR code",
           "webp_large": {
-            "url": "/img/visiting-cards-2-1200.webp",
+            "url": "/img/visiting-cards-2v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 37678
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/visiting-cards-2-600.webp",
+            "url": "/img/visiting-cards-2v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 14930
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/visiting-cards-2-1200.jpg",
+            "url": "/img/visiting-cards-2v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 92501
+            "h": 900
           }
         },
         {
@@ -1519,7 +1402,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/visiting-cards-1v2-thumb-400.webp",
+        "url": "/img/visiting-cards-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 11182
@@ -1877,24 +1760,21 @@
         },
         {
           "key": "envelopes-2",
-          "alt": "Printed envelopes and matching letterheads",
+          "alt": "Matching letterhead, envelope and visiting card for a property company",
           "webp_large": {
-            "url": "/img/envelopes-2v2-1200.webp",
+            "url": "/img/envelopes-2v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 30016
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/envelopes-2v2-600.webp",
+            "url": "/img/envelopes-2v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 13298
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/envelopes-2v2-1200.jpg",
+            "url": "/img/envelopes-2v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 74148
+            "h": 900
           }
         }
       ],
@@ -2415,30 +2295,26 @@
       "images": [
         {
           "key": "invitation-cards-1",
-          "alt": "Maroon and gold wedding invitation cards with a printed envelope",
+          "alt": "Maroon and gold wedding invitation cards with matching envelope",
           "webp_large": {
-            "url": "/img/invitation-cards-1v2-1200.webp",
+            "url": "/img/invitation-cards-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 142300
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/invitation-cards-1v2-600.webp",
+            "url": "/img/invitation-cards-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 57432
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/invitation-cards-1v2-1200.jpg",
+            "url": "/img/invitation-cards-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 153289
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/invitation-cards-1v2-thumb-400.webp",
+            "url": "/img/invitation-cards-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 35076
+            "h": 400
           }
         },
         {
@@ -2465,7 +2341,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/invitation-cards-1v2-thumb-400.webp",
+        "url": "/img/invitation-cards-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 35076
@@ -2605,57 +2481,50 @@
       "images": [
         {
           "key": "flyers-pamphlets-1",
-          "alt": "Stack of printed flyers and a tri-fold brochure",
+          "alt": "Flyers for coaching classes, a salon and a supermarket sale",
           "webp_large": {
-            "url": "/img/flyers-pamphlets-1v2-1200.webp",
+            "url": "/img/flyers-pamphlets-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 99658
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/flyers-pamphlets-1v2-600.webp",
+            "url": "/img/flyers-pamphlets-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 38658
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/flyers-pamphlets-1v2-1200.jpg",
+            "url": "/img/flyers-pamphlets-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 142051
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/flyers-pamphlets-1v2-thumb-400.webp",
+            "url": "/img/flyers-pamphlets-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 26070
+            "h": 400
           }
         },
         {
           "key": "flyers-pamphlets-2",
-          "alt": "Different A4 and A5 pamphlets laid out on a desk",
+          "alt": "Gym opening flyer and restaurant offer flyer",
           "webp_large": {
-            "url": "/img/flyers-pamphlets-2-1200.webp",
+            "url": "/img/flyers-pamphlets-2v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 127038
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/flyers-pamphlets-2-600.webp",
+            "url": "/img/flyers-pamphlets-2v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 49462
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/flyers-pamphlets-2-1200.jpg",
+            "url": "/img/flyers-pamphlets-2v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 151703
+            "h": 900
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/flyers-pamphlets-1v2-thumb-400.webp",
+        "url": "/img/flyers-pamphlets-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 26070
@@ -3366,63 +3235,31 @@
       "images": [
         {
           "key": "cosmetic-labels-1",
-          "alt": "Cosmetic labels — sample 1",
+          "alt": "Serum, cream and lotion with printed cosmetic labels and barcode",
           "webp_large": {
-            "url": "/img/cosmetic-labels-1-1200.webp",
+            "url": "/img/cosmetic-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 33114
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/cosmetic-labels-1-600.webp",
+            "url": "/img/cosmetic-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 13350
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/cosmetic-labels-1-1200.jpg",
+            "url": "/img/cosmetic-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 76488
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/cosmetic-labels-1-thumb-400.webp",
+            "url": "/img/cosmetic-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 8218
-          }
-        },
-        {
-          "key": "cosmetic-labels-2",
-          "alt": "Cosmetic labels — sample 2",
-          "webp_large": {
-            "url": "/img/cosmetic-labels-2-1200.webp",
-            "w": 1200,
-            "h": 900,
-            "bytes": 98482
-          },
-          "webp_small": {
-            "url": "/img/cosmetic-labels-2-600.webp",
-            "w": 600,
-            "h": 450,
-            "bytes": 38642
-          },
-          "jpg_fallback": {
-            "url": "/img/cosmetic-labels-2-1200.jpg",
-            "w": 1200,
-            "h": 900,
-            "bytes": 142321
-          },
-          "thumb_400": {
-            "url": "/img/cosmetic-labels-2-thumb-400.webp",
-            "w": 400,
-            "h": 400,
-            "bytes": 24790
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/cosmetic-labels-1-thumb-400.webp",
+        "url": "/img/cosmetic-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 8218
@@ -3561,63 +3398,31 @@
       "images": [
         {
           "key": "home-care-cleaning-labels-1",
-          "alt": "Home-care & cleaning product labels — sample 1",
+          "alt": "Floor cleaner and dishwash bottles with front and back labels",
           "webp_large": {
-            "url": "/img/home-care-cleaning-labels-1-1200.webp",
+            "url": "/img/home-care-cleaning-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 78962
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/home-care-cleaning-labels-1-600.webp",
+            "url": "/img/home-care-cleaning-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 32688
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/home-care-cleaning-labels-1-1200.jpg",
+            "url": "/img/home-care-cleaning-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 140132
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/home-care-cleaning-labels-1-thumb-400.webp",
+            "url": "/img/home-care-cleaning-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 22346
-          }
-        },
-        {
-          "key": "home-care-cleaning-labels-2",
-          "alt": "Home-care & cleaning product labels — sample 2",
-          "webp_large": {
-            "url": "/img/home-care-cleaning-labels-2-1200.webp",
-            "w": 1200,
-            "h": 900,
-            "bytes": 45302
-          },
-          "webp_small": {
-            "url": "/img/home-care-cleaning-labels-2-600.webp",
-            "w": 600,
-            "h": 450,
-            "bytes": 19308
-          },
-          "jpg_fallback": {
-            "url": "/img/home-care-cleaning-labels-2-1200.jpg",
-            "w": 1200,
-            "h": 900,
-            "bytes": 99073
-          },
-          "thumb_400": {
-            "url": "/img/home-care-cleaning-labels-2-thumb-400.webp",
-            "w": 400,
-            "h": 400,
-            "bytes": 12272
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/home-care-cleaning-labels-1-thumb-400.webp",
+        "url": "/img/home-care-cleaning-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 22346
@@ -4288,35 +4093,31 @@
       "images": [
         {
           "key": "barcode-mrp-labels-1",
-          "alt": "Barcode & MRP labels — sample 1",
+          "alt": "Sheet of barcode and MRP labels beside a labelled packet of dal",
           "webp_large": {
-            "url": "/img/barcode-mrp-labels-1-1200.webp",
+            "url": "/img/barcode-mrp-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 84312
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/barcode-mrp-labels-1-600.webp",
+            "url": "/img/barcode-mrp-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 34052
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/barcode-mrp-labels-1-1200.jpg",
+            "url": "/img/barcode-mrp-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 143376
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/barcode-mrp-labels-1-thumb-400.webp",
+            "url": "/img/barcode-mrp-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 20832
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/barcode-mrp-labels-1-thumb-400.webp",
+        "url": "/img/barcode-mrp-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 20832
@@ -4456,63 +4257,31 @@
       "images": [
         {
           "key": "food-bakery-labels-1",
-          "alt": "Food & bakery labels — sample 1",
+          "alt": "Cookie boxes with a brand label and an ingredients, MRP and barcode label",
           "webp_large": {
-            "url": "/img/food-bakery-labels-1-1200.webp",
+            "url": "/img/food-bakery-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 90782
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/food-bakery-labels-1-600.webp",
+            "url": "/img/food-bakery-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 36452
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/food-bakery-labels-1-1200.jpg",
+            "url": "/img/food-bakery-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 136071
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/food-bakery-labels-1-thumb-400.webp",
+            "url": "/img/food-bakery-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 23420
-          }
-        },
-        {
-          "key": "food-bakery-labels-2",
-          "alt": "Food & bakery labels — sample 2",
-          "webp_large": {
-            "url": "/img/food-bakery-labels-2-1200.webp",
-            "w": 1200,
-            "h": 900,
-            "bytes": 95170
-          },
-          "webp_small": {
-            "url": "/img/food-bakery-labels-2-600.webp",
-            "w": 600,
-            "h": 450,
-            "bytes": 36534
-          },
-          "jpg_fallback": {
-            "url": "/img/food-bakery-labels-2-1200.jpg",
-            "w": 1200,
-            "h": 900,
-            "bytes": 136748
-          },
-          "thumb_400": {
-            "url": "/img/food-bakery-labels-2-thumb-400.webp",
-            "w": 400,
-            "h": 400,
-            "bytes": 25954
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/food-bakery-labels-1-thumb-400.webp",
+        "url": "/img/food-bakery-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 23420
@@ -4652,35 +4421,31 @@
       "images": [
         {
           "key": "pharma-ayurvedic-labels-1",
-          "alt": "Pharma & ayurvedic labels — sample 1",
+          "alt": "Ayurvedic powder and drops with dosage, batch number, MRP and barcode labels",
           "webp_large": {
-            "url": "/img/pharma-ayurvedic-labels-1-1200.webp",
+            "url": "/img/pharma-ayurvedic-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 70370
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/pharma-ayurvedic-labels-1-600.webp",
+            "url": "/img/pharma-ayurvedic-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 30116
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/pharma-ayurvedic-labels-1-1200.jpg",
+            "url": "/img/pharma-ayurvedic-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 130555
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/pharma-ayurvedic-labels-1-thumb-400.webp",
+            "url": "/img/pharma-ayurvedic-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 18456
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/pharma-ayurvedic-labels-1-thumb-400.webp",
+        "url": "/img/pharma-ayurvedic-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 18456
@@ -4819,63 +4584,31 @@
       "images": [
         {
           "key": "beverage-water-bottle-labels-1",
-          "alt": "Beverage & water bottle labels — sample 1",
+          "alt": "Water bottles with printed wrap labels, MRP and barcode",
           "webp_large": {
-            "url": "/img/beverage-water-bottle-labels-1-1200.webp",
+            "url": "/img/beverage-water-bottle-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 80132
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/beverage-water-bottle-labels-1-600.webp",
+            "url": "/img/beverage-water-bottle-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 31216
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/beverage-water-bottle-labels-1-1200.jpg",
+            "url": "/img/beverage-water-bottle-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 140951
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/beverage-water-bottle-labels-1-thumb-400.webp",
+            "url": "/img/beverage-water-bottle-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 19712
-          }
-        },
-        {
-          "key": "beverage-water-bottle-labels-2",
-          "alt": "Beverage & water bottle labels — sample 2",
-          "webp_large": {
-            "url": "/img/beverage-water-bottle-labels-2-1200.webp",
-            "w": 1200,
-            "h": 900,
-            "bytes": 87540
-          },
-          "webp_small": {
-            "url": "/img/beverage-water-bottle-labels-2-600.webp",
-            "w": 600,
-            "h": 450,
-            "bytes": 31236
-          },
-          "jpg_fallback": {
-            "url": "/img/beverage-water-bottle-labels-2-1200.jpg",
-            "w": 1200,
-            "h": 900,
-            "bytes": 148118
-          },
-          "thumb_400": {
-            "url": "/img/beverage-water-bottle-labels-2-thumb-400.webp",
-            "w": 400,
-            "h": 400,
-            "bytes": 19472
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/beverage-water-bottle-labels-1-thumb-400.webp",
+        "url": "/img/beverage-water-bottle-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 19712
@@ -5182,35 +4915,31 @@
       "images": [
         {
           "key": "jar-bottle-labels-1",
-          "alt": "Jar & bottle labels — sample 1",
+          "alt": "Pickle and chutney jars with printed brand, weight and MRP labels",
           "webp_large": {
-            "url": "/img/jar-bottle-labels-1-1200.webp",
+            "url": "/img/jar-bottle-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 99294
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/jar-bottle-labels-1-600.webp",
+            "url": "/img/jar-bottle-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 36122
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/jar-bottle-labels-1-1200.jpg",
+            "url": "/img/jar-bottle-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 140927
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/jar-bottle-labels-1-thumb-400.webp",
+            "url": "/img/jar-bottle-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 22012
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/jar-bottle-labels-1-thumb-400.webp",
+        "url": "/img/jar-bottle-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 22012
@@ -5688,35 +5417,31 @@
       "images": [
         {
           "key": "transparent-clear-stickers-1",
-          "alt": "Transparent & clear stickers — sample 1",
+          "alt": "Clear labels on a cold brew bottle and a candle jar",
           "webp_large": {
-            "url": "/img/transparent-clear-stickers-1-1200.webp",
+            "url": "/img/transparent-clear-stickers-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 101138
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/transparent-clear-stickers-1-600.webp",
+            "url": "/img/transparent-clear-stickers-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 36842
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/transparent-clear-stickers-1-1200.jpg",
+            "url": "/img/transparent-clear-stickers-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 145544
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/transparent-clear-stickers-1-thumb-400.webp",
+            "url": "/img/transparent-clear-stickers-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 23104
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/transparent-clear-stickers-1-thumb-400.webp",
+        "url": "/img/transparent-clear-stickers-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 23104
@@ -5856,35 +5581,31 @@
       "images": [
         {
           "key": "vinyl-waterproof-stickers-1",
-          "alt": "Vinyl & waterproof stickers — sample 1",
+          "alt": "Waterproof logo stickers on a wet steel bottle and laptop",
           "webp_large": {
-            "url": "/img/vinyl-waterproof-stickers-1-1200.webp",
+            "url": "/img/vinyl-waterproof-stickers-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 104770
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/vinyl-waterproof-stickers-1-600.webp",
+            "url": "/img/vinyl-waterproof-stickers-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 38528
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/vinyl-waterproof-stickers-1-1200.jpg",
+            "url": "/img/vinyl-waterproof-stickers-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 142325
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/vinyl-waterproof-stickers-1-thumb-400.webp",
+            "url": "/img/vinyl-waterproof-stickers-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 24264
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/vinyl-waterproof-stickers-1-thumb-400.webp",
+        "url": "/img/vinyl-waterproof-stickers-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 24264
@@ -7356,35 +7077,31 @@
       "images": [
         {
           "key": "fabric-garment-labels-1",
-          "alt": "Fabric, garment & wash-care labels — sample 1",
+          "alt": "Woven neck label and satin wash care label on a shirt",
           "webp_large": {
-            "url": "/img/fabric-garment-labels-1-1200.webp",
+            "url": "/img/fabric-garment-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 122374
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/fabric-garment-labels-1-600.webp",
+            "url": "/img/fabric-garment-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 43930
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/fabric-garment-labels-1-1200.jpg",
+            "url": "/img/fabric-garment-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 143342
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/fabric-garment-labels-1-thumb-400.webp",
+            "url": "/img/fabric-garment-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 27438
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/fabric-garment-labels-1-thumb-400.webp",
+        "url": "/img/fabric-garment-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 27438
@@ -7853,35 +7570,31 @@
       "images": [
         {
           "key": "chemical-paint-industrial-labels-1",
-          "alt": "Chemical, paint & industrial labels — sample 1",
+          "alt": "Paint tin and thinner can with product and hazard labels",
           "webp_large": {
-            "url": "/img/chemical-paint-industrial-labels-1-1200.webp",
+            "url": "/img/chemical-paint-industrial-labels-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 103090
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/chemical-paint-industrial-labels-1-600.webp",
+            "url": "/img/chemical-paint-industrial-labels-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 39970
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/chemical-paint-industrial-labels-1-1200.jpg",
+            "url": "/img/chemical-paint-industrial-labels-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 149765
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/chemical-paint-industrial-labels-1-thumb-400.webp",
+            "url": "/img/chemical-paint-industrial-labels-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 27570
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/chemical-paint-industrial-labels-1-thumb-400.webp",
+        "url": "/img/chemical-paint-industrial-labels-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 27570
@@ -9553,30 +9266,26 @@
       "images": [
         {
           "key": "printed-boxes-1",
-          "alt": "Printed sweet boxes and a matching paper carry bag",
+          "alt": "Printed sweet box, product carton with barcode and a branded paper bag",
           "webp_large": {
-            "url": "/img/printed-boxes-1v2-1200.webp",
+            "url": "/img/printed-boxes-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 91932
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/printed-boxes-1v2-600.webp",
+            "url": "/img/printed-boxes-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 36456
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/printed-boxes-1v2-1200.jpg",
+            "url": "/img/printed-boxes-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 149121
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/printed-boxes-1v2-thumb-400.webp",
+            "url": "/img/printed-boxes-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 24730
+            "h": 400
           }
         },
         {
@@ -9609,7 +9318,7 @@
         }
       ],
       "thumbnail": {
-        "url": "/img/printed-boxes-1v2-thumb-400.webp",
+        "url": "/img/printed-boxes-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 24730
@@ -9916,35 +9625,31 @@
       "images": [
         {
           "key": "pouch-printing-1",
-          "alt": "Pouch printing — sample 1",
+          "alt": "Printed coffee and snack pouches with ingredients, MRP and barcode",
           "webp_large": {
-            "url": "/img/pouch-printing-1-1200.webp",
+            "url": "/img/pouch-printing-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 110060
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/pouch-printing-1-600.webp",
+            "url": "/img/pouch-printing-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 42618
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/pouch-printing-1-1200.jpg",
+            "url": "/img/pouch-printing-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 152130
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/pouch-printing-1-thumb-400.webp",
+            "url": "/img/pouch-printing-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 27098
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/pouch-printing-1-thumb-400.webp",
+        "url": "/img/pouch-printing-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 27098
@@ -10249,35 +9954,31 @@
       "images": [
         {
           "key": "mug-printing-1",
-          "alt": "Printed mug, printed T-shirt and a metal name plate",
+          "alt": "Mug and T-shirt printed with business logos and an engraved name plate",
           "webp_large": {
-            "url": "/img/mug-printing-1v2-1200.webp",
+            "url": "/img/mug-printing-1v3-1200.webp",
             "w": 1200,
-            "h": 900,
-            "bytes": 86164
+            "h": 900
           },
           "webp_small": {
-            "url": "/img/mug-printing-1v2-600.webp",
+            "url": "/img/mug-printing-1v3-600.webp",
             "w": 600,
-            "h": 450,
-            "bytes": 35588
+            "h": 450
           },
           "jpg_fallback": {
-            "url": "/img/mug-printing-1v2-1200.jpg",
+            "url": "/img/mug-printing-1v3-1200.jpg",
             "w": 1200,
-            "h": 900,
-            "bytes": 150844
+            "h": 900
           },
           "thumb_400": {
-            "url": "/img/mug-printing-1v2-thumb-400.webp",
+            "url": "/img/mug-printing-1v3-thumb-400.webp",
             "w": 400,
-            "h": 400,
-            "bytes": 20116
+            "h": 400
           }
         }
       ],
       "thumbnail": {
-        "url": "/img/mug-printing-1v2-thumb-400.webp",
+        "url": "/img/mug-printing-1v3-thumb-400.webp",
         "w": 400,
         "h": 400,
         "bytes": 20116
@@ -10675,12 +10376,12 @@
       ],
       "images": [
         "hero/* (existing)",
-        "sheet-stickers-1-600.webp",
-        "die-cut-stickers-1-600.webp",
-        "product-labels-1-600.webp",
-        "visiting-cards-1-600.webp",
-        "flyers-pamphlets-1-600.webp",
-        "invitation-cards-1-600.webp",
+        "sheet-stickers-1v3-600.webp",
+        "die-cut-stickers-1v3-600.webp",
+        "product-labels-1v3-600.webp",
+        "visiting-cards-1v3-600.webp",
+        "flyers-pamphlets-1v3-600.webp",
+        "invitation-cards-1v3-600.webp",
         "gallery-*-600.webp",
         "trade-band-1280.webp"
       ]
@@ -10918,7 +10619,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/sheet-stickers-1v2-thumb-400.webp"
+        "/img/sheet-stickers-1v3-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -10966,7 +10667,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/visiting-cards-1v2-thumb-400.webp"
+        "/img/visiting-cards-1v3-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -11011,7 +10712,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/flyers-pamphlets-1v2-thumb-400.webp"
+        "/img/flyers-pamphlets-1v3-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -11057,7 +10758,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/invitation-cards-1v2-thumb-400.webp"
+        "/img/invitation-cards-1v3-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -11102,7 +10803,7 @@
         "Other categories"
       ],
       "images": [
-        "/img/printed-boxes-1v2-thumb-400.webp"
+        "/img/printed-boxes-1v3-thumb-400.webp"
       ],
       "keywords": {
         "primary": [
@@ -15485,114 +15186,98 @@
         "use": {
           "sheet-stickers": {
             "key": "sheet-stickers-1",
-            "alt": "Printed sticker sheets with round marigold labels, one label lifted from the sheet",
+            "alt": "12x18 sheets of round bakery stickers and shampoo labels with barcodes",
             "webp_large": {
-              "url": "/img/sheet-stickers-1v2-1200.webp",
+              "url": "/img/sheet-stickers-1v3-1200.webp",
               "w": 1200,
-              "h": 900,
-              "bytes": 121646
+              "h": 900
             },
             "webp_small": {
-              "url": "/img/sheet-stickers-1v2-600.webp",
+              "url": "/img/sheet-stickers-1v3-600.webp",
               "w": 600,
-              "h": 450,
-              "bytes": 46992
+              "h": 450
             },
             "jpg_fallback": {
-              "url": "/img/sheet-stickers-1v2-1200.jpg",
+              "url": "/img/sheet-stickers-1v3-1200.jpg",
               "w": 1200,
-              "h": 900,
-              "bytes": 149378
+              "h": 900
             },
             "thumb_400": {
-              "url": "/img/sheet-stickers-1v2-thumb-400.webp",
+              "url": "/img/sheet-stickers-1v3-thumb-400.webp",
               "w": 400,
-              "h": 400,
-              "bytes": 30052
+              "h": 400
             }
           },
           "die-cut-stickers": {
             "key": "die-cut-stickers-1",
-            "alt": "Custom die-cut vinyl stickers of a mango, kingfisher, chai glass, hibiscus and auto rickshaw",
+            "alt": "Die-cut logo stickers for a cafe, gym, pet shop and riding club",
             "webp_large": {
-              "url": "/img/die-cut-stickers-1v2-1200.webp",
+              "url": "/img/die-cut-stickers-1v3-1200.webp",
               "w": 1200,
-              "h": 900,
-              "bytes": 94402
+              "h": 900
             },
             "webp_small": {
-              "url": "/img/die-cut-stickers-1v2-600.webp",
+              "url": "/img/die-cut-stickers-1v3-600.webp",
               "w": 600,
-              "h": 450,
-              "bytes": 38974
+              "h": 450
             },
             "jpg_fallback": {
-              "url": "/img/die-cut-stickers-1v2-1200.jpg",
+              "url": "/img/die-cut-stickers-1v3-1200.jpg",
               "w": 1200,
-              "h": 900,
-              "bytes": 144447
+              "h": 900
             },
             "thumb_400": {
-              "url": "/img/die-cut-stickers-1v2-thumb-400.webp",
+              "url": "/img/die-cut-stickers-1v3-thumb-400.webp",
               "w": 400,
-              "h": 400,
-              "bytes": 25046
+              "h": 400
             }
           },
           "product-labels": {
             "key": "product-labels-1",
-            "alt": "Three pickle jars with printed illustrated product labels",
+            "alt": "Shampoo bottle, honey jar and snack jar with brand, ingredient, MRP and barcode labels",
             "webp_large": {
-              "url": "/img/product-labels-1v2-1200.webp",
+              "url": "/img/product-labels-1v3-1200.webp",
               "w": 1200,
-              "h": 900,
-              "bytes": 95436
+              "h": 900
             },
             "webp_small": {
-              "url": "/img/product-labels-1v2-600.webp",
+              "url": "/img/product-labels-1v3-600.webp",
               "w": 600,
-              "h": 450,
-              "bytes": 33908
+              "h": 450
             },
             "jpg_fallback": {
-              "url": "/img/product-labels-1v2-1200.jpg",
+              "url": "/img/product-labels-1v3-1200.jpg",
               "w": 1200,
-              "h": 900,
-              "bytes": 136685
+              "h": 900
             },
             "thumb_400": {
-              "url": "/img/product-labels-1v2-thumb-400.webp",
+              "url": "/img/product-labels-1v3-thumb-400.webp",
               "w": 400,
-              "h": 400,
-              "bytes": 23148
+              "h": 400
             }
           },
           "visiting-cards": {
             "key": "visiting-cards-1",
-            "alt": "Stack of thick visiting cards with coloured edges",
+            "alt": "Visiting card stacks for a dental clinic, a jeweller and a property consultant",
             "webp_large": {
-              "url": "/img/visiting-cards-1v2-1200.webp",
+              "url": "/img/visiting-cards-1v3-1200.webp",
               "w": 1200,
-              "h": 900,
-              "bytes": 48100
+              "h": 900
             },
             "webp_small": {
-              "url": "/img/visiting-cards-1v2-600.webp",
+              "url": "/img/visiting-cards-1v3-600.webp",
               "w": 600,
-              "h": 450,
-              "bytes": 17686
+              "h": 450
             },
             "jpg_fallback": {
-              "url": "/img/visiting-cards-1v2-1200.jpg",
+              "url": "/img/visiting-cards-1v3-1200.jpg",
               "w": 1200,
-              "h": 900,
-              "bytes": 97477
+              "h": 900
             },
             "thumb_400": {
-              "url": "/img/visiting-cards-1v2-thumb-400.webp",
+              "url": "/img/visiting-cards-1v3-thumb-400.webp",
               "w": 400,
-              "h": 400,
-              "bytes": 11182
+              "h": 400
             }
           }
         }
@@ -15879,17 +15564,17 @@
           "key": "about-shop",
           "alt": "Sheet of printed labels coming off a digital press",
           "webp_large": {
-            "url": "/img/print-press-1200.webp",
+            "url": "/img/print-press-v3-1200.webp",
             "w": 1200,
             "h": 675
           },
           "webp_small": {
-            "url": "/img/print-press-600.webp",
+            "url": "/img/print-press-v3-600.webp",
             "w": 600,
             "h": 338
           },
           "jpg_fallback": {
-            "url": "/img/print-press-1200.jpg",
+            "url": "/img/print-press-v3-1200.jpg",
             "w": 1200,
             "h": 675
           },
@@ -20289,7 +19974,7 @@
     {
       "label": "Stickers & Labels",
       "url": "/products/category/stickers-labels",
-      "thumb": "/img/sheet-stickers-1v2-thumb-400.webp",
+      "thumb": "/img/sheet-stickers-1v3-thumb-400.webp",
       "groups": [
         {
           "label": "Sticker basics",
@@ -20297,22 +19982,22 @@
             {
               "label": "Sheet stickers (12×18)",
               "url": "/products/sheet-stickers",
-              "thumb": "/img/sheet-stickers-1v2-thumb-400.webp"
+              "thumb": "/img/sheet-stickers-1v3-thumb-400.webp"
             },
             {
               "label": "Die-cut stickers",
               "url": "/products/die-cut-stickers",
-              "thumb": "/img/die-cut-stickers-1v2-thumb-400.webp"
+              "thumb": "/img/die-cut-stickers-1v3-thumb-400.webp"
             },
             {
               "label": "Product labels",
               "url": "/products/product-labels",
-              "thumb": "/img/product-labels-1v2-thumb-400.webp"
+              "thumb": "/img/product-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Hang tags",
               "url": "/products/hang-tags",
-              "thumb": "/img/hang-tags-1v2-thumb-400.webp"
+              "thumb": "/img/hang-tags-1v3-thumb-400.webp"
             }
           ]
         },
@@ -20322,12 +20007,12 @@
             {
               "label": "Cosmetic labels",
               "url": "/products/stickers-labels/cosmetic-labels",
-              "thumb": "/img/cosmetic-labels-1-thumb-400.webp"
+              "thumb": "/img/cosmetic-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Home-care & cleaning product labels",
               "url": "/products/stickers-labels/home-care-cleaning-labels",
-              "thumb": "/img/home-care-cleaning-labels-1-thumb-400.webp"
+              "thumb": "/img/home-care-cleaning-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Electrical & electronic product labels",
@@ -20337,17 +20022,17 @@
             {
               "label": "Food & bakery labels",
               "url": "/products/stickers-labels/food-bakery-labels",
-              "thumb": "/img/food-bakery-labels-1-thumb-400.webp"
+              "thumb": "/img/food-bakery-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Pharma & ayurvedic labels",
               "url": "/products/stickers-labels/pharma-ayurvedic-labels",
-              "thumb": "/img/pharma-ayurvedic-labels-1-thumb-400.webp"
+              "thumb": "/img/pharma-ayurvedic-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Beverage & water bottle labels",
               "url": "/products/stickers-labels/beverage-water-bottle-labels",
-              "thumb": "/img/beverage-water-bottle-labels-1-thumb-400.webp"
+              "thumb": "/img/beverage-water-bottle-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Candle & handmade product labels",
@@ -20357,12 +20042,12 @@
             {
               "label": "Fabric, garment & wash-care labels",
               "url": "/products/stickers-labels/fabric-garment-labels",
-              "thumb": "/img/fabric-garment-labels-1-thumb-400.webp"
+              "thumb": "/img/fabric-garment-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Chemical, paint & industrial labels",
               "url": "/products/stickers-labels/chemical-paint-industrial-labels",
-              "thumb": "/img/chemical-paint-industrial-labels-1-thumb-400.webp"
+              "thumb": "/img/chemical-paint-industrial-labels-1v3-thumb-400.webp"
             }
           ]
         },
@@ -20382,12 +20067,12 @@
             {
               "label": "Barcode & MRP labels",
               "url": "/products/stickers-labels/barcode-mrp-labels",
-              "thumb": "/img/barcode-mrp-labels-1-thumb-400.webp"
+              "thumb": "/img/barcode-mrp-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Jar & bottle labels",
               "url": "/products/stickers-labels/jar-bottle-labels",
-              "thumb": "/img/jar-bottle-labels-1-thumb-400.webp"
+              "thumb": "/img/jar-bottle-labels-1v3-thumb-400.webp"
             },
             {
               "label": "Packaging & box stickers",
@@ -20447,12 +20132,12 @@
             {
               "label": "Transparent & clear stickers",
               "url": "/products/stickers-labels/transparent-clear-stickers",
-              "thumb": "/img/transparent-clear-stickers-1-thumb-400.webp"
+              "thumb": "/img/transparent-clear-stickers-1v3-thumb-400.webp"
             },
             {
               "label": "Vinyl & waterproof stickers",
               "url": "/products/stickers-labels/vinyl-waterproof-stickers",
-              "thumb": "/img/vinyl-waterproof-stickers-1-thumb-400.webp"
+              "thumb": "/img/vinyl-waterproof-stickers-1v3-thumb-400.webp"
             },
             {
               "label": "Holographic & hologram stickers",
@@ -20481,7 +20166,7 @@
     {
       "label": "Cards & Stationery",
       "url": "/products/category/cards-stationery",
-      "thumb": "/img/visiting-cards-1v2-thumb-400.webp",
+      "thumb": "/img/visiting-cards-1v3-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20489,7 +20174,7 @@
             {
               "label": "Visiting cards",
               "url": "/products/visiting-cards",
-              "thumb": "/img/visiting-cards-1v2-thumb-400.webp"
+              "thumb": "/img/visiting-cards-1v3-thumb-400.webp"
             },
             {
               "label": "Letterheads",
@@ -20518,7 +20203,7 @@
     {
       "label": "Flyers & Marketing",
       "url": "/products/category/marketing-print",
-      "thumb": "/img/flyers-pamphlets-1v2-thumb-400.webp",
+      "thumb": "/img/flyers-pamphlets-1v3-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20526,7 +20211,7 @@
             {
               "label": "Flyers & pamphlets",
               "url": "/products/flyers-pamphlets",
-              "thumb": "/img/flyers-pamphlets-1v2-thumb-400.webp"
+              "thumb": "/img/flyers-pamphlets-1v3-thumb-400.webp"
             },
             {
               "label": "Brochures",
@@ -20575,7 +20260,7 @@
     {
       "label": "Invitations & Events",
       "url": "/products/category/invitations-events",
-      "thumb": "/img/invitation-cards-1v2-thumb-400.webp",
+      "thumb": "/img/invitation-cards-1v3-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20593,7 +20278,7 @@
             {
               "label": "Invitation cards",
               "url": "/products/invitation-cards",
-              "thumb": "/img/invitation-cards-1v2-thumb-400.webp"
+              "thumb": "/img/invitation-cards-1v3-thumb-400.webp"
             }
           ]
         }
@@ -20602,7 +20287,7 @@
     {
       "label": "Packaging & Bags",
       "url": "/products/category/packaging-bags",
-      "thumb": "/img/printed-boxes-1v2-thumb-400.webp",
+      "thumb": "/img/printed-boxes-1v3-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20610,7 +20295,7 @@
             {
               "label": "Printed boxes & cartons",
               "url": "/products/printed-boxes",
-              "thumb": "/img/printed-boxes-1v2-thumb-400.webp"
+              "thumb": "/img/printed-boxes-1v3-thumb-400.webp"
             },
             {
               "label": "Paper & carry bags",
@@ -20620,7 +20305,7 @@
             {
               "label": "Pouch printing",
               "url": "/products/pouch-printing",
-              "thumb": "/img/pouch-printing-1-thumb-400.webp"
+              "thumb": "/img/pouch-printing-1v3-thumb-400.webp"
             }
           ]
         }
@@ -20629,7 +20314,7 @@
     {
       "label": "Signage & Custom Gifts",
       "url": "/products/category/signage-merch",
-      "thumb": "/img/mug-printing-1v2-thumb-400.webp",
+      "thumb": "/img/mug-printing-1v3-thumb-400.webp",
       "groups": [
         {
           "label": "Products",
@@ -20642,7 +20327,7 @@
             {
               "label": "Mug & gift printing",
               "url": "/products/mug-printing",
-              "thumb": "/img/mug-printing-1v2-thumb-400.webp"
+              "thumb": "/img/mug-printing-1v3-thumb-400.webp"
             },
             {
               "label": "Signage & name plates",

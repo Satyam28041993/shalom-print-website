@@ -9,12 +9,12 @@ import { categories, getPageSeo } from '../data/catalog'
 import { whatsappChatUrl } from '../utils/whatsapp'
 
 const CATEGORY_PHOTO: Record<string, string> = {
-  'stickers-labels': 'die-cut-stickers-1v2',
-  'cards-stationery': 'visiting-cards-1v2',
-  'marketing-print': 'flyers-pamphlets-1v2',
-  'invitations-events': 'invitation-cards-1v2',
-  'packaging-bags': 'printed-boxes-1v2',
-  'signage-merch': 'mug-printing-1v2',
+  'stickers-labels': 'die-cut-stickers-1v3',
+  'cards-stationery': 'visiting-cards-1v3',
+  'marketing-print': 'flyers-pamphlets-1v3',
+  'invitations-events': 'invitation-cards-1v3',
+  'packaging-bags': 'printed-boxes-1v3',
+  'signage-merch': 'mug-printing-1v3',
 }
 
 const websiteJsonLd = {
@@ -72,8 +72,8 @@ export function Home() {
         <div className="wrap home-how__grid">
           <div className="home-how__photo">
             <Photo
-              name="print-proof"
-              alt="Label proof with crop marks, colour swatches and a loupe"
+              name="print-proof-v3"
+              alt="Garam masala label proof with crop marks, colour bars, ingredients and barcode"
               sizes="(max-width: 900px) 100vw, 560px"
             />
           </div>
@@ -92,7 +92,7 @@ export function Home() {
       </section>
 
       <section className="home-trade" id="trade">
-        <Photo name="print-press" alt="" sizes="100vw" height={675} />
+        <Photo name="print-press-v3" alt="" sizes="100vw" height={675} />
         <div className="wrap">
           <h2>Printing for your business every month?</h2>
           <p>
