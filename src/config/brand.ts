@@ -11,7 +11,7 @@ export const brand = {
   tagline: 'Digital Printing Solutions',
   positioning: 'Vasai ka pehla online printer',
   /** Live production origin — used for canonical, OG, sitemap, JSON-LD */
-  siteUrl: 'https://shalomprint.printsahaj.com',
+  siteUrl: 'https://shalomprint.in',
   logoPath: '/logo.jpg',
   ogImagePath: '/og-image.jpg',
   city: 'Vasai',

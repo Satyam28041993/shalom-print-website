@@ -44,7 +44,15 @@ export function canonicalUrl(path = '/') {
   return `${brand.siteUrl}${clean}/`
 }
 
-export function Seo({
+type ResolvedSeo = {
+  title: string
+  url: string
+  metas: ['name' | 'property', string, string][]
+  jsonLd?: SeoProps['jsonLd']
+  jsonLdId: string
+}
+
+function resolveSeo({
   title,
   description,
   path = '/',
@@ -52,30 +60,59 @@ export function Seo({
   type = 'website',
   noindex = false,
   jsonLd,
-}: SeoProps) {
+}: SeoProps): ResolvedSeo {
+  const url = canonicalUrl(path)
+  const img = image.startsWith('http') ? image : `${brand.siteUrl}${image}`
+  return {
+    title,
+    url,
+    jsonLd,
+    jsonLdId: JSONLD_ID,
+    metas: [
+      ['name', 'description', description],
+      ['name', 'robots', noindex ? 'noindex, follow' : 'index, follow'],
+      ['property', 'og:type', type],
+      ['property', 'og:site_name', brand.name],
+      ['property', 'og:locale', 'en_IN'],
+      ['property', 'og:url', url],
+      ['property', 'og:title', title],
+      ['property', 'og:description', description],
+      ['property', 'og:image', img],
+      ['name', 'twitter:card', 'summary_large_image'],
+      ['name', 'twitter:title', title],
+      ['name', 'twitter:description', description],
+      ['name', 'twitter:image', img],
+    ],
+  }
+}
+
+/** Effects don't run at build time, so the prerender reads tags from here. */
+let ssrSeo: ResolvedSeo | null = null
+export function resetSsrSeo() {
+  ssrSeo = null
+}
+export function takeSsrSeo() {
+  return ssrSeo
+}
+
+export function Seo(props: SeoProps) {
+  if (import.meta.env.SSR) ssrSeo = resolveSeo(props)
+
+  const { title, description, path, image, type, noindex, jsonLd } = props
   useEffect(() => {
-    const url = canonicalUrl(path)
-    const img = image.startsWith('http')
-      ? image
-      : `${brand.siteUrl}${image}`
+    const seo = resolveSeo({
+      title,
+      description,
+      path,
+      image,
+      type,
+      noindex,
+      jsonLd,
+    })
 
-    document.title = title
-    upsertMeta('name', 'description', description)
-    upsertMeta('name', 'robots', noindex ? 'noindex, follow' : 'index, follow')
-    upsertLink('canonical', url)
-
-    upsertMeta('property', 'og:type', type === 'product' ? 'product' : 'website')
-    upsertMeta('property', 'og:site_name', brand.name)
-    upsertMeta('property', 'og:locale', 'en_IN')
-    upsertMeta('property', 'og:url', url)
-    upsertMeta('property', 'og:title', title)
-    upsertMeta('property', 'og:description', description)
-    upsertMeta('property', 'og:image', img)
-
-    upsertMeta('name', 'twitter:card', 'summary_large_image')
-    upsertMeta('name', 'twitter:title', title)
-    upsertMeta('name', 'twitter:description', description)
-    upsertMeta('name', 'twitter:image', img)
+    document.title = seo.title
+    upsertLink('canonical', seo.url)
+    for (const [attr, key, content] of seo.metas) upsertMeta(attr, key, content)
 
     let script = document.getElementById(JSONLD_ID) as HTMLScriptElement | null
     if (jsonLd) {

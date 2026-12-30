@@ -25,7 +25,7 @@ Logo asset: `public/logo.jpg` (also referenced by `brand.logoPath`).
 
 ## Live URL
 
-Production: **https://shalomprint.printsahaj.com** (set in `brand.siteUrl`, canonical/OG, `robots.txt`, `sitemap.xml`, LocalBusiness JSON-LD).
+Production: **https://shalomprint.in** (set in `brand.siteUrl`, canonical/OG, `robots.txt`, `sitemap.xml`, LocalBusiness JSON-LD).
 
 ## Scripts
 
@@ -36,12 +36,13 @@ npm run build
 npm run preview  # http://localhost:4173
 ```
 
-## Hostinger deploy (static)
+## Hostinger deploy (from GitHub)
 
-1. `npm run build`
-2. Upload **contents** of `dist/` into the subdomain document root (includes `.htaccess`, `robots.txt`, `sitemap.xml`).
-3. Ensure the subdomain has SSL (Let's Encrypt) so the HTTPS redirect works.
-4. `mod_rewrite` must be enabled (default on Hostinger Apache/LiteSpeed).
+Settings: Vite preset, branch `main`, Node 22.x, root `./`, build command `npm run build`, output `dist`.
+
+`npm run build` also writes a ready HTML file for every page (`scripts/prerender.mjs`). Do not replace it with plain `vite build`: inner pages would return 404.
+
+Manual alternative: run `npm run build` and upload the **contents** of `dist/` (including `.htaccess`) into the document root.
 
 ## Pages
 

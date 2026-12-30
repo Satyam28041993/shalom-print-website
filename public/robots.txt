@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shalomprint.printsahaj.com/sitemap.xml
+Sitemap: https://shalomprint.in/sitemap.xml

@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
-  // Subdomain document root (https://shalomprint.printsahaj.com/)
+  // Domain document root (https://shalomprint.in/)
   base: '/',
   server: {
     host: '0.0.0.0',
