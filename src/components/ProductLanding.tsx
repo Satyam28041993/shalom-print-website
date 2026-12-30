@@ -269,10 +269,10 @@ export function ProductLanding({
                 target="_blank"
                 rel="noreferrer"
               >
-                WhatsApp pe order karo
+                Order on WhatsApp
               </a>
               <a className="btn btn-hero-price" href="/instant-price">
-                Instant price dekho
+                See instant price
               </a>
             </div>
 
@@ -376,7 +376,7 @@ export function ProductLanding({
             target="_blank"
             rel="noreferrer"
           >
-            WhatsApp pe order karo
+            Order on WhatsApp
           </a>
         </div>
       </section>

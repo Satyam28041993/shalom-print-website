@@ -3,7 +3,7 @@ import { brand } from '../config/brand'
 import { whatsappChatUrl } from '../utils/whatsapp'
 import { HeroSlider } from './HeroSlider'
 
-const HERO_WA_TEXT = 'Hi Shalom Print, mujhe printing ka order dena hai'
+const HERO_WA_TEXT = 'Hi Shalom Print, I would like to place a printing order'
 
 function WhatsAppIcon() {
   return (
@@ -53,10 +53,10 @@ export function Hero() {
           <p className="hero__eyebrow">{brand.positioning}</p>
           <h1 id="hero-heading">
             <span className="hero__headline">
-              Line mein khade rehna band. Ghar baithe order karo
+              No more waiting in line. Order from home
             </span>
             <span className="hero__highlight">
-              WhatsApp pe approve — same-day ya next-day for most jobs.
+              Approve on WhatsApp. Same-day or next-day for most jobs.
             </span>
           </h1>
           <p className="hero__lead">
@@ -72,12 +72,12 @@ export function Hero() {
               rel="noreferrer"
             >
               <WhatsAppIcon />
-              <span className="btn-label-full">WhatsApp pe order karo</span>
+              <span className="btn-label-full">Order on WhatsApp</span>
               <span className="btn-label-short">WhatsApp order</span>
             </a>
             <a className="btn btn-hero-price" href="#calculator">
-              <span className="btn-label-full">Instant price dekho</span>
-              <span className="btn-label-short">Price dekho</span>
+              <span className="btn-label-full">See instant price</span>
+              <span className="btn-label-short">See price</span>
             </a>
           </div>
 

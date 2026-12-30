@@ -74,7 +74,7 @@ export function HowItWorks() {
           </p>
           <div className="hero__actions" style={{ maxWidth: 460 }}>
             <a className="btn btn-hero-price" href="/instant-price">
-              Instant price dekho
+              See instant price
             </a>
             <a
               className="btn btn-hero-wa"

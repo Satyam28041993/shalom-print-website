@@ -201,7 +201,7 @@ export function LocalSeoPage() {
               target="_blank"
               rel="noreferrer"
             >
-              WhatsApp pe order karo
+              Order on WhatsApp
             </a>
             <a className="btn btn-ghost" href="/products">
               Browse products

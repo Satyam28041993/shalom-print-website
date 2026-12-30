@@ -74,8 +74,8 @@ export function Order() {
           payment yet — we&apos;ll confirm proof &amp; pay link on chat.
         </p>
         <p>
-          Stickers ya labels chahiye?{' '}
-          <a href="/instant-price">Unka daam yahan dekhiye</a>.
+          Need stickers or labels?{' '}
+          <a href="/instant-price">See sticker prices here</a>.
         </p>
 
         <div className="order-layout">

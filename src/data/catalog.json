@@ -3,7 +3,7 @@
     "brand": "Shalom Print",
     "site": "https://shalomprint.in",
     "generatedAt": "2026-12-13T10:04:09.078Z",
-    "tagline": "Vasai ka pehla online printer",
+    "tagline": "Vasai’s first online printer",
     "imageBase": "/img/",
     "specUrl": "/img/products_spec_v2.json",
     "priceRule": "Show real starting prices from the catalog, or “Get price on WhatsApp” when no rate is set.",
@@ -10869,7 +10869,7 @@
       "type": "static",
       "seo": {
         "title": "Instant Price Calculator | Shalom Print Vasai",
-        "description": "Pick product, material, size, quantity and finish to see one GST-inclusive price instantly. No login, no call for price. Starting rates — WhatsApp for a firm quote."
+        "description": "Pick product, material, size, quantity and finish to see your price (without GST) instantly. No login, no call for price. Starting rates — WhatsApp for a firm quote."
       },
       "outline": [
         "Move the existing calculator section here (Pick it. See it. Price it.)",
@@ -14635,7 +14635,7 @@
       "faqs": [
         {
           "q": "How much does sticker printing cost in Vasai?",
-          "a": "Price depends on size, material and quantity. Use the instant price calculator for a GST-inclusive estimate, then WhatsApp for a firm quote."
+          "a": "Price depends on size, material and quantity. Use the instant price calculator for an estimate without GST, then WhatsApp for a firm quote."
         },
         {
           "q": "What is the minimum order?",
@@ -15441,7 +15441,7 @@
         ]
       },
       "answersQuestions": [
-        "Visiting card ka price kitna hai?"
+        "What is the price of visiting cards?"
       ],
       "outline": [
         "Standard size",
@@ -19399,7 +19399,7 @@
         "faqs": [
           {
             "q": "How much does sticker printing cost in Vasai?",
-            "a": "Price depends on size, material and quantity. Use the instant price calculator for a GST-inclusive estimate, then WhatsApp for a firm quote."
+            "a": "Price depends on size, material and quantity. Use the instant price calculator for an estimate without GST, then WhatsApp for a firm quote."
           },
           {
             "q": "What is the minimum order?",
@@ -20207,7 +20207,7 @@
           ]
         },
         "answersQuestions": [
-          "Visiting card ka price kitna hai?"
+          "What is the price of visiting cards?"
         ],
         "outline": [
           "Standard size",

@@ -21,7 +21,7 @@ Update there:
 - SEO title / description / keywords
 - FAQs, reviews placeholders, copy snippets
 
-Logo assets in `public/`: `shalom-print-logo.svg` (header), `shalom-print-logo.png` (Google), `shalom-print-share.jpg` (WhatsApp/social preview), `favicon.*` and app icons. Images are cached for a year, so give a changed file a new name or raise `?v=` in `index.html`.
+Logo assets in `public/`: `shalom-print-logo.svg` (header), `shalom-print-logo.png` (Google), `shalom-print-share-en.jpg` (WhatsApp/social preview), `favicon.*` and app icons. Images are cached for a year, so give a changed file a new name or raise `?v=` in `index.html`.
 
 Sticker calculator rates, sheet size and gaps: `sheetPrint` in `brand.ts`.
 

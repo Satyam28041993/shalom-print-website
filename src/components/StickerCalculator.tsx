@@ -1,4 +1,4 @@
-import { useRef, useState, type DragEvent } from 'react'
+import { useRef, useState, type DragEvent, type ReactNode } from 'react'
 import { sheetPrint, type SheetMaterialId } from '../config/brand'
 import {
   artFor,
@@ -7,6 +7,12 @@ import {
   type Artwork,
   type CutShape,
 } from '../utils/artwork'
+import {
+  downloadQuotation,
+  downloadSheetImage,
+  downloadSheetPdf,
+} from '../utils/downloads'
+import type { SheetView } from '../utils/drawSheet'
 import { formatInr } from '../utils/pricing'
 import { layoutOnSheet, MM_PER, quoteSheets, type SizeUnit } from '../utils/sheetQuote'
 import { makeOrderId, whatsappChatUrl, whatsappOrderUrl } from '../utils/whatsapp'
@@ -18,18 +24,25 @@ const MAX_QTY = 1_000_000
 const LOW_DPI = 150
 /** Faint example shown on the sheet until a size is typed */
 const SAMPLE = { w: 2 * MM_PER.inch, h: 3 * MM_PER.inch }
-const SAMPLE_LAYOUT = layoutOnSheet(SAMPLE.w, SAMPLE.h)
+const SAMPLE_VIEW: SheetView = {
+  layout: layoutOnSheet(SAMPLE.w, SAMPLE.h)!,
+  widthMm: SAMPLE.w,
+  heightMm: SAMPLE.h,
+  sizeText: '',
+  shape: 'rect',
+  art: null,
+}
 
 const SHAPES: { id: CutShape; label: string }[] = [
-  { id: 'rect', label: 'Seedha chaukor' },
-  { id: 'circle', label: 'Gol' },
-  { id: 'custom', label: 'Design ke shape mein' },
+  { id: 'rect', label: 'Straight cut' },
+  { id: 'circle', label: 'Round' },
+  { id: 'custom', label: 'Shape of the design' },
 ]
 
 const GUESS_TEXT: Record<CutShape, string> = {
-  rect: 'Aapka design chaukor lag raha hai. Aise hi kaatein?',
-  circle: 'Aapka design gol lag raha hai. Aise hi kaatein?',
-  custom: 'Aapke design ka apna shape lag raha hai. Usi shape mein kaatein?',
+  rect: 'Your design looks rectangular. Cut it straight?',
+  circle: 'Your design looks round. Cut it round?',
+  custom: 'Your design has its own shape. Cut along that shape?',
 }
 
 const num = (n: number) => n.toLocaleString('en-IN')
@@ -46,6 +59,35 @@ function matchingSize(w: number, h: number, ratio: number) {
   return w / h > ratio ? { w: h * ratio, h } : { w, h: w / ratio }
 }
 
+function Step({
+  n,
+  title,
+  note,
+  open,
+  done,
+  children,
+}: {
+  n: number
+  title: string
+  note?: string
+  open: boolean
+  done: boolean
+  children: ReactNode
+}) {
+  return (
+    <fieldset className={`ask${open ? '' : ' is-locked'}`}>
+      <legend>
+        <span className={`ask__num${done ? ' is-done' : ''}`} aria-hidden="true">
+          {done ? '✓' : n}
+        </span>
+        {title}
+        {note && <small>{note}</small>}
+      </legend>
+      {open && <div className="ask__body">{children}</div>}
+    </fieldset>
+  )
+}
+
 export function StickerCalculator() {
   const [width, setWidth] = useState('')
   const [height, setHeight] = useState('')
@@ -60,6 +102,9 @@ export function StickerCalculator() {
   const [keepSize, setKeepSize] = useState(false)
   const [loading, setLoading] = useState(false)
   const [fileError, setFileError] = useState('')
+  const [customer, setCustomer] = useState('')
+  const [busy, setBusy] = useState<string | null>(null)
+  const [downloadError, setDownloadError] = useState(false)
   const [orderId] = useState(makeOrderId)
   const latestLoad = useRef(0)
 
@@ -105,7 +150,7 @@ export function StickerCalculator() {
       setFileError(
         err instanceof ArtworkError
           ? err.message
-          : 'File khul nahi payi. Ek baar phir try kijiye.',
+          : 'The file didn’t open. Please try again.',
       )
     } finally {
       if (id === latestLoad.current) setLoading(false)
@@ -127,39 +172,57 @@ export function StickerCalculator() {
     if (dropped) void openFile(dropped)
   }
 
+  const view: SheetView | null = layout
+    ? { layout, widthMm: wMm, heightMm: hMm, sizeText, shape, art }
+    : null
+  const paper = `${material.name}${withLamination ? ' with lamination' : ''}`
+  const shapeLabel = SHAPES.find((s) => s.id === shape)!.label
+
+  async function download(id: string, run: () => Promise<void>) {
+    setBusy(id)
+    setDownloadError(false)
+    try {
+      await run()
+    } catch {
+      setDownloadError(true)
+    } finally {
+      setBusy(null)
+    }
+  }
+
   const orderMessage = quote
     ? [
-        `Namaste! Mujhe stickers banwane hain.`,
+        `Hello! I would like to order stickers.`,
         ``,
         `Order ID: ${orderId}`,
+        ...(customer.trim() ? [`Name: ${customer.trim()}`] : []),
         `Size: ${sizeText}`,
-        `Kitne: ${num(qty)}`,
-        `Paper: ${material.name}${withLamination ? ' + lamination' : ''}`,
-        ...(art ? [`Cutting: ${SHAPES.find((s) => s.id === shape)!.label}`] : []),
+        `Quantity: ${num(qty)}`,
+        `Paper: ${paper}`,
+        ...(art ? [`Cutting: ${shapeLabel}`] : []),
         ``,
-        `Sheet: ${num(quote.sheets)} (${sheetPrint.sheetLabel}, ek sheet par ${layout!.perSheet})`,
-        `Website par total: ${formatInr(quote.total)} (${num(quote.sheets)} × ₹${quote.rate})`,
+        `Sheets: ${num(quote.sheets)} (${sheetPrint.sheetLabel}, ${layout!.perSheet} per sheet)`,
+        `Total without GST: ${formatInr(quote.total)} (${num(quote.sheets)} × ₹${quote.rate})`,
         ``,
         art
-          ? `Design file: ${art.fileName}${art.pdfPages > 1 ? ` (page ${pdfPage})` : ''}. Isi chat mein bhej rahe hain.`
-          : `Design isi chat mein bhejenge.`,
+          ? `Design file: ${art.fileName}${art.pdfPages > 1 ? ` (page ${pdfPage})` : ''}. I am sending it in this chat.`
+          : `I will send the design in this chat.`,
       ].join('\n')
     : ''
 
   return (
     <div className="sheet-calc">
       <div className="sheet-calc__head">
-        <p className="eyebrow">Sticker ka daam</p>
-        <h2>Size bataiye, daam turant dekhiye.</h2>
-        <p>Jaise dukaan par poochhte hain, bas waise hi.</p>
+        <p className="eyebrow">Sticker price</p>
+        <h2>Enter your size. See your price.</h2>
+        <p>Tell us what you need, just like you would at our counter.</p>
       </div>
 
       <div className="sheet-calc__steps">
-        <fieldset className="ask">
-          <legend>Ek sticker kitna bada chahiye?</legend>
+        <Step n={1} title="What size is one sticker?" open done={!!layout}>
           <div className="ask__size">
             <label>
-              <span>Chaudai</span>
+              <span>Width</span>
               <input
                 id="sticker-width"
                 inputMode="decimal"
@@ -176,7 +239,7 @@ export function StickerCalculator() {
               ×
             </span>
             <label>
-              <span>Lambai</span>
+              <span>Height</span>
               <input
                 id="sticker-height"
                 inputMode="decimal"
@@ -189,7 +252,7 @@ export function StickerCalculator() {
                 }}
               />
             </label>
-            <div className="ask__units" role="group" aria-label="Naap">
+            <div className="ask__units" role="group" aria-label="Unit">
               {UNITS.map((u) => (
                 <button
                   key={u}
@@ -204,259 +267,333 @@ export function StickerCalculator() {
           </div>
           {tooSmall && (
             <p className="ask__note is-warn" role="alert">
-              Ye bahut chhota ho jayega. Kam se kam 1 cm rakhiye.
+              That is too small to cut. Please use at least 1 cm on each side.
             </p>
           )}
           {tooBig && (
             <p className="ask__note is-warn" role="alert">
-              Ye size hamari sheet se bada hai.{' '}
+              This is bigger than our sheet.{' '}
               <a
-                href={whatsappChatUrl(`Namaste! Mujhe ${sizeText} size ka print chahiye.`)}
+                href={whatsappChatUrl(`Hello! I need a print in ${sizeText} size.`)}
                 target="_blank"
                 rel="noreferrer"
               >
-                WhatsApp par poochhiye
-              </a>
-              , hum rasta nikaal denge.
+                Ask us on WhatsApp
+              </a>{' '}
+              and we will find a way.
             </p>
           )}
-        </fieldset>
+        </Step>
 
-        {(layout || qty > 0) && (
-          <fieldset className="ask">
-            <legend>Kitne chahiye?</legend>
-            <div className="ask__row">
+        <Step
+          n={2}
+          title="How many do you need?"
+          open={!!layout || qty > 0}
+          done={qty > 0}
+        >
+          <div className="ask__row">
+            <input
+              id="sticker-qty"
+              className="ask__qty"
+              inputMode="numeric"
+              autoComplete="off"
+              placeholder="1000"
+              aria-label="Number of stickers"
+              value={qtyText}
+              onChange={(e) => setQtyText(e.target.value.replace(/\D/g, ''))}
+            />
+            {QUICK_QTY.map((q) => (
+              <button
+                key={q}
+                type="button"
+                className="option-chip compact"
+                aria-pressed={qty === q}
+                onClick={() => setQtyText(String(q))}
+              >
+                {num(q)}
+              </button>
+            ))}
+          </div>
+        </Step>
+
+        <Step
+          n={3}
+          title="Which paper?"
+          note="Rates per sheet, without GST"
+          open={!!quote}
+          done={!!quote}
+        >
+          <div className="ask__materials">
+            {sheetPrint.materials.map((m) => (
+              <button
+                key={m.id}
+                type="button"
+                className="paper-card"
+                aria-pressed={m.id === materialId}
+                onClick={() => setMaterialId(m.id)}
+              >
+                <span className={`paper-card__swatch is-${m.id}`} aria-hidden="true" />
+                <span className="paper-card__text">
+                  <strong>{m.name}</strong>
+                  <span>{m.hint}</span>
+                </span>
+                <span className="paper-card__rate">
+                  ₹{(laminated ? m.laminatedRate : null) ?? m.rate}
+                </span>
+              </button>
+            ))}
+          </div>
+          {material.laminatedRate !== null && (
+            <label className="calc-check ask__lam">
               <input
-                id="sticker-qty"
-                className="ask__qty"
-                inputMode="numeric"
-                autoComplete="off"
-                placeholder="1000"
-                aria-label="Kitne sticker"
-                value={qtyText}
-                onChange={(e) => setQtyText(e.target.value.replace(/\D/g, ''))}
+                type="checkbox"
+                checked={laminated}
+                onChange={(e) => setLaminated(e.target.checked)}
               />
-              {QUICK_QTY.map((q) => (
-                <button
-                  key={q}
-                  type="button"
-                  className="option-chip compact"
-                  aria-pressed={qty === q}
-                  onClick={() => setQtyText(String(q))}
-                >
-                  {num(q)}
-                </button>
-              ))}
-            </div>
-          </fieldset>
-        )}
+              Add lamination (+₹{material.laminatedRate - material.rate} per sheet) so the
+              print lasts longer
+            </label>
+          )}
+        </Step>
 
-        {quote && (
-          <>
-            <fieldset className="ask">
-              <legend>Kis par print karein?</legend>
-              <div className="ask__materials">
-                {sheetPrint.materials.map((m) => (
+        <Step n={4} title="Show us your design" note="Optional" open={!!quote} done={!!art}>
+          <label
+            className="ask__drop"
+            onDragOver={(e) => e.preventDefault()}
+            onDrop={onDrop}
+          >
+            <input
+              id="sticker-design"
+              type="file"
+              accept=".jpg,.jpeg,.png,.webp,.pdf"
+              onChange={(e) => {
+                const picked = e.target.files?.[0]
+                e.target.value = ''
+                if (picked) void openFile(picked)
+              }}
+            />
+            <strong>
+              {loading ? 'Opening your design…' : art ? 'Choose another design' : 'Choose your design'}
+            </strong>
+            <span>{art ? art.fileName : 'JPG, PNG or PDF. You can also send it later.'}</span>
+          </label>
+          {fileError && (
+            <p className="ask__note is-warn" role="alert">
+              {fileError}
+            </p>
+          )}
+
+          {art && file && (
+            <>
+              {art.pdfPages > 1 && (
+                <div className="ask__row ask__pages">
+                  <span>
+                    PDF page {pdfPage} of {art.pdfPages}
+                  </span>
                   <button
-                    key={m.id}
                     type="button"
-                    className="option-chip"
-                    aria-pressed={m.id === materialId}
-                    onClick={() => setMaterialId(m.id)}
+                    className="option-chip compact"
+                    disabled={loading || pdfPage <= 1}
+                    onClick={() => void openFile(file, pdfPage - 1)}
                   >
-                    <span className="option-chip__title">{m.name}</span>
-                    <span className="option-chip__hint">{m.hint}</span>
+                    Previous
+                  </button>
+                  <button
+                    type="button"
+                    className="option-chip compact"
+                    disabled={loading || pdfPage >= art.pdfPages}
+                    onClick={() => void openFile(file, pdfPage + 1)}
+                  >
+                    Next
+                  </button>
+                </div>
+              )}
+
+              <p className="ask__say">{GUESS_TEXT[art.guess]}</p>
+              <div className="ask__row" role="group" aria-label="Cutting shape">
+                {SHAPES.map((s) => (
+                  <button
+                    key={s.id}
+                    type="button"
+                    className="option-chip compact"
+                    aria-pressed={shape === s.id}
+                    onClick={() => {
+                      setShape(s.id)
+                      setKeepSize(false)
+                    }}
+                  >
+                    {s.label}
                   </button>
                 ))}
               </div>
-              {material.laminatedRate !== null && (
-                <label className="calc-check ask__lam">
-                  <input
-                    type="checkbox"
-                    checked={laminated}
-                    onChange={(e) => setLaminated(e.target.checked)}
-                  />
-                  Lamination bhi chahiye (+₹{material.laminatedRate - material.rate} per
-                  sheet). Print zyada din tikta hai.
-                </label>
-              )}
-            </fieldset>
-
-            <fieldset className="ask">
-              <legend>Design hai to dikhaiye</legend>
-              <label
-                className="ask__drop"
-                onDragOver={(e) => e.preventDefault()}
-                onDrop={onDrop}
-              >
-                <input
-                  id="sticker-design"
-                  type="file"
-                  accept=".jpg,.jpeg,.png,.webp,.pdf"
-                  onChange={(e) => {
-                    const picked = e.target.files?.[0]
-                    e.target.value = ''
-                    if (picked) void openFile(picked)
-                  }}
-                />
-                <strong>
-                  {loading ? 'Design khul raha hai…' : art ? 'Doosra design chuniye' : 'Design chuniye'}
-                </strong>
-                <span>{art ? art.fileName : 'JPG, PNG ya PDF. Abhi nahi hai to bhi chalega.'}</span>
-              </label>
-              {fileError && (
-                <p className="ask__note is-warn" role="alert">
-                  {fileError}
+              {shape === 'custom' && !art.cutout && (
+                <p className="ask__note">
+                  We can’t see a clear outline in this design. We will show you the cutting
+                  line on WhatsApp before we print.
                 </p>
               )}
 
-              {art && file && (
-                <>
-                  {art.pdfPages > 1 && (
-                    <div className="ask__row ask__pages">
-                      <span>
-                        PDF ka page {pdfPage} / {art.pdfPages}
-                      </span>
-                      <button
-                        type="button"
-                        className="option-chip compact"
-                        disabled={loading || pdfPage <= 1}
-                        onClick={() => void openFile(file, pdfPage - 1)}
-                      >
-                        Pichhla
-                      </button>
-                      <button
-                        type="button"
-                        className="option-chip compact"
-                        disabled={loading || pdfPage >= art.pdfPages}
-                        onClick={() => void openFile(file, pdfPage + 1)}
-                      >
-                        Agla
-                      </button>
-                    </div>
-                  )}
-
-                  <p className="ask__say">{GUESS_TEXT[art.guess]}</p>
-                  <div className="ask__row" role="group" aria-label="Cutting ka shape">
-                    {SHAPES.map((s) => (
-                      <button
-                        key={s.id}
-                        type="button"
-                        className="option-chip compact"
-                        aria-pressed={shape === s.id}
-                        onClick={() => {
-                          setShape(s.id)
-                          setKeepSize(false)
-                        }}
-                      >
-                        {s.label}
-                      </button>
-                    ))}
+              {suggested && !keepSize && (
+                <div className="ask__note is-warn">
+                  Your design doesn’t match {sizeText}, so some space will stay empty.
+                  <div className="ask__row">
+                    <button
+                      type="button"
+                      className="option-chip compact"
+                      onClick={() => {
+                        setWidth(trim(suggested.w))
+                        setHeight(trim(suggested.h))
+                      }}
+                    >
+                      Use {trim(suggested.w)} × {trim(suggested.h)} {unit}
+                    </button>
+                    <button
+                      type="button"
+                      className="option-chip compact"
+                      onClick={() => setKeepSize(true)}
+                    >
+                      Keep my size
+                    </button>
                   </div>
-                  {shape === 'custom' && !art.cutout && (
-                    <p className="ask__note">
-                      Is design mein shape ki line saaf nahi dikh rahi. Cutting line hum
-                      WhatsApp par dikha kar pakki karenge.
-                    </p>
-                  )}
-
-                  {suggested && !keepSize && (
-                    <div className="ask__note is-warn">
-                      Design ka naap {sizeText} se match nahi karta, isliye khaali jagah
-                      bachegi.
-                      <div className="ask__row">
-                        <button
-                          type="button"
-                          className="option-chip compact"
-                          onClick={() => {
-                            setWidth(trim(suggested.w))
-                            setHeight(trim(suggested.h))
-                          }}
-                        >
-                          {trim(suggested.w)} × {trim(suggested.h)} {unit} kar dein
-                        </button>
-                        <button
-                          type="button"
-                          className="option-chip compact"
-                          onClick={() => setKeepSize(true)}
-                        >
-                          Aise hi rehne dein
-                        </button>
-                      </div>
-                    </div>
-                  )}
-                  {dpi !== null && dpi < LOW_DPI && (
-                    <p className="ask__note is-warn">
-                      Is size par print thoda dhundhla aa sakta hai. Badi ya saaf file ho to
-                      wahi daaliye.
-                    </p>
-                  )}
-                  <button type="button" className="ask__remove" onClick={removeFile}>
-                    Design hata dein
-                  </button>
-                </>
+                </div>
               )}
-            </fieldset>
-          </>
-        )}
+              {dpi !== null && dpi < LOW_DPI && (
+                <p className="ask__note is-warn">
+                  This may print a little blurry at this size. Use a larger or clearer file
+                  if you have one.
+                </p>
+              )}
+              <button type="button" className="ask__remove" onClick={removeFile}>
+                Remove design
+              </button>
+            </>
+          )}
+        </Step>
       </div>
 
       {quote && (
         <a className="sheet-calc__bar" href="#sticker-price">
           <strong>{formatInr(quote.total)}</strong>
-          <span>{num(quote.sheets)} sheet, order karein</span>
+          <span>without GST</span>
         </a>
       )}
 
       <aside className="sheet-calc__side">
-        <div className="sheet-calc__answer" id="sticker-price" aria-live="polite">
-          {quote && layout ? (
-            <>
+        <div className="sheet-calc__answer" id="sticker-price">
+          <div aria-live="polite">
+            {quote ? (
+              <>
+                <p>
+                  {num(qty)} {qty === 1 ? 'sticker' : 'stickers'} on {num(quote.sheets)}{' '}
+                  {quote.sheets === 1 ? 'sheet' : 'sheets'}
+                </p>
+                <p className="sheet-calc__total">
+                  <strong>{formatInr(quote.total)}</strong> without GST
+                </p>
+                <p className="sheet-calc__math">
+                  {num(quote.sheets)} {quote.sheets === 1 ? 'sheet' : 'sheets'} × ₹{quote.rate}{' '}
+                  per sheet
+                  {quote.pieces > qty && `. Full sheets hold ${num(quote.pieces)} stickers`}
+                </p>
+              </>
+            ) : (
               <p>
-                Aapke {num(qty)} sticker {num(quote.sheets)} sheet mein ban jayenge.
+                {layout
+                  ? `${layout.perSheet} stickers fit on one sheet. How many do you need?`
+                  : 'Your price will show here once you enter a size and quantity.'}
               </p>
-              <div className="calc-total__amount">{formatInr(quote.total)}</div>
-              <p className="sheet-calc__math">
-                {num(quote.sheets)} sheet × ₹{quote.rate}
-                {quote.pieces > qty && ` · poori sheet mein ${num(quote.pieces)} sticker aate hain`}
-              </p>
+            )}
+          </div>
+          {quote && view && (
+            <>
               <a
                 className="btn btn-wa"
                 href={whatsappOrderUrl(orderMessage)}
                 target="_blank"
                 rel="noreferrer"
               >
-                WhatsApp par order karein
+                Order on WhatsApp
               </a>
               <p className="sheet-calc__fine">
                 {art
-                  ? 'WhatsApp khulne par apni design file wahan bhej dijiye. '
-                  : 'Design WhatsApp par bhej dijiye. '}
-                Pehle aapko final design dikhayenge, aapke OK ke baad hi print hoga.
-                GST, delivery ya special cutting ka kharcha ho to pehle hi bata denge.
+                  ? 'Send your design file in the chat when WhatsApp opens. '
+                  : 'You can send your design in the chat. '}
+                We print only after you approve the final design. GST is extra. If you need
+                delivery or special cutting, we will tell you the cost first.
               </p>
+              <div className="sheet-calc__quote">
+                <label htmlFor="quote-name">Name or company for the quotation (optional)</label>
+                <input
+                  id="quote-name"
+                  autoComplete="organization"
+                  maxLength={40}
+                  value={customer}
+                  onChange={(e) => setCustomer(e.target.value)}
+                />
+                <button
+                  type="button"
+                  className="btn btn-secondary"
+                  disabled={busy !== null}
+                  onClick={() =>
+                    void download('quote', () =>
+                      downloadQuotation(
+                        {
+                          number: orderId,
+                          customer: customer.trim(),
+                          sizeText,
+                          qty,
+                          paper,
+                          cutting: art ? shapeLabel : null,
+                          perSheet: layout!.perSheet,
+                          sheets: quote.sheets,
+                          rate: quote.rate,
+                          total: quote.total,
+                        },
+                        view,
+                      ),
+                    )
+                  }
+                >
+                  {busy === 'quote' ? 'Preparing…' : 'Download quotation (PDF)'}
+                </button>
+              </div>
             </>
-          ) : (
-            <p className="sheet-calc__wait">
-              {layout
-                ? `Ek sheet par ${layout.perSheet} sticker aayenge. Ab bataiye, kitne chahiye?`
-                : 'Size aur kitne chahiye bataiye, daam yahan dikhega.'}
-            </p>
           )}
         </div>
-        <figure className={`sheet-calc__sheet${layout ? '' : ' is-empty'}`}>
-          <SheetPreview
-            layout={layout ?? SAMPLE_LAYOUT}
-            widthMm={layout ? wMm : SAMPLE.w}
-            heightMm={layout ? hMm : SAMPLE.h}
-            shape={shape}
-            art={layout ? art : null}
-          />
+
+        <figure className={`sheet-calc__sheet${view ? '' : ' is-empty'}`}>
+          <SheetPreview {...(view ?? SAMPLE_VIEW)} />
           <figcaption>
-            {layout
-              ? `Aapki sheet aisi dikhegi: ek sheet par ${layout.perSheet} sticker`
-              : 'Aapke sticker yahan aise dikhenge'}
+            {view
+              ? `${view.layout.perSheet} stickers on one ${sheetPrint.sheetLabel} sheet`
+              : 'Your stickers will show here'}
           </figcaption>
+          {view && (
+            <div className="sheet-calc__save" role="group" aria-label="Download sheet preview">
+              <span>Download preview</span>
+              <button
+                type="button"
+                className="option-chip compact"
+                disabled={busy !== null}
+                onClick={() => void download('image', () => downloadSheetImage(view))}
+              >
+                {busy === 'image' ? 'Preparing…' : 'Image'}
+              </button>
+              <button
+                type="button"
+                className="option-chip compact"
+                disabled={busy !== null}
+                onClick={() => void download('pdf', () => downloadSheetPdf(view))}
+              >
+                {busy === 'pdf' ? 'Preparing…' : 'PDF'}
+              </button>
+            </div>
+          )}
+          {downloadError && (
+            <p className="ask__note is-warn" role="alert">
+              The download didn’t work. Please try again.
+            </p>
+          )}
         </figure>
       </aside>
     </div>

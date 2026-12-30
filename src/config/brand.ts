@@ -9,14 +9,14 @@ export const brand = {
   name: 'Shalom Print',
   shortName: 'Shalom',
   tagline: 'Printing • Designing • Advertising',
-  positioning: 'Vasai ka pehla online printer',
+  positioning: 'Vasai’s first online printer',
   /** Live production origin — used for canonical, OG, sitemap, JSON-LD */
   siteUrl: 'https://shalomprint.in',
   /** Header logo */
   headerLogoPath: '/shalom-print-logo.svg',
   /** Square logo for Google (JSON-LD) */
   logoPath: '/shalom-print-logo.png',
-  ogImagePath: '/shalom-print-share.jpg',
+  ogImagePath: '/shalom-print-share-en.jpg',
   city: 'Vasai',
   region: 'Vasai–Virar–Nallasopara',
   nearCity: 'Mumbai',
@@ -89,7 +89,7 @@ export const brand = {
     title:
       'Shalom Print | Digital Printing Vasai · Stickers · Visiting Cards',
     description:
-      'Vasai ka pehla online printer. Instant sticker & visiting card prices, WhatsApp proof approval, same-day or next-day for most jobs. Pickup or Vasai–Virar–Nallasopara delivery. GST bill.',
+      'Vasai’s first online printer. Instant sticker & visiting card prices, WhatsApp proof approval, same-day or next-day for most jobs. Pickup or Vasai–Virar–Nallasopara delivery. GST bill.',
     keywords: [
       'digital printing Vasai',
       'sticker printing Vasai',
@@ -329,9 +329,9 @@ export interface SheetMaterial {
   id: SheetMaterialId
   name: string
   hint: string
-  /** ₹ per sheet, print only */
+  /** ₹ per sheet, print only, without GST */
   rate: number
-  /** ₹ per sheet with lamination; null when lamination is not offered */
+  /** ₹ per sheet with lamination, without GST; null when lamination is not offered */
   laminatedRate: number | null
 }
 
@@ -345,11 +345,11 @@ export const sheetPrint = {
   gapMm: 3,
   minSideMm: 10,
   materials: [
-    { id: 'paper', name: 'Normal Paper', hint: 'Sookhi jagah ke liye, sabse sasta', rate: 15, laminatedRate: 17 },
-    { id: 'nt', name: 'NT (Non-Tearable)', hint: 'Paani se kharab nahi, fatega nahi', rate: 20, laminatedRate: 22 },
-    { id: 'transparent', name: 'Transparent', hint: 'Aar-paar dikhega, bottle aur glass par', rate: 20, laminatedRate: 22 },
-    { id: 'silver-paper', name: 'Silver Paper', hint: 'Chamakdar silver look', rate: 30, laminatedRate: 32 },
-    { id: 'silver-nt', name: 'Silver NT', hint: 'Silver look, paani se kharab nahi', rate: 25, laminatedRate: 27 },
-    { id: 'board', name: 'Board Paper', hint: 'Mota paper, bina gum ke (chipkega nahi)', rate: 20, laminatedRate: null },
+    { id: 'paper', name: 'Normal Paper', hint: 'Best for dry, indoor use. Lowest price', rate: 15, laminatedRate: 17 },
+    { id: 'nt', name: 'NT (Non-Tearable)', hint: 'Waterproof and won’t tear', rate: 20, laminatedRate: 22 },
+    { id: 'transparent', name: 'Transparent', hint: 'Clear, for bottles and glass', rate: 20, laminatedRate: 22 },
+    { id: 'silver-paper', name: 'Silver Paper', hint: 'Shiny silver look', rate: 30, laminatedRate: 32 },
+    { id: 'silver-nt', name: 'Silver NT', hint: 'Silver look, waterproof', rate: 25, laminatedRate: 27 },
+    { id: 'board', name: 'Board Paper', hint: 'Thick card, no gum (won’t stick)', rate: 20, laminatedRate: null },
   ] satisfies SheetMaterial[] as SheetMaterial[],
 }

@@ -27,7 +27,7 @@ export async function loadArtwork(file: File, pdfPage = 1): Promise<Artwork> {
   }
   if (!/\.(png|jpe?g|webp)$/.test(name)) {
     throw new ArtworkError(
-      'Ye file yahan nahi khulegi. JPG, PNG ya PDF daaliye, ya design seedha WhatsApp par bhej dijiye.',
+      'We can’t open this type of file here. Choose a JPG, PNG or PDF, or send your design on WhatsApp.',
     )
   }
   const { canvas, scale } = await readImage(file)
@@ -46,7 +46,7 @@ async function readImage(file: File) {
     canvas.getContext('2d')!.drawImage(img, 0, 0, canvas.width, canvas.height)
     return { canvas, scale }
   } catch {
-    throw new ArtworkError('Ye image khul nahi rahi. Doosri file try kijiye.')
+    throw new ArtworkError('This image won’t open. Please try another file.')
   } finally {
     URL.revokeObjectURL(url)
   }

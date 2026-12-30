@@ -30,8 +30,8 @@ export async function renderPdfPage(file: File, pageNo: number, maxPx: number) {
   } catch (err) {
     throw new ArtworkError(
       (err as Error)?.name === 'PasswordException'
-        ? 'Is PDF par password laga hai. Bina password wali file daaliye.'
-        : 'Ye PDF khul nahi rahi. Doosri file try kijiye.',
+        ? 'This PDF is password-protected. Please choose one without a password.'
+        : 'This PDF won’t open. Please try another file.',
     )
   } finally {
     await task.destroy()

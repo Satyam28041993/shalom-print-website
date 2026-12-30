@@ -1,7 +1,7 @@
 {
   "name": "Shalom Print",
   "short_name": "Shalom Print",
-  "description": "Vasai ka pehla online printer — stickers, labels & visiting cards with WhatsApp proof.",
+  "description": "Vasai’s first online printer — stickers, labels & visiting cards with WhatsApp proof.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

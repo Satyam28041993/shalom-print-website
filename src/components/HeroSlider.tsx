@@ -49,7 +49,7 @@ export const heroSlides: HeroSlide[] = [
   },
   {
     id: 'home-order',
-    caption: 'Ghar baithe order, WhatsApp pe approve',
+    caption: 'Order from home, approve on WhatsApp',
     alt: 'Customer ordering printing from home and approving artwork on WhatsApp',
     src1152Jpg: '/hero/home-order-1152.jpg',
     src1152Webp: '/hero/home-order-1152.webp',
@@ -62,7 +62,7 @@ export const heroSlides: HeroSlide[] = [
   },
   {
     id: 'shop',
-    caption: 'Vasai mein in-house printing',
+    caption: 'Printed in-house in Vasai',
     alt: 'Shalom Print in-house digital printing setup in Vasai',
     src1152Jpg: '/hero/shop-1152.jpg',
     src1152Webp: '/hero/shop-1152.webp',
